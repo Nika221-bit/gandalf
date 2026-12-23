@@ -1,6 +1,7 @@
-// Rebuilds setup.sql from ../problems.js. Run after adding questions:  node make-sql.js
+// Rebuilds setup.sql from ../problems.js and ../questions. Run after adding questions:  node make-sql.js
 const fs=require("fs"), path=require("path");
-const list=new Function(fs.readFileSync(path.join(__dirname,"../problems.js"),"utf8")+";return PROBLEMS")();
+const files=["problems","questions/add","questions/math","questions/physics","questions/chemistry","questions/history"];
+const list=new Function(files.map(f=>fs.readFileSync(path.join(__dirname,"..",f+".js"),"utf8")).join("\n")+"\nreturn PROBLEMS")();
 const q=s=>"'"+String(s).replace(/'/g,"''")+"'";
 const rows=list.filter(p=>p.type!=="essay").map(p=>{
   const num=p.type==="num"?p.ans:"null", tol=p.type==="num"?(p.tol??0.001):"null", choice=p.type==="mc"?p.ans:"null";

@@ -3,13 +3,16 @@ en:{intro:"Practice problems",sub:"Math, physics, chemistry and history. Pick a 
 search:"Search problems",allS:"All subjects",allL:"All levels",allT:"Any status",l1:"Easy",l2:"Medium",l3:"Hard",solved:"Solved",tried:"Attempted",new:"Not started",
 status:"Status",problem:"Problem",subject:"Subject",level:"Level",none:"No problems match. Clear the search or change a filter.",back:"All problems",hint:"Hint",solution:"Solution",
 your:"Your answer",check:"Check answer",right:"Correct",wrong:"Not correct yet. Try again or open the hint.",empty:"Enter a number first, for example 2.5 or 1/2.",pick:"Choose an option first.",
-write:"Write your explanation",compare:"Compare with a model answer",short:"Write something first.",model:"Model answer",tick:"Tick each point your answer covers. All points ticked counts as solved.",saveCheck:"Save my check",partial:"Saved. Improve your answer to cover the missing points.",kind:"Answer type",allK:"All answer types",num:"Number",mc:"Choice",text:"Short answer",essay:"Explanation",notes:"Scratch paper",notesPh:"Work it out here",attempts:"Attempts",prev:"Previous",next:"Next",reset:"Reset progress",confirm:"Press again to erase all progress",local:"Progress is saved only in this browser.",sheet:"Answer sheet",of:"solved",q:"Question",all:"All",pts:"points",above:"Practice with",lead:"Math, physics, chemistry and history, one question at a time.",start:"Start solving",scroll:"SCROLL"},
+write:"Write your explanation",compare:"Compare with a model answer",short:"Write something first.",model:"Model answer",tick:"Tick each point your answer covers. All points ticked counts as solved.",saveCheck:"Save my check",partial:"Saved. Improve your answer to cover the missing points.",kind:"Answer type",allK:"All answer types",num:"Number",mc:"Choice",text:"Short answer",essay:"Explanation",notes:"Scratch paper",notesPh:"Work it out here",attempts:"Attempts",prev:"Previous",next:"Next",reset:"Reset progress",confirm:"Press again to erase all progress",local:"Progress is saved only in this browser.",sheet:"Answer sheet",of:"solved",q:"Question",all:"All",pts:"points",more:"Show more",found:"questions",above:"Practice with",lead:"Math, physics, chemistry and history, one question at a time.",start:"Start solving",scroll:"SCROLL"},
 ka:{intro:"სავარჯიშო ამოცანები",sub:"მათემატიკა, ფიზიკა, ქიმია და ისტორია. აირჩიეთ ამოცანა, უპასუხეთ და ნახეთ ახსნა.",math:"მათემატიკა",physics:"ფიზიკა",chemistry:"ქიმია",history:"ისტორია",
 search:"ამოცანის ძებნა",allS:"ყველა საგანი",allL:"ყველა დონე",allT:"ყველა სტატუსი",l1:"მარტივი",l2:"საშუალო",l3:"რთული",solved:"ამოხსნილი",tried:"ნაცადი",new:"დაუწყებელი",
 status:"სტატუსი",problem:"ამოცანა",subject:"საგანი",level:"დონე",none:"ამოცანა ვერ მოიძებნა. წაშალეთ საძიებო სიტყვა ან შეცვალეთ ფილტრი.",back:"ყველა ამოცანა",hint:"მინიშნება",solution:"ამოხსნა",
 your:"თქვენი პასუხი",check:"შემოწმება",right:"სწორია",wrong:"ჯერ არ არის სწორი. სცადეთ თავიდან ან ნახეთ მინიშნება.",empty:"ჯერ ჩაწერეთ რიცხვი, მაგალითად 2.5 ან 1/2.",pick:"ჯერ აირჩიეთ ვარიანტი.",
-write:"დაწერეთ თქვენი ახსნა",compare:"ნიმუშთან შედარება",short:"ჯერ დაწერეთ პასუხი.",model:"ნიმუში პასუხი",tick:"მონიშნეთ, რომელ პუნქტებს მოიცავს თქვენი პასუხი. ყველა პუნქტის მონიშვნისას ამოცანა ამოხსნილად ითვლება.",saveCheck:"შეფასების შენახვა",partial:"შენახულია. შეავსეთ პასუხი დარჩენილი პუნქტებით.",kind:"პასუხის ტიპი",allK:"ყველა ტიპი",num:"რიცხვი",mc:"არჩევა",text:"მოკლე პასუხი",essay:"ახსნა",notes:"შავი ფურცელი",notesPh:"აქ იმუშავეთ",attempts:"ცდები",prev:"წინა",next:"შემდეგი",reset:"პროგრესის წაშლა",confirm:"ყველაფრის წასაშლელად დააჭირეთ ხელახლა",local:"პროგრესი ინახება მხოლოდ ამ ბრაუზერში.",sheet:"პასუხების ფურცელი",of:"ამოხსნილი",q:"კითხვა",all:"ყველა",pts:"ქულა",above:"ივარჯიშე",lead:"მათემატიკა, ფიზიკა, ქიმია და ისტორია, კითხვა კითხვის მიყოლებით.",start:"დაწყება",scroll:"ჩამოსქროლე"}};
+write:"დაწერეთ თქვენი ახსნა",compare:"ნიმუშთან შედარება",short:"ჯერ დაწერეთ პასუხი.",model:"ნიმუში პასუხი",tick:"მონიშნეთ, რომელ პუნქტებს მოიცავს თქვენი პასუხი. ყველა პუნქტის მონიშვნისას ამოცანა ამოხსნილად ითვლება.",saveCheck:"შეფასების შენახვა",partial:"შენახულია. შეავსეთ პასუხი დარჩენილი პუნქტებით.",kind:"პასუხის ტიპი",allK:"ყველა ტიპი",num:"რიცხვი",mc:"არჩევა",text:"მოკლე პასუხი",essay:"ახსნა",notes:"შავი ფურცელი",notesPh:"აქ იმუშავეთ",attempts:"ცდები",prev:"წინა",next:"შემდეგი",reset:"პროგრესის წაშლა",confirm:"ყველაფრის წასაშლელად დააჭირეთ ხელახლა",local:"პროგრესი ინახება მხოლოდ ამ ბრაუზერში.",sheet:"პასუხების ფურცელი",of:"ამოხსნილი",q:"კითხვა",all:"ყველა",pts:"ქულა",more:"მეტის ჩვენება",found:"კითხვა",above:"ივარჯიშე",lead:"მათემატიკა, ფიზიკა, ქიმია და ისტორია, კითხვა კითხვის მიყოლებით.",start:"დაწყება",scroll:"ჩამოსქროლე"}};
 const SUBJECTS=["math","physics","chemistry","history"];
+PROBLEMS.sort((a,b)=>SUBJECTS.indexOf(a.subject)-SUBJECTS.indexOf(b.subject));
+const PAGE=25;
+let shown=PAGE;
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let lang=load("px-lang",(navigator.language||"").startsWith("ka")?"ka":"en");
@@ -27,7 +30,8 @@ function rows(){
   const q=filters.q.trim().toLowerCase();
   const list=PROBLEMS.filter(p=>(!filters.subject||p.subject===filters.subject)&&(!filters.level||p.level==filters.level)&&(!filters.status||status(p)===filters.status)&&(!filters.kind||p.type===filters.kind)&&(!q||(p[lang][0]+" "+p[lang][1]).toLowerCase().includes(q)));
   if(!list.length)return `<li class="soft">${t("none")}</li>`;
-  return list.map(p=>`<li><a href="#${p.id}"><span role="img" aria-label="${t(status(p))}">${bubble(p)}</span><span>${esc(p[lang][0])}<br><span class="soft">${t(p.subject)}, ${t(p.type)}</span></span><span class="soft">${t("l"+p.level)}</span></a></li>`).join("");
+  return `<li class="soft count">${list.length} ${t("found")}</li>`+list.slice(0,shown).map(p=>`<li><a href="#${p.id}"><span role="img" aria-label="${t(status(p))}">${bubble(p)}</span><span class="item">${esc(p[lang][0])}<span class="soft clip">${esc(p[lang][1])}</span></span><span class="soft">${t("l"+p.level)}</span></a></li>`).join("")+
+    (list.length>shown?`<li class="more"><button type="button" class="btn" id="more">${t("more")}</button></li>`:"");
 }
 const current=()=>PROBLEMS.find(p=>"#"+p.id===location.hash);
 function drawHero(){
@@ -41,17 +45,24 @@ function drawHero(){
 function drawSheet(fresh){
   const cur=current();
   document.getElementById("sheet").innerHTML=`<h2>${t("sheet")}</h2><div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}, ${points()} ${t("pts")}</div>`+
-  SUBJECTS.map(sub=>`<div class="block">${t(sub)}<div class="bubbles">${PROBLEMS.filter(p=>p.subject===sub).map((p,i)=>`<a href="#${p.id}" title="${esc(p[lang][0])}" aria-label="${esc(p[lang][0])}: ${t(status(p))}">${bubble(p,(p===cur?"current ":"")+(p.id===fresh?"fill":""),i+1)}</a>`).join("")}</div></div>`).join("")+
+  SUBJECTS.map(sub=>{
+    // Only the subject in use shows a bubble per question; the others show a bar.
+    const all=PROBLEMS.filter(p=>p.subject===sub), done=all.filter(p=>status(p)==="solved").length, open=sub===(cur?cur.subject:filters.subject);
+    return `<div class="block"><button type="button" class="line" data-s="${sub}"><span>${t(sub)}</span><span class="soft">${done} / ${all.length}</span></button><div class="bar"><i style="width:${100*done/all.length}%"></i></div>`+
+    (open?`<div class="bubbles">${all.map((p,i)=>`<a href="#${p.id}" title="${esc(p[lang][0])}" aria-label="${i+1}. ${esc(p[lang][0])}: ${t(status(p))}">${bubble(p,(p===cur?"current ":"")+(p.id===fresh?"fill":""),i+1)}</a>`).join("")}</div>`:"")+`</div>`}).join("")+
   (Account.loggedIn?"":`<p class="soft">${t("local")}</p><button type="button" class="btn" id="reset">${t("reset")}</button>`);
+  document.querySelectorAll("#sheet [data-s]").forEach(b=>b.onclick=()=>openSubject(b.dataset.s));
   const r=document.getElementById("reset");let armed=false;
   if(r)r.onclick=()=>{if(!armed){armed=true;r.textContent=t("confirm");return}progress={};save(progressKey,progress);render()};
 }
-function openSubject(x){filters.subject=x;if(location.hash!=="#problems")location.hash="problems";else render()}
+function openSubject(x){filters.subject=x;shown=PAGE;if(location.hash!=="#problems")location.hash="problems";else render()}
 function drawTabs(){
   const cur=current(), on=cur?cur.subject:filters.subject, tabs=document.getElementById("tabs");
   tabs.hidden=Account.isPage();
   tabs.innerHTML=["",...SUBJECTS].map(x=>`<button type="button" data-s="${x}" aria-pressed="${x===on}">${t(x||"all")}</button>`).join("");
   tabs.querySelectorAll("button").forEach(b=>b.onclick=()=>openSubject(b.dataset.s));
+  const active=tabs.querySelector("[aria-pressed=true]");
+  if(active)tabs.scrollLeft=active.offsetLeft-tabs.offsetLeft-40;
 }
 function home(){
   app.innerHTML=`<h1>${t("intro")}</h1><div class="soft">${t("sub")}</div>
@@ -62,7 +73,9 @@ function home(){
    <select id="kind" aria-label="${t("kind")}">${option("",t("allK"),filters.kind)}${["num","mc","text","essay"].map(k=>option(k,t(k),filters.kind)).join("")}</select>
   </div>
   <ol id="rows">${rows()}</ol>`;
-  for(const k of ["q","level","status","kind"]){const el=document.getElementById(k);el.oninput=()=>{filters[k]=el.value;document.getElementById("rows").innerHTML=rows()}}
+  const box=document.getElementById("rows");
+  for(const k of ["q","level","status","kind"]){const el=document.getElementById(k);el.oninput=()=>{filters[k]=el.value;shown=PAGE;box.innerHTML=rows()}}
+  box.onclick=e=>{if(e.target.id!=="more")return;const from=shown;shown+=PAGE;box.innerHTML=rows();box.querySelectorAll("li a")[from]?.focus()};
 }
 function parse(s){
   s=s.trim().replace(/,/g,".").replace(/−/g,"-");
