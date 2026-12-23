@@ -1,0 +1,134 @@
+const T={
+en:{intro:"Practice problems",sub:"Math, physics, chemistry and history. Pick a problem, answer it, see why.",math:"Math",physics:"Physics",chemistry:"Chemistry",history:"History",
+search:"Search problems",allS:"All subjects",allL:"All levels",allT:"Any status",l1:"Easy",l2:"Medium",l3:"Hard",solved:"Solved",tried:"Attempted",new:"Not started",
+status:"Status",problem:"Problem",subject:"Subject",level:"Level",none:"No problems match. Clear the search or change a filter.",back:"All problems",hint:"Hint",solution:"Solution",
+your:"Your answer",check:"Check answer",right:"Correct",wrong:"Not correct yet. Try again or open the hint.",empty:"Enter a number first, for example 2.5 or 1/2.",pick:"Choose an option first.",
+write:"Write your explanation",compare:"Compare with a model answer",short:"Write something first.",model:"Model answer",tick:"Tick each point your answer covers. All points ticked counts as solved.",saveCheck:"Save my check",partial:"Saved. Improve your answer to cover the missing points.",kind:"Answer type",allK:"All answer types",num:"Number",mc:"Choice",text:"Short answer",essay:"Explanation",notes:"Scratch paper",notesPh:"Work it out here",attempts:"Attempts",prev:"Previous",next:"Next",reset:"Reset progress",confirm:"Press again to erase all progress",local:"Progress is saved only in this browser.",sheet:"Answer sheet",of:"solved",q:"Question",all:"All",pts:"points",above:"Practice with",lead:"Math, physics, chemistry and history, one question at a time.",start:"Start solving",scroll:"SCROLL"},
+ka:{intro:"სავარჯიშო ამოცანები",sub:"მათემატიკა, ფიზიკა, ქიმია და ისტორია. აირჩიეთ ამოცანა, უპასუხეთ და ნახეთ ახსნა.",math:"მათემატიკა",physics:"ფიზიკა",chemistry:"ქიმია",history:"ისტორია",
+search:"ამოცანის ძებნა",allS:"ყველა საგანი",allL:"ყველა დონე",allT:"ყველა სტატუსი",l1:"მარტივი",l2:"საშუალო",l3:"რთული",solved:"ამოხსნილი",tried:"ნაცადი",new:"დაუწყებელი",
+status:"სტატუსი",problem:"ამოცანა",subject:"საგანი",level:"დონე",none:"ამოცანა ვერ მოიძებნა. წაშალეთ საძიებო სიტყვა ან შეცვალეთ ფილტრი.",back:"ყველა ამოცანა",hint:"მინიშნება",solution:"ამოხსნა",
+your:"თქვენი პასუხი",check:"შემოწმება",right:"სწორია",wrong:"ჯერ არ არის სწორი. სცადეთ თავიდან ან ნახეთ მინიშნება.",empty:"ჯერ ჩაწერეთ რიცხვი, მაგალითად 2.5 ან 1/2.",pick:"ჯერ აირჩიეთ ვარიანტი.",
+write:"დაწერეთ თქვენი ახსნა",compare:"ნიმუშთან შედარება",short:"ჯერ დაწერეთ პასუხი.",model:"ნიმუში პასუხი",tick:"მონიშნეთ, რომელ პუნქტებს მოიცავს თქვენი პასუხი. ყველა პუნქტის მონიშვნისას ამოცანა ამოხსნილად ითვლება.",saveCheck:"შეფასების შენახვა",partial:"შენახულია. შეავსეთ პასუხი დარჩენილი პუნქტებით.",kind:"პასუხის ტიპი",allK:"ყველა ტიპი",num:"რიცხვი",mc:"არჩევა",text:"მოკლე პასუხი",essay:"ახსნა",notes:"შავი ფურცელი",notesPh:"აქ იმუშავეთ",attempts:"ცდები",prev:"წინა",next:"შემდეგი",reset:"პროგრესის წაშლა",confirm:"ყველაფრის წასაშლელად დააჭირეთ ხელახლა",local:"პროგრესი ინახება მხოლოდ ამ ბრაუზერში.",sheet:"პასუხების ფურცელი",of:"ამოხსნილი",q:"კითხვა",all:"ყველა",pts:"ქულა",above:"ივარჯიშე",lead:"მათემატიკა, ფიზიკა, ქიმია და ისტორია, კითხვა კითხვის მიყოლებით.",start:"დაწყება",scroll:"ჩამოსქროლე"}};
+const SUBJECTS=["math","physics","chemistry","history"];
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let lang=load("px-lang",(navigator.language||"").startsWith("ka")?"ka":"en");
+let progressKey="px-progress", progress=load("px-progress",{}), notes=load("px-notes",{});
+const filters={q:"",subject:"",level:"",status:"",kind:""};
+const app=document.getElementById("app");
+const t=k=>T[lang][k];
+const status=p=>progress[p.id]?.solved?"solved":progress[p.id]?"tried":"new";
+const points=()=>PROBLEMS.reduce((n,p)=>n+(p.type!=="essay"&&status(p)==="solved"?p.level:0),0);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const option=(v,label,cur)=>`<option value="${v}"${v===cur?" selected":""}>${label}</option>`;
+
+const bubble=(p,extra="",n="")=>`<span class="bubble ${status(p)} ${extra}">${n}</span>`;
+function rows(){
+  const q=filters.q.trim().toLowerCase();
+  const list=PROBLEMS.filter(p=>(!filters.subject||p.subject===filters.subject)&&(!filters.level||p.level==filters.level)&&(!filters.status||status(p)===filters.status)&&(!filters.kind||p.type===filters.kind)&&(!q||(p[lang][0]+" "+p[lang][1]).toLowerCase().includes(q)));
+  if(!list.length)return `<li class="soft">${t("none")}</li>`;
+  return list.map(p=>`<li><a href="#${p.id}"><span role="img" aria-label="${t(status(p))}">${bubble(p)}</span><span>${esc(p[lang][0])}<br><span class="soft">${t(p.subject)}, ${t(p.type)}</span></span><span class="soft">${t("l"+p.level)}</span></a></li>`).join("");
+}
+const current=()=>PROBLEMS.find(p=>"#"+p.id===location.hash);
+function drawHero(){
+  const hero=document.getElementById("hero");
+  hero.hidden=!(location.hash===""||location.hash==="#home");
+  if(hero.hidden)return;
+  hero.innerHTML=`<div class="lead" style="margin:0">${t("above")}</div><h1 aria-label="Gandalf">${[..."GANDALF"].map((l,i)=>`<span aria-hidden="true" style="--i:${i}">${l}</span>`).join("")}</h1><p class="lead">${t("lead")}</p><button type="button" class="btn" data-go>${t("start")}</button><button type="button" class="scroll" data-go>${t("scroll")}</button><div class="subjects">${SUBJECTS.map(x=>`<button type="button" data-s="${x}">${t(x)}</button>`).join("")}</div>`;
+  hero.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>openSubject(b.dataset.s));
+  hero.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>document.getElementById("list").scrollIntoView());
+}
+function drawSheet(fresh){
+  const cur=current();
+  document.getElementById("sheet").innerHTML=`<h2>${t("sheet")}</h2><div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}, ${points()} ${t("pts")}</div>`+
+  SUBJECTS.map(sub=>`<div class="block">${t(sub)}<div class="bubbles">${PROBLEMS.filter(p=>p.subject===sub).map((p,i)=>`<a href="#${p.id}" title="${esc(p[lang][0])}" aria-label="${esc(p[lang][0])}: ${t(status(p))}">${bubble(p,(p===cur?"current ":"")+(p.id===fresh?"fill":""),i+1)}</a>`).join("")}</div></div>`).join("")+
+  (Account.loggedIn?"":`<p class="soft">${t("local")}</p><button type="button" class="btn" id="reset">${t("reset")}</button>`);
+  const r=document.getElementById("reset");let armed=false;
+  if(r)r.onclick=()=>{if(!armed){armed=true;r.textContent=t("confirm");return}progress={};save(progressKey,progress);render()};
+}
+function openSubject(x){filters.subject=x;if(location.hash!=="#problems")location.hash="problems";else render()}
+function drawTabs(){
+  const cur=current(), on=cur?cur.subject:filters.subject, tabs=document.getElementById("tabs");
+  tabs.hidden=Account.isPage();
+  tabs.innerHTML=["",...SUBJECTS].map(x=>`<button type="button" data-s="${x}" aria-pressed="${x===on}">${t(x||"all")}</button>`).join("");
+  tabs.querySelectorAll("button").forEach(b=>b.onclick=()=>openSubject(b.dataset.s));
+}
+function home(){
+  app.innerHTML=`<h1>${t("intro")}</h1><div class="soft">${t("sub")}</div>
+  <div class="filters">
+   <input id="q" type="search" placeholder="${t("search")}" aria-label="${t("search")}" value="${esc(filters.q)}">
+   <select id="level" aria-label="${t("level")}">${option("",t("allL"),filters.level)}${["1","2","3"].map(n=>option(n,t("l"+n),filters.level)).join("")}</select>
+   <select id="status" aria-label="${t("status")}">${option("",t("allT"),filters.status)}${["new","tried","solved"].map(x=>option(x,t(x),filters.status)).join("")}</select>
+   <select id="kind" aria-label="${t("kind")}">${option("",t("allK"),filters.kind)}${["num","mc","text","essay"].map(k=>option(k,t(k),filters.kind)).join("")}</select>
+  </div>
+  <ol id="rows">${rows()}</ol>`;
+  for(const k of ["q","level","status","kind"]){const el=document.getElementById(k);el.oninput=()=>{filters[k]=el.value;document.getElementById("rows").innerHTML=rows()}}
+}
+function parse(s){
+  s=s.trim().replace(/,/g,".").replace(/−/g,"-");
+  const m=s.match(/^(-?\d+(?:\.\d+)?)(?:\s*\/\s*(\d+(?:\.\d+)?))?$/);
+  return m?Number(m[1])/(m[2]?Number(m[2]):1):NaN;
+}
+const norm=s=>s.toLowerCase().replace(/₂/g,"2").replace(/[.,!?;:"'()]/g,"").replace(/\s+/g," ").trim();
+function solve(p){
+  const [title,text,hint,sol,opts]=p[lang], i=PROBLEMS.indexOf(p), prev=PROBLEMS[i-1], next=PROBLEMS[i+1];
+  const unit=p.unit?p.unit[lang==="en"?0:1]:"";
+  const written=()=>`<label for="w">${t("write")}</label><textarea id="w">${esc(notes[p.id+":w"]||"")}</textarea><button class="btn">${t("compare")}</button><div id="review"></div>`;
+  const input=p.type==="essay"?written():p.type==="mc"
+    ?`<fieldset style="border:0;padding:0;margin:0 0 10px"><legend>${t("your")}</legend>${opts.map((o,n)=>`<label class="opt"><input type="radio" name="o" value="${n}"> ${esc(o)}</label>`).join("")}</fieldset><button class="btn">${t("check")}</button>`
+    :`<div class="answer"><label for="a">${t("your")}</label><input id="a" autocomplete="off"><span>${unit}</span><button class="btn">${t("check")}</button></div>`;
+  const same=PROBLEMS.filter(x=>x.subject===p.subject);
+  app.innerHTML=`<div class="meta soft"><span>${t("q")} ${same.indexOf(p)+1} / ${same.length}, ${t("l"+p.level)}</span><span>${p.level} ${t("pts")}</span></div>
+    <h1>${esc(title)}</h1><p class="statement">${esc(text)}</p>
+    <details><summary>${t("hint")}</summary><p>${esc(hint)}</p></details>
+    <details id="sol"${p.type==="essay"?" hidden":""}><summary>${t("solution")}</summary><p>${esc(sol)}</p></details>
+    ${p.type==="essay"?"":`<label for="n" class="soft">${t("notes")}</label><textarea id="n" placeholder="${t("notesPh")}">${esc(notes[p.id]||"")}</textarea>`}
+    <form id="f">${input}</form>
+    <div class="result" id="res" role="status">${progress[p.id]?.solved?`<span class="ok">${t("solved")}</span>`:""}</div>
+    <p class="soft" id="att">${t("attempts")}: ${progress[p.id]?.n||0}</p>
+  <div class="pager"><span>${prev?`<a href="#${prev.id}">${t("prev")}</a>`:""}</span><a href="#problems">${t("back")}</a><span>${next?`<a href="#${next.id}">${t("next")}</a>`:""}</span></div>`;
+  const n=document.getElementById("n");if(n)n.oninput=e=>{notes[p.id]=e.target.value;save("px-notes",notes)};
+  const record=ok=>{
+    const old=progress[p.id]||{n:0};progress[p.id]={n:old.n+1,solved:old.solved||ok};save(progressKey,progress);
+    drawSheet(ok&&!old.solved?p.id:null);
+    document.getElementById("att").textContent=`${t("attempts")}: ${progress[p.id].n}`;
+  };
+  const w=document.getElementById("w");
+  if(w)w.oninput=()=>{notes[p.id+":w"]=w.value;save("px-notes",notes)};
+  document.getElementById("f").onsubmit=async e=>{
+    e.preventDefault();const res=document.getElementById("res");let ok;
+    if(p.type==="essay"){
+      if(!w.value.trim()){res.textContent=t("short");return}
+      res.textContent="";
+      const box=document.getElementById("review");
+      box.innerHTML=`<h2>${t("model")}</h2><p>${esc(sol)}</p><p class="soft">${t("tick")}</p>${opts.map(o=>`<label class="opt"><input type="checkbox"> ${esc(o)}</label>`).join("")}<button type="button" class="btn" id="grade">${t("saveCheck")}</button>`;
+      document.getElementById("grade").onclick=()=>{const ok=[...box.querySelectorAll("input")].every(c=>c.checked);record(ok);res.innerHTML=`<span class="${ok?"stamp":"bad"}">${t(ok?"solved":"partial")}</span>`};
+      return;
+    }
+    let given;
+    if(p.type==="text"){given=norm(document.getElementById("a").value);if(!given){res.textContent=t("short");return}}
+    else if(p.type==="mc"){const c=e.target.querySelector("input:checked");if(!c){res.textContent=t("pick");return}given=Number(c.value)}
+    else{given=parse(document.getElementById("a").value);if(Number.isNaN(given)){res.textContent=t("empty");return}}
+    if(Account.loggedIn){
+      // Logged in: the database decides, so scores cannot be faked from the page.
+      try{ok=await Account.check(p.id,given)}catch(err){res.textContent=err.message;return}
+      if(current()!==p)return;
+    }
+    else ok=p.type==="text"?[...p.en[4],...p.ka[4]].some(x=>norm(x)===given):p.type==="mc"?given===p.ans:Math.abs(given-p.ans)<=(p.tol??0.001);
+    record(ok);Account.bar();
+    res.innerHTML=`<span class="${ok?"stamp":"bad"}">${t(ok?"right":"wrong")}</span>`;
+    if(ok)document.getElementById("sol").open=true;
+  };
+}
+function render(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+  const p=current();
+  if(p)solve(p);else if(!Account.page())home();
+  Account.bar();
+  drawTabs();drawSheet();drawHero();
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save("px-lang",lang);render()});
+addEventListener("hashchange",()=>{render();scrollTo(0,0);app.classList.remove("turn");void app.offsetWidth;app.classList.add("turn")});
+render();
+Account.init();
