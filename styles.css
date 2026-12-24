@@ -102,4 +102,6 @@ th{color:var(--soft);font-weight:400}tr.me{font-weight:700;background:#303137}
 #account .join{border:1px solid var(--soft);padding:6px 16px}
 #account .join:hover,#account .join[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 @media(max-width:700px){#account{order:3;width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}#account span{display:none}#account .join{padding:5px 10px}}
-
+.groups{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:12px}
+.groups button{background:none;border:0;border-bottom:1px solid transparent;padding:3px 0;font-size:12px;color:var(--soft);cursor:pointer}
+.groups button:hover,.groups button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}

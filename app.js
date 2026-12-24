@@ -13,6 +13,8 @@ const SUBJECTS=["math","physics","chemistry","history"];
 PROBLEMS.sort((a,b)=>SUBJECTS.indexOf(a.subject)-SUBJECTS.indexOf(b.subject));
 const PAGE=25;
 let shown=PAGE;
+const GROUP=50; // numbered circles shown at a time on the answer sheet
+let group=null;
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let lang=load("px-lang",(navigator.language||"").startsWith("ka")?"ka":"en");
@@ -42,6 +44,11 @@ function drawHero(){
   hero.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>openSubject(b.dataset.s));
   hero.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>document.getElementById("list").scrollIntoView());
 }
+function circles(all,cur,fresh){
+  const g=group??Math.max(0,Math.floor(all.indexOf(cur)/GROUP));
+  const tabs=Array.from({length:Math.ceil(all.length/GROUP)},(_,i)=>`<button type="button" data-g="${i}" aria-pressed="${i===g}">${i*GROUP+1}–${Math.min(all.length,(i+1)*GROUP)}</button>`).join("");
+  return `<div class="groups">${tabs}</div><div class="bubbles">${all.slice(g*GROUP,(g+1)*GROUP).map((p,i)=>`<a href="#${p.id}" title="${esc(p[lang][0])}" aria-label="${g*GROUP+i+1}. ${esc(p[lang][0])}: ${t(status(p))}">${bubble(p,(p===cur?"current ":"")+(p.id===fresh?"fill":""),g*GROUP+i+1)}</a>`).join("")}</div>`;
+}
 function drawSheet(fresh){
   const cur=current();
   document.getElementById("sheet").innerHTML=`<h2>${t("sheet")}</h2><div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}, ${points()} ${t("pts")}</div>`+
@@ -49,9 +56,10 @@ function drawSheet(fresh){
     // Only the subject in use shows a bubble per question; the others show a bar.
     const all=PROBLEMS.filter(p=>p.subject===sub), done=all.filter(p=>status(p)==="solved").length, open=sub===(cur?cur.subject:filters.subject);
     return `<div class="block"><button type="button" class="line" data-s="${sub}"><span>${t(sub)}</span><span class="soft">${done} / ${all.length}</span></button><div class="bar"><i style="width:${100*done/all.length}%"></i></div>`+
-    (open?`<div class="bubbles">${all.map((p,i)=>`<a href="#${p.id}" title="${esc(p[lang][0])}" aria-label="${i+1}. ${esc(p[lang][0])}: ${t(status(p))}">${bubble(p,(p===cur?"current ":"")+(p.id===fresh?"fill":""),i+1)}</a>`).join("")}</div>`:"")+`</div>`}).join("")+
+    (open?circles(all,cur,fresh):"")+`</div>`}).join("")+
   (Account.loggedIn?"":`<p class="soft">${t("local")}</p><button type="button" class="btn" id="reset">${t("reset")}</button>`);
   document.querySelectorAll("#sheet [data-s]").forEach(b=>b.onclick=()=>openSubject(b.dataset.s));
+  document.querySelectorAll("#sheet [data-g]").forEach(b=>b.onclick=()=>{group=Number(b.dataset.g);drawSheet();document.querySelector(`#sheet [data-g="${group}"]`).focus()});
   const r=document.getElementById("reset");let armed=false;
   if(r)r.onclick=()=>{if(!armed){armed=true;r.textContent=t("confirm");return}progress={};save(progressKey,progress);render()};
 }
@@ -139,6 +147,7 @@ function render(){
   const p=current();
   if(p)solve(p);else if(!Account.page())home();
   Account.bar();
+  group=null;
   drawTabs();drawSheet();drawHero();
 }
 document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save("px-lang",lang);render()});
