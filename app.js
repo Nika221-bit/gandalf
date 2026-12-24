@@ -16,6 +16,7 @@ let page=1;
 const GROUP=50; // numbered circles shown at a time on the answer sheet
 let group=null;
 let lang=load("px-lang",(navigator.language||"").startsWith("ka")?"ka":"en");
+save("px-lang",lang); // the lessons and tests open in the same language
 let progressKey="px-progress", progress=load("px-progress",{}), notes=load("px-notes",{});
 const filters={q:"",subject:"",level:"",status:"",kind:""};
 const app=document.getElementById("app");

@@ -12,7 +12,11 @@
 <body>
 <header>
   <a class="brand" href="index.html" aria-label="Gandalf">GAN<br>DALF</a>
-  <nav id="account" aria-label="მენიუ"><a href="index.html#problems">ამოცანები</a><a href="lessons.html">გაკვეთილები</a><a href="#" aria-current="page">ტესტები</a></nav>
+  <nav id="account" data-label="Menu" aria-label="მენიუ"><a href="index.html#problems" data-ka="ამოცანები" data-en="Problems">ამოცანები</a><a href="lessons.html" data-ka="გაკვეთილები" data-en="Lessons">გაკვეთილები</a><a href="#" aria-current="page" data-ka="ტესტები" data-en="Tests">ტესტები</a></nav>
+  <div class="lang" role="group" aria-label="ენა / Language">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="ka">ქა</button>
+  </div>
   <button type="button" class="theme" id="theme"></button>
 </header>
 <div class="desk">
@@ -29,6 +33,7 @@
 <script src="questions/english.js"></script>
 <script src="questions/georgian.js"></script>
 <script src="questions/exam.js"></script>
+<script src="questions/exam-en.js"></script>
 <script src="school.js"></script>
 <script src="tests.js"></script>
 </body>

@@ -1,4 +1,4 @@
-// The tests page (tests.html), in Georgian only.
+// The tests page (tests.html).
 // Addresses: "" list of tests, #math-t2 one test (start, questions or result).
 const ROMAN=["I","II","III","IV","V","VI","VII","VIII","IX","X"];
 const app=document.getElementById("app"), sheet=document.getElementById("sheet");
@@ -9,7 +9,7 @@ const fmt=n=>String(Math.round(n*1e4)/1e4).replace("-","−");
 function choices(p){
   // The place of the right answer comes from the question's id, so it is spread evenly over the four options.
   let seed=[...p.id].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619)>>>0,2166136261); seed=(seed^(seed>>>13))>>>0;
-  const a=p.ans, size=Math.abs(a), whole=Number.isInteger(a), sign=p.unit?.[1];
+  const a=p.ans, size=Math.abs(a), whole=Number.isInteger(a);
   const show=n=>fmt(n)+unit(p);
   const turn=l=>[...l.slice(seed%l.length),...l.slice(0,seed%l.length)];
   let near, text=show, top=Infinity;
@@ -23,23 +23,25 @@ function choices(p){
   else{
     const step=whole?(size<10?1:size<30?2:size<100?5:10**Math.floor(Math.log10(size))/(size%100?10:2)):10**-(String(a).split(".")[1].length)*(size<1?1:5);
     near=[...turn([a-step,a+step,a/2,2*a,a+2*step,a-2*step]),a+3*step,a-3*step,a+4*step,a+5*step];
-    if(/ალბათობ/.test(topic(p)+p.ka[1]))top=1;else if(sign==="%"&&a<=100)top=100;
+    if(/ალბათობ/.test(topic(p)+p.ka[1]))top=1;else if(p.unit?.[1]==="%"&&a<=100)top=100;
   }
   const seen=new Set([text(a)]), low=[], high=[];
   for(const n of near)if(n<=top&&(a<0||(a?n>0:n>=0))&&(!whole||Number.isInteger(n))&&!seen.has(text(n))){seen.add(text(n));(n<a?low:high).push(n)}
   const before=Math.max(3-high.length,Math.min(seed%4,low.length));
   const values=[...low.slice(0,before),a,...high.slice(0,3-before)].sort((x,y)=>x-y);
-  return {opts:values.map(text),ans:values.indexOf(a)};
+  return {opts:()=>values.map(text),ans:values.indexOf(a)};
 }
 function asChoice(p){
   if(p.type==="mc")return p.id;
   const id=p.id+"-c", {opts,ans}=choices(p);
-  byId[id]={...p,id,base:p.id,type:"mc",ans,unit:undefined,ka:[p.ka[0],p.ka[1].replace(/ ჩაწერეთ (რიცხვი|წილადით)[^.]*\./,""),"",p.ka[3],opts]};
+  const now=lang, inLang=(l,text)=>{lang=l;return [p[l][0],text,"",p[l][3],opts()]};
+  byId[id]={...p,id,base:p.id,type:"mc",ans,unit:undefined,ka:inLang("ka",p.ka[1].replace(/ ჩაწერეთ (რიცხვი|წილადი|წილადით)[^.]*\./,"")),en:inLang("en",p.en[1].replace(/ (Write the number|Give the answer|Answer)[^.]*\./,""))};
+  lang=now;
   return id;
 }
 
 // Every test gets an equal share of each topic, and runs from easy to hard (history: from ancient to modern).
-const TESTS={};
+const TESTS={}, variant=v=>say(`${ROMAN[v]} ვარიანტი`,`variant ${ROMAN[v]}`);
 const spread=(list,n)=>Array.from({length:n},(_,i)=>list[Math.floor(i*list.length/n)]);
 for(const [key,s] of Object.entries(SUBJECTS)){
   const own=PROBLEMS.filter(p=>p.subject===key), names=s.inOrder||[...new Set(own.map(topic))];
@@ -54,7 +56,7 @@ for(const [key,s] of Object.entries(SUBJECTS)){
     const mine=used.filter((_,i)=>i%s.count===v);
     if(!s.inOrder)mine.sort((a,b)=>a.level-b.level);
     const id=key+(s.mc?"-v":"-t")+(v+1); // "-v": tests with the exam structure
-    TESTS[id]={id,subject:s,title:`${s.name}, ${ROMAN[v]} ვარიანტი`,
+    TESTS[id]={id,subject:s,get title(){return `${say(...s.name)}, ${variant(v)}`},
       ids:s.ready?own.filter(p=>p.variant===v).map(p=>p.id):[...mine.map(p=>s.mc?asChoice(p):p.id),...open.filter((_,i)=>i%s.count===v).map(p=>p.id)]};
     s.size=TESTS[id].ids.length;(s.tests??=[]).push(id);
   }
@@ -71,32 +73,33 @@ const time=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
 const left=run=>Math.max(0,Math.ceil((run.end-Date.now())/1000));
 
 function list(){
-  document.title="Gandalf: ტესტები აბიტურიენტებისთვის";
-  app.innerHTML=`<h1>ტესტები აბიტურიენტებისთვის</h1>
-  <p class="soft">აირჩიეთ საგანი და ვარიანტი.</p>
-  <ul class="exams">${Object.values(SUBJECTS).map(s=>`<li><div><h2>${s.name}</h2><span class="soft">${s.size} კითხვა, ${s.min} წუთი</span></div><div class="variants">${
+  document.title=say("Gandalf: ტესტები აბიტურიენტებისთვის","Gandalf: tests for the Georgian exams");
+  app.innerHTML=`<h1>${say("ტესტები აბიტურიენტებისთვის","Tests for the Georgian national exams")}</h1>
+  <p class="soft">${say("აირჩიეთ საგანი და ვარიანტი.","Choose a subject and a variant.")}</p>
+  <ul class="exams">${Object.values(SUBJECTS).map(s=>`<li><div><h2>${say(...s.name)}</h2><span class="soft">${say(`${s.size} კითხვა, ${s.min} წუთი`,`${s.size} questions, ${s.min} minutes`)}</span></div><div class="variants">${
     s.tests.map((id,v)=>{
-      const r=results[id], state=runs[id]?"გრძელდება":r?percent(r)+"%":"";
-      return `<a href="#${id}" class="${runs[id]?"open":r?"done":""}" aria-label="${s.name}, ${ROMAN[v]} ვარიანტი${state?", "+state:""}"><b>${ROMAN[v]}</b><span>${state}</span></a>`}).join("")}</div></li>`).join("")}</ul>
-  <p class="soft">ეს სავარჯიშო ტესტებია და არა ოფიციალური საგამოცდო ვარიანტები. თემები და კითხვების ტიპები 2026 წლის საგამოცდო პროგრამებსა და ვარიანტებს მიჰყვება, კითხვები და დრო კი ჩვენია.</p>`;
+      const r=results[id], state=runs[id]?say("გრძელდება","in progress"):r?percent(r)+"%":"";
+      return `<a href="#${id}" class="${runs[id]?"open":r?"done":""}" aria-label="${say(...s.name)}, ${variant(v)}${state?", "+state:""}"><b>${ROMAN[v]}</b><span>${state}</span></a>`}).join("")}</div></li>`).join("")}</ul>
+  <p class="soft">${say("ეს სავარჯიშო ტესტებია და არა ოფიციალური საგამოცდო ვარიანტები. თემები და კითხვების ტიპები 2026 წლის საგამოცდო პროგრამებსა და ვარიანტებს მიჰყვება, კითხვები და დრო კი ჩვენია.","These are practice tests, not official exam papers. The topics and question types follow the 2026 exam programmes and papers, but the questions and time limits are ours.")}</p>`;
   const done=Object.entries(results).filter(([id])=>TESTS[id]).sort((a,b)=>b[1].at-a[1].at);
-  sheet.innerHTML=`<h2>ჩემი შედეგები</h2>${done.length?`<p class="soft">დასრულებულია ${done.length} / ${Object.keys(TESTS).length} ტესტი</p>${
+  sheet.innerHTML=`<h2>${say("ჩემი შედეგები","My results")}</h2>${done.length?`<p class="soft">${say("დასრულებული ტესტები:","Finished tests:")} ${done.length} / ${Object.keys(TESTS).length}</p>${
     Object.values(SUBJECTS).map(s=>{
       const mine=done.filter(([id])=>TESTS[id].subject===s);if(!mine.length)return "";
       const avg=Math.round(mine.reduce((n,[,r])=>n+percent(r),0)/mine.length);
-      return `<div class="block"><div class="line" style="cursor:default"><span>${s.name}</span><span class="soft">${avg}%</span></div><div class="bar"><i style="width:${avg}%"></i></div></div>`}).join("")}`
-    :`<p class="soft">აქ გამოჩნდება თქვენი შედეგები საგნების მიხედვით.</p>`}<p class="soft">შედეგები ინახება მხოლოდ ამ ბრაუზერში.</p>`;
+      return `<div class="block"><div class="line" style="cursor:default"><span>${say(...s.name)}</span><span class="soft">${avg}%</span></div><div class="bar"><i style="width:${avg}%"></i></div></div>`}).join("")}`
+    :`<p class="soft">${say("აქ გამოჩნდება თქვენი შედეგები საგნების მიხედვით.","Your results for each subject will appear here.")}</p>`}<p class="soft">${say("შედეგები ინახება მხოლოდ ამ ბრაუზერში.","Results are saved only in this browser.")}</p>`;
 }
 
 function start(x){
-  app.innerHTML=`<p class="soft"><a href="#">ყველა ტესტი</a></p><h1>${x.title}</h1>
-  <p class="statement">${x.ids.length} კითხვა, ${x.subject.min} წუთი, ${total({ids:x.ids,points:x.subject.points})} ქულა</p>
-  <p>${x.subject.about}</p>
-  <ul class="rules"><li>დრო აითვლება ღილაკზე დაჭერისთანავე და გვერდის დახურვისას არ ჩერდება.</li>
-  <li>კითხვებს შორის თავისუფლად გადადით და პასუხები შეცვალეთ, სანამ ტესტს დაასრულებთ.</li>
-  <li>სწორ პასუხებს და განმარტებებს ტესტის ბოლოს ნახავთ.</li></ul>
-  <button type="button" class="btn" id="go">ტესტის დაწყება</button>`;
-  sheet.innerHTML=`<h2>თემები</h2><ul class="rules soft">${[...new Map(x.ids.map(id=>[topic(byId[id]),id]).reverse())].reverse().map(([n,id])=>`<li>${lesson(id,n)}</li>`).join("")}</ul>`;
+  const all=total({ids:x.ids,points:x.subject.points});
+  app.innerHTML=`<p class="soft"><a href="#">${say("ყველა ტესტი","All tests")}</a></p><h1>${x.title}</h1>
+  <p class="statement">${say(`${x.ids.length} კითხვა, ${x.subject.min} წუთი, ${all} ქულა`,`${x.ids.length} questions, ${x.subject.min} minutes, ${all} points`)}</p>
+  <p>${say(...x.subject.about)}</p>
+  <ul class="rules"><li>${say("დრო აითვლება ღილაკზე დაჭერისთანავე და გვერდის დახურვისას არ ჩერდება.","The clock starts when you press the button and does not stop if you close the page.")}</li>
+  <li>${say("კითხვებს შორის თავისუფლად გადადით და პასუხები შეცვალეთ, სანამ ტესტს დაასრულებთ.","You can move between questions and change your answers until you finish the test.")}</li>
+  <li>${say("სწორ პასუხებს და განმარტებებს ტესტის ბოლოს ნახავთ.","You will see the correct answers and explanations at the end.")}</li></ul>
+  <button type="button" class="btn" id="go">${say("ტესტის დაწყება","Start the test")}</button>`;
+  sheet.innerHTML=`<h2>${say("თემები","Topics")}</h2><ul class="rules soft">${[...new Map(x.ids.map(id=>[topic(byId[id]),id]).reverse())].reverse().map(([n,id])=>`<li>${lesson(id,topicName(n))}</li>`).join("")}</ul>`;
   document.getElementById("go").onclick=()=>{
     runs[x.id]={ids:x.ids,points:x.subject.points,answers:{},at:0,end:Date.now()+x.subject.min*60000};
     save("gt-runs",runs);render();
@@ -107,12 +110,12 @@ function question(x,run){
   const p=byId[run.ids[run.at]], a=run.answers[p.id];
   const go=n=>{run.at=n;save("gt-runs",runs);question(x,run);if(p.text&&byId[run.ids[n]].text===p.text)return;if(app.getBoundingClientRect().top<0)scrollTo(0,0)};
   app.innerHTML=`<div class="meta soft"><span>${x.title}</span><span>${run.at+1} / ${run.ids.length}<b class="mini"></b></span></div>
-  <h1>კითხვა ${run.at+1}</h1>${run.points?`<p class="soft">${worth(run,run.at)} ქულა</p>`:""}
-  ${p.text?`<p class="soft">${esc(p.task)}</p><div class="passage" tabindex="0">${passage(p)}</div>`:""}<p class="statement">${esc(p.ka[1])}</p>
+  <h1>${say("კითხვა","Question")} ${run.at+1}</h1>${run.points?`<p class="soft">${worth(run,run.at)} ${say("ქულა",worth(run,run.at)===1?"point":"points")}</p>`:""}
+  ${p.text?`<p class="soft">${esc(say(p.task,p.taskEn))}</p><div class="passage" tabindex="0">${passage(p)}</div>`:""}<p class="statement">${esc(q(p)[1])}</p>
   <form id="f">${p.type==="mc"
-    ?`<fieldset aria-label="პასუხები"${p.ka[4].length>4?' class="many"':""}>${p.ka[4].map((o,n)=>`<label class="opt"><input type="radio" name="o" value="${n}"${a===n?" checked":""}>${o===letters(p)[n]?"":`<span class="letter">${letters(p)[n]})</span> `}${esc(o)}</label>`).join("")}</fieldset>`
-    :`<div class="answer"><label for="a">პასუხი</label><input id="a" autocomplete="off" value="${esc(a??"")}"><span>${p.unit?p.unit[1]:""}</span></div><p class="soft">${p.type==="num"?"ჩაწერეთ რიცხვი. შეგიძლიათ გამოიყენოთ ათწილადი ან წილადი, მაგალითად 3/4.":"დიდ და პატარა ასოებს მნიშვნელობა არ აქვს."}</p>`}
-  <div class="pager"><button type="button" class="btn" id="prev"${run.at?"":" disabled"}>წინა</button><button class="btn" id="next">${run.at<run.ids.length-1?"შემდეგი":"დასრულება"}</button></div></form><div id="ask" role="status"></div>`;
+    ?`<fieldset aria-label="${say("პასუხები","Answers")}"${p.ka[4].length>4?' class="many"':""}>${q(p)[4].map((o,n)=>`<label class="opt"><input type="radio" name="o" value="${n}"${a===n?" checked":""}>${o===letters(p)[n]?"":`<span class="letter">${letters(p)[n]})</span> `}${esc(o)}</label>`).join("")}</fieldset>`
+    :`<div class="answer"><label for="a">${say("პასუხი","Answer")}</label><input id="a" autocomplete="off" value="${esc(a??"")}"><span>${sign(p)}</span></div><p class="soft">${p.type==="num"?say("ჩაწერეთ რიცხვი. შეგიძლიათ გამოიყენოთ ათწილადი ან წილადი, მაგალითად 3/4.","Type a number. You can use a decimal or a fraction, for example 3/4."):say("დიდ და პატარა ასოებს მნიშვნელობა არ აქვს.","Capital letters don't matter.")}</p>`}
+  <div class="pager"><button type="button" class="btn" id="prev"${run.at?"":" disabled"}>${say("წინა","Previous")}</button><button class="btn" id="next">${run.at<run.ids.length-1?say("შემდეგი","Next"):say("დასრულება","Finish")}</button></div></form><div id="ask" role="status"></div>`;
   const text=app.querySelector(".passage"), mark=text?.querySelector("mark");
   if(mark)text.scrollTop=mark.offsetTop-text.clientHeight/2;
   const keep=v=>{if(v===""||v===undefined)delete run.answers[p.id];else run.answers[p.id]=v;save("gt-runs",runs);bubbles()};
@@ -122,20 +125,20 @@ function question(x,run){
   const ask=()=>{
     const empty=run.ids.findIndex(id=>run.answers[id]===undefined), n=run.ids.filter(id=>run.answers[id]===undefined).length;
     const el=document.getElementById("ask");
-    el.innerHTML=`<p>${n?`უპასუხოდ დარჩა ${n} კითხვა.`:"ყველა კითხვას უპასუხეთ."} დავასრულოთ ტესტი?</p><button type="button" class="btn" id="yes">დიახ, დასრულება</button> <button type="button" class="link" id="no">${n?"უპასუხო კითხვაზე გადასვლა":"გაგრძელება"}</button>`;
+    el.innerHTML=`<p>${n?say(`უპასუხოდ დარჩა ${n} კითხვა.`,`Questions without an answer: ${n}.`):say("ყველა კითხვას უპასუხეთ.","You answered every question.")} ${say("დავასრულოთ ტესტი?","Finish the test?")}</p><button type="button" class="btn" id="yes">${say("დიახ, დასრულება","Yes, finish")}</button> <button type="button" class="link" id="no">${n?say("უპასუხო კითხვაზე გადასვლა","Go to an unanswered question"):say("გაგრძელება","Continue")}</button>`;
     document.getElementById("yes").onclick=()=>finish(x);
     document.getElementById("no").onclick=()=>n?go(empty):(el.innerHTML="");
     el.scrollIntoView({block:"nearest"});document.getElementById("yes").focus({preventScroll:true});
   };
   document.getElementById("f").onsubmit=e=>{e.preventDefault();run.at<run.ids.length-1?go(run.at+1):ask()};
 
-  sheet.innerHTML=`<h2>დარჩენილი დრო</h2><p id="clock" role="timer"></p><div class="bubbles"></div><p class="soft" id="count"></p><button type="button" class="btn" id="end">დასრულება</button>`;
+  sheet.innerHTML=`<h2>${say("დარჩენილი დრო","Time left")}</h2><p id="clock" role="timer"></p><div class="bubbles"></div><p class="soft" id="count"></p><button type="button" class="btn" id="end">${say("დასრულება","Finish")}</button>`;
   document.getElementById("end").onclick=ask;
   function bubbles(){
     const box=sheet.querySelector(".bubbles");
-    box.innerHTML=run.ids.map((id,i)=>`<button type="button" class="bubble ${run.answers[id]!==undefined?"solved":""} ${i===run.at?"current":""}" aria-label="კითხვა ${i+1}${run.answers[id]!==undefined?", პასუხი მონიშნულია":""}">${i+1}</button>`).join("");
+    box.innerHTML=run.ids.map((id,i)=>`<button type="button" class="bubble ${run.answers[id]!==undefined?"solved":""} ${i===run.at?"current":""}" aria-label="${say("კითხვა","Question")} ${i+1}${run.answers[id]!==undefined?say(", პასუხი მონიშნულია",", answered"):""}">${i+1}</button>`).join("");
     [...box.children].forEach((b,i)=>b.onclick=()=>go(i));
-    document.getElementById("count").textContent=`პასუხი გაცემულია: ${Object.keys(run.answers).length} / ${run.ids.length}`;
+    document.getElementById("count").textContent=`${say("პასუხი გაცემულია:","Answered:")} ${Object.keys(run.answers).length} / ${run.ids.length}`;
   }
   bubbles();tick();
   clearInterval(clock);clock=setInterval(tick,500);
@@ -157,21 +160,22 @@ function result(x,r){
   const ok=correct(r), wrong=r.ids.filter(id=>!right(byId[id],r.answers[id])), topics={};
   wrong.forEach(id=>{const n=topic(byId[id]);(topics[n]??=[]).push(id)});
   const items=onlyWrong&&wrong.length?wrong:r.ids;
-  app.innerHTML=`<p class="soft"><a href="#">ყველა ტესტი</a></p><h1>${x.title}</h1>
+  app.innerHTML=`<p class="soft"><a href="#">${say("ყველა ტესტი","All tests")}</a></p><h1>${x.title}</h1>
   <p class="score"><b>${score(r)}</b> / ${total(r)}</p>
-  <p class="soft">${r.points?"ქულა. ":""}სწორია ${ok} პასუხი ${r.ids.length}-დან. დახარჯული დრო: ${time(r.used)}</p>
-  <div class="tabs pick"><button type="button" data-w="1" aria-pressed="${items===wrong}"${wrong.length?"":" disabled"}>შეცდომები (${wrong.length})</button><button type="button" data-w="" aria-pressed="${items!==wrong}">ყველა კითხვა (${r.ids.length})</button></div>
+  <p class="soft">${r.points?say("ქულა. ","points. "):""}${say(`სწორია ${ok} პასუხი ${r.ids.length}-დან. დახარჯული დრო:`,`Correct answers: ${ok} out of ${r.ids.length}. Time used:`)} ${time(r.used)}</p>
+  <div class="tabs pick"><button type="button" data-w="1" aria-pressed="${items===wrong}"${wrong.length?"":" disabled"}>${say("შეცდომები","Mistakes")} (${wrong.length})</button><button type="button" data-w="" aria-pressed="${items!==wrong}">${say("ყველა კითხვა","All questions")} (${r.ids.length})</button></div>
   ${items.map(id=>{
     const p=byId[id], good=right(p,r.answers[id]);
-    return `<section class="check"><p class="soft">${r.ids.indexOf(id)+1}. ${esc(topic(p))}</p>${p.text&&r.ids.slice(0,r.ids.indexOf(id)).every(o=>byId[o].text!==p.text||!items.includes(o))?`<details><summary>ტექსტი</summary><div class="passage">${esc(p.text)}</div></details>`:""}<p class="q">${esc(p.ka[1])}</p>
-    <p class="${good?"ok":"no"}">თქვენი პასუხი: ${esc(shown(p,r.answers[id]))}</p>${good?"":`<p>სწორი პასუხი: <b>${esc(answer(p))}</b></p>`}${p.ka[3]?`<p class="soft">${esc(p.ka[3])}</p>`:""}</section>`}).join("")}`;
+    return `<section class="check"><p class="soft">${r.ids.indexOf(id)+1}. ${esc(topicName(topic(p)))}</p>${p.text&&r.ids.slice(0,r.ids.indexOf(id)).every(o=>byId[o].text!==p.text||!items.includes(o))?`<details><summary>${say("ტექსტი","Text")}</summary><div class="passage">${esc(p.text)}</div></details>`:""}<p class="q">${esc(q(p)[1])}</p>
+    <p class="${good?"ok":"no"}">${say("თქვენი პასუხი:","Your answer:")} ${esc(shown(p,r.answers[id]))}</p>${good?"":`<p>${say("სწორი პასუხი:","Correct answer:")} <b>${esc(answer(p))}</b></p>`}${q(p)[3]?`<p class="soft">${esc(q(p)[3])}</p>`:""}</section>`}).join("")}`;
   app.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{onlyWrong=!!b.dataset.w;result(x,r);app.querySelector(`[data-w="${b.dataset.w}"]`).focus({preventScroll:true})});
-  sheet.innerHTML=`<h2>გასამეორებელი თემები</h2>${wrong.length?`<ul class="topics">${Object.entries(topics).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>`<li>${lesson(l[0],n)}<span class="soft">${l.length}</span></li>`).join("")}</ul>`:`<p class="soft">ყველა პასუხი სწორია.</p>`}
-  <button type="button" class="btn" id="again">თავიდან დაწყება</button>`;
+  sheet.innerHTML=`<h2>${say("გასამეორებელი თემები","Topics to repeat")}</h2>${wrong.length?`<ul class="topics">${Object.entries(topics).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>`<li>${lesson(l[0],topicName(n))}<span class="soft">${l.length}</span></li>`).join("")}</ul>`:`<p class="soft">${say("ყველა პასუხი სწორია.","Every answer is correct.")}</p>`}
+  <button type="button" class="btn" id="again">${say("თავიდან დაწყება","Start again")}</button>`;
   document.getElementById("again").onclick=()=>{start(x);scrollTo(0,0)};
 }
 
 function render(){
+  translatePage();
   clearInterval(clock);
   const x=test();
   if(!x)return list();

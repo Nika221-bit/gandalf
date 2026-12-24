@@ -12,11 +12,15 @@
 <body>
 <header>
   <a class="brand" href="index.html" aria-label="Gandalf">GAN<br>DALF</a>
-  <nav id="account" aria-label="მენიუ"><a href="index.html#problems">ამოცანები</a><a href="#" aria-current="page">გაკვეთილები</a><a href="tests.html">ტესტები</a></nav>
+  <nav id="account" data-label="Menu" aria-label="მენიუ"><a href="index.html#problems" data-ka="ამოცანები" data-en="Problems">ამოცანები</a><a href="#" aria-current="page" data-ka="გაკვეთილები" data-en="Lessons">გაკვეთილები</a><a href="tests.html" data-ka="ტესტები" data-en="Tests">ტესტები</a></nav>
+  <div class="lang" role="group" aria-label="ენა / Language">
+    <button type="button" data-lang="en">EN</button>
+    <button type="button" data-lang="ka">ქა</button>
+  </div>
   <button type="button" class="theme" id="theme"></button>
 </header>
 <div class="desk">
-  <div class="paper"><nav id="tabs" class="tabs" aria-label="საგნები"></nav><main id="app"></main></div>
+  <div class="paper"><nav id="tabs" class="tabs" data-label="Subjects" aria-label="საგნები"></nav><main id="app"></main></div>
   <aside id="sheet"></aside>
 </div>
 <script src="common.js"></script>
@@ -29,6 +33,7 @@
 <script src="questions/english.js"></script>
 <script src="questions/georgian.js"></script>
 <script src="questions/exam.js"></script>
+<script src="questions/exam-en.js"></script>
 <script src="school.js"></script>
 <script src="lessons/add.js"></script>
 <script src="lessons/georgian.js"></script>
@@ -37,6 +42,11 @@
 <script src="lessons/history.js"></script>
 <script src="lessons/physics.js"></script>
 <script src="lessons/chemistry.js"></script>
+<script src="lessons/math-en.js"></script>
+<script src="lessons/history-en.js"></script>
+<script src="lessons/physics-en.js"></script>
+<script src="lessons/chemistry-en.js"></script>
+<script src="lessons/english-en.js"></script>
 <script src="lessons.js"></script>
 </body>
 </html>
