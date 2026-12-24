@@ -16,8 +16,20 @@ function themeLabel(){
   b.title=ka?(light?"მუქი რეჟიმი":"ღია რეჟიმი"):(light?"Dark mode":"Light mode");
   b.setAttribute("aria-label",b.title);
 }
-document.getElementById("theme").onclick=()=>{
+document.getElementById("theme").onclick=e=>{
   const next=document.documentElement.dataset.theme==="light"?"dark":"light";
-  document.documentElement.dataset.theme=next;save("px-theme",next);themeLabel();
+  const apply=()=>{document.documentElement.dataset.theme=next;themeLabel()};
+  save("px-theme",next);
+  if(!document.startViewTransition||matchMedia("(prefers-reduced-motion:reduce)").matches)return apply();
+  // The new theme opens as a circle from the middle of the button.
+  const b=e.currentTarget.getBoundingClientRect(), x=b.left+b.width/2, y=b.top+b.height/2;
+  const r=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
+  const root=document.documentElement;
+  root.classList.add("switching"); // buttons and tabs change at once, without their own fade
+  const change=document.startViewTransition(apply);
+  change.finished.finally(()=>root.classList.remove("switching"));
+  change.ready.then(()=>root.animate(
+    {clipPath:[`circle(0 at ${x}px ${y}px)`,`circle(${r}px at ${x}px ${y}px)`]},
+    {duration:550,easing:"cubic-bezier(.4,0,.2,1)",pseudoElement:"::view-transition-new(root)"})).catch(()=>{});
 };
 themeLabel();

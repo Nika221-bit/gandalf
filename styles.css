@@ -183,3 +183,6 @@ aside .btn{display:inline-block}.hide{position:absolute;clip-path:inset(50%);wid
 .topics a:hover,.rules a:hover{background:none;padding:0;text-decoration-color:currentColor}
 .rules li a{display:inline;padding:0;border:0;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
 @media(max-width:700px){.lesson{font-size:16px}.picks{grid-template-columns:1fr}.lesson .rule,.example{padding-left:14px;padding-right:14px}}
+/* the circle itself is drawn in common.js */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.switching *{transition:none!important}
