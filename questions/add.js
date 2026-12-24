@@ -6,7 +6,9 @@
 // IMPORTANT: add new rows only at the END of a file. Saved scores depend on the order.
 const UNITS={"km/h":"კმ/სთ","m/s":"მ/წმ","m/s²":"მ/წმ²",m:"მ",cm:"სმ",s:"წმ",h:"სთ",min:"წთ",N:"ნ",J:"ჯ",kJ:"კჯ",W:"ვტ",kWh:"კვტ·სთ",V:"ვ",A:"ა","Ω":"ომი",C:"კ","µC":"მკკ",Pa:"პა",kPa:"კპა",
 kg:"კგ",g:"გ",L:"ლ",K:"K","°C":"°C","°":"°","%":"%",Hz:"ჰც",atm:"ატმ","kg·m/s":"კგ·მ/წმ","N/m":"ნ/მ","g/cm³":"გ/სმ³","g/mol":"გ/მოლი",mol:"მოლი","mol/L":"მოლი/ლ",GEL:"ლარი",D:"დპტრ",BC:"ძვ. წ.",km:"კმ",days:"დღე",MJ:"მჯ",mL:"მლ","N·m":"ნ·მ","µF":"მკფ","N/C":"ნ/კ"};
+const ALL_TOPICS={}; // the "-more" files use the topics of the first file of their subject
 function addQuestions(subject,topics,rows){
+  topics=ALL_TOPICS[subject]=Object.assign(ALL_TOPICS[subject]||{},topics);
   const first=PROBLEMS.filter(p=>p.subject===subject).length+1;
   rows.forEach(([topic,level,en,ka,a,sol,unit],i)=>{
     const [tEn,tKa,hEn,hKa]=topics[topic], [sEn,sKa=sEn]=sol.split("|");

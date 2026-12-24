@@ -13,7 +13,7 @@ const SUBJECTS=["math","physics","chemistry","history","english"];
 PROBLEMS.sort((a,b)=>SUBJECTS.indexOf(a.subject)-SUBJECTS.indexOf(b.subject));
 const PAGE=25;
 let page=1;
-const GROUP=50; // numbered circles shown at a time on the answer sheet
+const GROUP=100; // numbered circles shown at a time on the answer sheet
 let group=null;
 let lang=load("px-lang",(navigator.language||"").startsWith("ka")?"ka":"en");
 save("px-lang",lang); // the lessons and tests open in the same language

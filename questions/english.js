@@ -3,6 +3,7 @@
 //           or {e:[points a good text covers], k:[the same in Georgian]} for writing tasks
 //   solution is optional: by default it is the completed sentence.
 // IMPORTANT: add new rows only at the END. Saved scores depend on the order.
+let addEnglish;
 {
 const topics={
 ps:["Present Simple","Present Simple (აწმყო განუსაზღვრელი)","He, she, it take -s. Use do and does in questions and negatives.","he, she, it-თან ზმნას ემატება -s. კითხვასა და უარყოფაში გამოიყენეთ do ან does."],
@@ -242,10 +243,11 @@ const rows=[
 ];
 const PICK=["Choose the correct option.","აირჩიეთ სწორი ვარიანტი."], GAP=["Write the missing word or words.","ჩაწერეთ გამოტოვებული სიტყვა ან სიტყვები."],
  FORM=["Put the word in brackets into the right form.","ფრჩხილებში მოცემული სიტყვა ჩასვით სწორ ფორმაში."], REPLY=["Write a short answer in English.","დაწერეთ მოკლე პასუხი ინგლისურად."], TEXT=["Write your text in English.","ტექსტი დაწერეთ ინგლისურად."];
-addQuestions("english",topics,rows.map(([topic,level,text,a,sol])=>{
+addEnglish=list=>addQuestions("english",topics,list.map(([topic,level,text,a,sol])=>{
   const typed=typeof a==="string", first=Array.isArray(a)?a[0]:typed?a.split("/")[0]:"", gap=text.includes("___");
   const task=a.e?TEXT:Array.isArray(a)?PICK:gap?GAP:typed&&/\(/.test(text)?FORM:REPLY;
   const done=sol||(gap?(first==="–"?text.replace("___ ",""):text.replace("___",first)):task===FORM?text.replace(/ ?\([^)]*\)/,(first[0]==="'"?"":" ")+first):first);
   return [topic,level,text+"\n"+task[0],text+"\n"+task[1],a.e||typeof a==="number"?a:typed?{t:a.split("/")}:{c:a},done];
 }));
+addEnglish(rows);
 }

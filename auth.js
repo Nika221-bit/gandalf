@@ -23,8 +23,12 @@ async function setUser(next){
   progressKey=user?"px-progress-"+user.id:"px-progress";
   progress=load(progressKey,{});
   if(user){
-    const {data}=await db.from("solves").select("problem_id");
-    (data||[]).forEach(r=>progress[r.problem_id]={n:progress[r.problem_id]?.n||1,solved:true});
+    // The server gives at most 1000 rows at a time.
+    for(let from=0;;from+=1000){
+      const {data}=await db.from("solves").select("problem_id").order("problem_id").range(from,from+999);
+      (data||[]).forEach(r=>progress[r.problem_id]={n:progress[r.problem_id]?.n||1,solved:true});
+      if((data||[]).length<1000)break;
+    }
     save(progressKey,progress);
   }
   render();
