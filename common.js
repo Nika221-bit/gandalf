@@ -1,4 +1,4 @@
-// Helpers used by both pages: app.js (problems) and tests.js (tests).
+// Helpers used by every page: problems, tests and lessons.
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};

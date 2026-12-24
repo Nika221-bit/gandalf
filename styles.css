@@ -110,7 +110,7 @@ th{color:var(--soft);font-weight:400}tr.me{font-weight:700;background:var(--hove
 #account a[aria-current=page]{border-color:var(--ink)}
 #account .join{border:1px solid var(--soft);padding:6px 16px}
 #account .join:hover,#account .join[aria-current=page]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-@media(max-width:700px){#account{order:3;width:100%;flex-wrap:wrap;justify-content:space-between;gap:4px 12px}#account span{display:none}#account .join{padding:5px 10px}}
+@media(max-width:900px){#account{order:3;width:100%;flex-wrap:wrap;gap:4px 18px}#account span{flex-basis:100%;height:0;overflow:hidden}#account .join{padding:5px 10px}}
 .groups{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:12px}
 .groups button{background:none;border:0;border-bottom:1px solid transparent;padding:3px 0;font-size:12px;color:var(--soft);cursor:pointer}
 .groups button:hover,.groups button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
@@ -141,7 +141,7 @@ button.bubble.solved{background:var(--ink)}
 .check{border-bottom:1px solid var(--line);padding:18px 0}.check p{margin:4px 0}.check .q{white-space:pre-line;font-size:18px}
 .topics{list-style:none;margin:12px 0 20px;padding:0}.topics li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
 .mini{display:none}
-@media(max-width:700px){.tabs.pick{margin:20px -16px 0}.paper h1{font-size:25px;letter-spacing:.03em}nav#account{justify-content:flex-start;gap:22px}.mini{display:inline;color:var(--ink);margin-left:12px;font-variant-numeric:tabular-nums}:lang(ka) #account{gap:4px 8px;font-size:12.5px}:lang(ka) #account .join{padding:5px 7px}:lang(ka) nav#account{gap:22px;font-size:14px}}
+@media(max-width:700px){.tabs.pick{margin:20px -16px 0}.paper h1{font-size:25px;letter-spacing:.03em}nav#account{justify-content:flex-start;gap:22px}.mini{display:inline;color:var(--ink);margin-left:12px;font-variant-numeric:tabular-nums}:lang(ka) #account{gap:4px 14px;font-size:13px}:lang(ka) #account .join{padding:5px 7px}:lang(ka) nav#account{gap:22px;font-size:14px}}
 /* light and dark switch */
 .theme{width:34px;height:34px;padding:0;background:none;border:0;cursor:pointer;display:grid;place-items:center;margin:0 -8px 0 -14px}
 .theme::before{content:"";width:16px;height:16px;border-radius:50%;border:1.5px solid var(--soft);background:linear-gradient(90deg,var(--soft) 50%,transparent 50%);transition:transform .35s}
@@ -154,3 +154,32 @@ button.bubble.solved{background:var(--ink)}
 .many{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:0 24px}
 .many:has(.opt:nth-child(7):last-child),.many:has(.opt:nth-child(8):last-child){grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 @media(max-width:700px){.passage{max-height:46vh;padding:12px 14px}.many{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
+/* lessons.html */
+.lesson{font-size:17px;line-height:1.75;margin-top:18px}
+.lesson>p{margin:0 0 14px;max-width:70ch}
+.lesson h2,#practice h2{font-size:21px;line-height:1.35;margin:34px 0 12px}
+.lesson ul,#points ul{padding-left:20px;margin:0 0 16px}.lesson li,#points li{margin:5px 0;max-width:70ch}
+.lesson .rule,#points .rule{background:var(--strip);padding:12px 18px;margin:0 0 14px;max-width:none;font-weight:500}
+.rule+.rule{margin-top:-14px!important;padding-top:0!important}
+.example{border:1px solid var(--line);padding:14px 18px 4px;margin:0 0 16px}.example p{margin:0 0 10px;font-weight:500}
+.example details p{font-weight:400;margin:8px 0}.example summary{color:var(--soft);font-size:15px}.example summary:hover{color:var(--ink)}
+.wide{overflow-x:auto;margin:0 0 18px}.wide td,.wide th{padding:8px 14px 8px 0;vertical-align:top}.wide th{font-size:14px}
+#practice{scroll-margin-top:80px;border-top:1px solid var(--line);margin-top:36px}#practice .meta{align-items:baseline;margin:0}#practice h2{margin:24px 0 4px}
+.task{border-bottom:1px solid var(--line);padding:18px 0 16px;outline:0}.task>p{margin:8px 0 0}.task .again{margin-top:8px;font-size:14px}
+#practice .q{white-space:pre-line;font-size:18px;margin:0 0 12px}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px}
+.pick-one{background:none;border:1px solid var(--line);padding:9px 14px;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
+.pick-one:hover:enabled{border-color:var(--ink);background:var(--hover)}.pick-one:disabled{cursor:default}
+.pick-one.yes{border-color:var(--ok);color:var(--ok)}.pick-one.wrong{border-color:var(--bad);color:var(--bad)}
+.pick-one.yes .letter,.pick-one.wrong .letter{color:inherit}
+.task .answer{margin-top:0}.task .answer input{flex:0 1 240px}.task .hint:empty{display:none}
+.more{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;padding:22px 0}
+.end{margin-top:26px;padding-top:24px;align-items:center;gap:20px}
+#practice textarea{min-height:290px;margin:12px 0 20px}#points{margin-top:20px}
+.plan{margin-top:12px}.plan li a{grid-template-columns:22px 1fr;gap:10px;padding:8px 2px;font-size:14px;line-height:1.4}.plan li a:hover{padding-left:6px}
+.plan [aria-current]{font-weight:700}
+aside .btn{display:inline-block}.hide{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.topics a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;display:inline;padding:0;border:0}
+.topics a:hover,.rules a:hover{background:none;padding:0;text-decoration-color:currentColor}
+.rules li a{display:inline;padding:0;border:0;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+@media(max-width:700px){.lesson{font-size:16px}.picks{grid-template-columns:1fr}.lesson .rule,.example{padding-left:14px;padding-right:14px}}

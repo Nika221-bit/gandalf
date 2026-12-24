@@ -1,42 +1,11 @@
 // The tests page (tests.html), in Georgian only.
 // Addresses: "" list of tests, #math-t2 one test (start, questions or result).
-// Subjects with "mc" follow the structure of the 2026 exam papers: "mc" multiple-choice questions
-// worth 1 point, then harder problems with a typed answer worth "open" points each.
-// The others have 25 questions. "about" says how our test differs from the real exam.
-// "skip" holds topics and questions outside the 2026 exam programme; the problems page still has them.
-const ids=(prefix,...n)=>n.map(x=>prefix+x);
-const SUBJECTS={
-georgian:{name:"ქართული ენა და ლიტერატურა",min:25,about:"ტესტი ამოწმებს ლიტერატურის, გრამატიკისა და ლექსიკის ცოდნას. ნამდვილ გამოცდაზე ტექსტის რედაქტირება, წაკითხული ტექსტის გააზრება და თემის წერაა, რასაც ეს ტესტი ვერ შეამოწმებს."},
-math:{name:"მათემატიკა",min:180,mc:37,open:[3,3,4,4],skip:["წარმოებული","ინტეგრალი","ზღვარი","მატრიცები და კომპლექსური რიცხვები"],
-  about:"სტრუქტურა 2026 წლის ვარიანტს მიჰყვება: 37 არჩევითი კითხვა და 4 ამოცანა, სულ 51 ქულა. გამოცდაზე ბოლო 4 ამოცანას სრული ამოხსნა სჭირდება, აქ კი მხოლოდ პასუხი მოწმდება."},
-englishExam:{name:"ინგლისური ენა",min:100,ready:ENGLISH_EXAMS.length,
-  about:"ტესტში ხუთი ნაწილია: ორი ტექსტის გაგებაზე, სიტყვების ჩასმა, ტექსტის შევსება და დიალოგი. გამოცდაზე ამას ემატება მოსმენა და 120–170-სიტყვიანი ესე."},
-english:{name:"ინგლისური: გრამატიკა და ლექსიკა",min:25,skip:PROBLEMS.filter(p=>/^If (I had known|he had left)/.test(p.en?.[1])).map(p=>p.id),about:"მოკლე სავარჯიშო ტესტი ცალკეულ წინადადებებზე."},
-history:{name:"ისტორია",min:90,mc:35,inOrder:["ძველი სამყარო","შუა საუკუნეები","ახალი ისტორია","XIX საუკუნე","მსოფლიო ომები","XX საუკუნე","საქართველოს ისტორია"],
-  skip:["მეცნიერება და კულტურა",...ids("hist-",1,22,34,38,50,96,97,100,102,124,127,128,129,134,135,138,139,150,158,161,162,163,174,182,183,184,192,197,198,199)],
-  about:"გამოცდის მსგავსად ტესტში 35 არჩევითი კითხვაა. გამოცდაზე ამას ემატება რუკა, ისტორიული ანალიზი და წყაროზე მუშაობა."},
-physics:{name:"ფიზიკა",min:150,mc:35,open:[3,5,5,5],skip:["ატომი და ბირთვი",...ids("phys-",64,107,154,172)],
-  about:"35 არჩევითი კითხვა და 4 ამოცანა, როგორც 2026 წლის ვარიანტში. გამოცდაზე არის შესაბამისობის ორი დავალებაც, ამოცანებს კი ამოხსნა სჭირდება. აქ მხოლოდ პასუხი მოწმდება."},
-chemistry:{name:"ქიმია",min:120,mc:30,open:[3,3,4,4],
-  about:"30 არჩევითი კითხვა, როგორც 2026 წლის ვარიანტში, და 4 ამოცანა. გამოცდაზე 10 ღია დავალებაა, მათ შორის რეაქციების ტოლობები და ნაერთების დასახელება."}
-};
-// The first questions of each subject have titles of their own. These are the topics they belong to.
-const TOPICS={"math-1":"წრფივი განტოლებები","math-2":"არითმეტიკული პროგრესია","math-3":"კვადრატული განტოლებები","math-4":"ალბათობა","math-5":"წარმოებული","math-6":"გაყოფადობა","math-7":"პლანიმეტრია",
-"phys-1":"თანაბარი მოძრაობა","phys-2":"ძალები","phys-3":"ელექტრული დენი","phys-4":"თავისუფალი ვარდნა","phys-5":"მუშაობა და ენერგია","phys-6":"ელექტრული წრედები","phys-7":"ფიზიკის ცნებები",
-"chem-1":"ელემენტების სიმბოლოები","chem-2":"მოლური მასა","chem-3":"მჟავები და ფუძეები","chem-4":"რეაქციის გათანაბრება","chem-5":"მოლი","chem-6":"მჟავები და ფუძეები","chem-7":"ნივთიერებები და რეაქციები",
-"hist-1":"XX საუკუნე","hist-2":"ძველი სამყარო","hist-3":"საქართველოს ისტორია","hist-4":"შუა საუკუნეები","hist-5":"შუა საუკუნეები","hist-6":"შუა საუკუნეები","hist-7":"საქართველოს ისტორია"};
-const ROMAN=["I","II","III","IV","V","VI","VII","VIII","IX","X"], LETTERS=["ა","ბ","გ","დ"], LATIN=[..."ABCDEFGHIJKLMN"];
-const byId=Object.fromEntries(PROBLEMS.map(p=>[p.id,p]));
-const topic=p=>TOPICS[p.base||p.id]||p.ka[0];
+const ROMAN=["I","II","III","IV","V","VI","VII","VIII","IX","X"];
 const app=document.getElementById("app"), sheet=document.getElementById("sheet");
 let runs=load("gt-runs",{}), results=load("gt-results",{}), clock=null, onlyWrong=true;
 
-// "40%" and "70°" have no space, "5 კგ" does.
-const unit=p=>p.unit?(/^[%°]$/.test(p.unit[1])?"":" ")+p.unit[1]:"";
-
 // In the exam numbers are chosen from four options, so the wrong ones are worked out here.
 const fmt=n=>String(Math.round(n*1e4)/1e4).replace("-","−");
-function fraction(n){for(let d=2;d<100;d++)if(Math.abs(n*d-Math.round(n*d))<1e-9)return [Math.round(n*d),d]}
 function choices(p){
   // The place of the right answer comes from the question's id, so it is spread evenly over the four options.
   let seed=[...p.id].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619)>>>0,2166136261); seed=(seed^(seed>>>13))>>>0;
@@ -96,26 +65,10 @@ const worth=(r,i)=>r.points?.[i]??1;
 const total=r=>r.ids.reduce((n,_,i)=>n+worth(r,i),0);
 const score=r=>r.ids.reduce((n,id,i)=>n+(right(byId[id],r.answers[id])?worth(r,i):0),0);
 const percent=r=>Math.round(100*score(r)/total(r));
-const letters=p=>p.subject==="englishExam"?LATIN:LETTERS;
-const passage=p=>esc(p.text).replace(p.gap||"\0",`<mark>${p.gap}</mark>`);
+// Opens the lesson that teaches this question.
+const lesson=(id,text)=>`<a href="lessons.html#q=${byId[id].base||id}">${esc(text)}</a>`;
 const time=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
 const left=run=>Math.max(0,Math.ceil((run.end-Date.now())/1000));
-
-function right(p,a){
-  if(a===undefined||a==="")return false;
-  const given=p.type==="mc"?a:p.type==="text"?norm(a):parse(a);
-  return p.type==="text"?[...(p.en?.[4]||[]),...p.ka[4]].some(x=>norm(x)===given):isRight(p,given);
-}
-function shown(p,a){
-  if(a===undefined||a==="")return "უპასუხოდ";
-  return p.type==="mc"?`${letters(p)[a]}${p.ka[4][a]===letters(p)[a]?"":") "+p.ka[4][a]}`:a+unit(p);
-}
-function answer(p){
-  if(p.type==="mc")return shown(p,p.ans);
-  if(p.type==="text")return p.subject==="english"?p.en[4][0]:p.ka[4].find(x=>/[ა-ჰ]/.test(x))||[...p.en[4],...p.ka[4]][0];
-  const n=Math.round(p.ans*1000)/1000;
-  return String(n).replace("-","−")+unit(p);
-}
 
 function list(){
   document.title="Gandalf: ტესტები აბიტურიენტებისთვის";
@@ -143,7 +96,7 @@ function start(x){
   <li>კითხვებს შორის თავისუფლად გადადით და პასუხები შეცვალეთ, სანამ ტესტს დაასრულებთ.</li>
   <li>სწორ პასუხებს და განმარტებებს ტესტის ბოლოს ნახავთ.</li></ul>
   <button type="button" class="btn" id="go">ტესტის დაწყება</button>`;
-  sheet.innerHTML=`<h2>თემები</h2><ul class="rules soft">${[...new Set(x.ids.map(id=>topic(byId[id])))].map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`;
+  sheet.innerHTML=`<h2>თემები</h2><ul class="rules soft">${[...new Map(x.ids.map(id=>[topic(byId[id]),id]).reverse())].reverse().map(([n,id])=>`<li>${lesson(id,n)}</li>`).join("")}</ul>`;
   document.getElementById("go").onclick=()=>{
     runs[x.id]={ids:x.ids,points:x.subject.points,answers:{},at:0,end:Date.now()+x.subject.min*60000};
     save("gt-runs",runs);render();
@@ -202,7 +155,7 @@ function finish(x){
 
 function result(x,r){
   const ok=correct(r), wrong=r.ids.filter(id=>!right(byId[id],r.answers[id])), topics={};
-  wrong.forEach(id=>{const n=topic(byId[id]);topics[n]=(topics[n]||0)+1});
+  wrong.forEach(id=>{const n=topic(byId[id]);(topics[n]??=[]).push(id)});
   const items=onlyWrong&&wrong.length?wrong:r.ids;
   app.innerHTML=`<p class="soft"><a href="#">ყველა ტესტი</a></p><h1>${x.title}</h1>
   <p class="score"><b>${score(r)}</b> / ${total(r)}</p>
@@ -213,7 +166,7 @@ function result(x,r){
     return `<section class="check"><p class="soft">${r.ids.indexOf(id)+1}. ${esc(topic(p))}</p>${p.text&&r.ids.slice(0,r.ids.indexOf(id)).every(o=>byId[o].text!==p.text||!items.includes(o))?`<details><summary>ტექსტი</summary><div class="passage">${esc(p.text)}</div></details>`:""}<p class="q">${esc(p.ka[1])}</p>
     <p class="${good?"ok":"no"}">თქვენი პასუხი: ${esc(shown(p,r.answers[id]))}</p>${good?"":`<p>სწორი პასუხი: <b>${esc(answer(p))}</b></p>`}${p.ka[3]?`<p class="soft">${esc(p.ka[3])}</p>`:""}</section>`}).join("")}`;
   app.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{onlyWrong=!!b.dataset.w;result(x,r);app.querySelector(`[data-w="${b.dataset.w}"]`).focus({preventScroll:true})});
-  sheet.innerHTML=`<h2>გასამეორებელი თემები</h2>${wrong.length?`<ul class="topics">${Object.entries(topics).sort((a,b)=>b[1]-a[1]).map(([n,c])=>`<li><span>${esc(n)}</span><span class="soft">${c}</span></li>`).join("")}</ul>`:`<p class="soft">ყველა პასუხი სწორია.</p>`}
+  sheet.innerHTML=`<h2>გასამეორებელი თემები</h2>${wrong.length?`<ul class="topics">${Object.entries(topics).sort((a,b)=>b[1].length-a[1].length).map(([n,l])=>`<li>${lesson(l[0],n)}<span class="soft">${l.length}</span></li>`).join("")}</ul>`:`<p class="soft">ყველა პასუხი სწორია.</p>`}
   <button type="button" class="btn" id="again">თავიდან დაწყება</button>`;
   document.getElementById("again").onclick=()=>{start(x);scrollTo(0,0)};
 }
