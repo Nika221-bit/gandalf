@@ -3,16 +3,16 @@ en:{intro:"Practice problems",sub:"Math, physics, chemistry, history and English
 search:"Search problems",allS:"All subjects",allL:"All levels",allT:"Any status",l1:"Easy",l2:"Medium",l3:"Hard",solved:"Solved",tried:"Attempted",new:"Not started",
 status:"Status",problem:"Problem",subject:"Subject",level:"Level",none:"No problems match. Clear the search or change a filter.",back:"All problems",hint:"Hint",solution:"Solution",
 your:"Your answer",check:"Check answer",right:"Correct",wrong:"Not correct yet. Try again or open the hint.",empty:"Enter a number first, for example 2.5 or 1/2.",pick:"Choose an option first.",
-write:"Write your explanation",compare:"Compare with a model answer",short:"Write something first.",model:"Model answer",tick:"Tick each point your answer covers. All points ticked counts as solved.",saveCheck:"Save my check",partial:"Saved. Improve your answer to cover the missing points.",kind:"Answer type",allK:"All answer types",num:"Number",mc:"Choice",text:"Short answer",essay:"Explanation",notes:"Scratch paper",notesPh:"Work it out here",attempts:"Attempts",prev:"Previous",next:"Next",reset:"Reset progress",confirm:"Press again to erase all progress",local:"Progress is saved only in this browser.",sheet:"Answer sheet",of:"solved",q:"Question",all:"All",pts:"points",more:"Show more",found:"questions",above:"Practice with",lead:"Math, physics, chemistry, history and English, one question at a time.",start:"Start solving",scroll:"SCROLL"},
+write:"Write your explanation",compare:"Compare with a model answer",short:"Write something first.",model:"Model answer",tick:"Tick each point your answer covers. All points ticked counts as solved.",saveCheck:"Save my check",partial:"Saved. Improve your answer to cover the missing points.",kind:"Answer type",allK:"All answer types",num:"Number",mc:"Choice",text:"Short answer",essay:"Explanation",notes:"Scratch paper",notesPh:"Work it out here",attempts:"Attempts",prev:"Previous",next:"Next",reset:"Reset progress",confirm:"Press again to erase all progress",local:"Progress is saved only in this browser.",sheet:"Answer sheet",of:"solved",q:"Question",all:"All",pts:"points",pages:"Pages",found:"questions",above:"Practice with",lead:"Math, physics, chemistry, history and English, one question at a time.",start:"Start solving",scroll:"SCROLL"},
 ka:{intro:"სავარჯიშო ამოცანები",sub:"მათემატიკა, ფიზიკა, ქიმია, ისტორია და ინგლისური. აირჩიეთ ამოცანა, უპასუხეთ და ნახეთ ახსნა.",math:"მათემატიკა",physics:"ფიზიკა",chemistry:"ქიმია",history:"ისტორია",english:"ინგლისური",
 search:"ამოცანის ძებნა",allS:"ყველა საგანი",allL:"ყველა დონე",allT:"ყველა სტატუსი",l1:"მარტივი",l2:"საშუალო",l3:"რთული",solved:"ამოხსნილი",tried:"ნაცადი",new:"დაუწყებელი",
 status:"სტატუსი",problem:"ამოცანა",subject:"საგანი",level:"დონე",none:"ამოცანა ვერ მოიძებნა. წაშალეთ საძიებო სიტყვა ან შეცვალეთ ფილტრი.",back:"ყველა ამოცანა",hint:"მინიშნება",solution:"ამოხსნა",
 your:"თქვენი პასუხი",check:"შემოწმება",right:"სწორია",wrong:"ჯერ არ არის სწორი. სცადეთ თავიდან ან ნახეთ მინიშნება.",empty:"ჯერ ჩაწერეთ რიცხვი, მაგალითად 2.5 ან 1/2.",pick:"ჯერ აირჩიეთ ვარიანტი.",
-write:"დაწერეთ თქვენი ახსნა",compare:"ნიმუშთან შედარება",short:"ჯერ დაწერეთ პასუხი.",model:"ნიმუში პასუხი",tick:"მონიშნეთ, რომელ პუნქტებს მოიცავს თქვენი პასუხი. ყველა პუნქტის მონიშვნისას ამოცანა ამოხსნილად ითვლება.",saveCheck:"შეფასების შენახვა",partial:"შენახულია. შეავსეთ პასუხი დარჩენილი პუნქტებით.",kind:"პასუხის ტიპი",allK:"ყველა ტიპი",num:"რიცხვი",mc:"არჩევა",text:"მოკლე პასუხი",essay:"ახსნა",notes:"შავი ფურცელი",notesPh:"აქ იმუშავეთ",attempts:"ცდები",prev:"წინა",next:"შემდეგი",reset:"პროგრესის წაშლა",confirm:"ყველაფრის წასაშლელად დააჭირეთ ხელახლა",local:"პროგრესი ინახება მხოლოდ ამ ბრაუზერში.",sheet:"პასუხების ფურცელი",of:"ამოხსნილი",q:"კითხვა",all:"ყველა",pts:"ქულა",more:"მეტის ჩვენება",found:"კითხვა",above:"ივარჯიშე",lead:"მათემატიკა, ფიზიკა, ქიმია, ისტორია და ინგლისური, კითხვა კითხვის მიყოლებით.",start:"დაწყება",scroll:"ჩამოსქროლე"}};
+write:"დაწერეთ თქვენი ახსნა",compare:"ნიმუშთან შედარება",short:"ჯერ დაწერეთ პასუხი.",model:"ნიმუში პასუხი",tick:"მონიშნეთ, რომელ პუნქტებს მოიცავს თქვენი პასუხი. ყველა პუნქტის მონიშვნისას ამოცანა ამოხსნილად ითვლება.",saveCheck:"შეფასების შენახვა",partial:"შენახულია. შეავსეთ პასუხი დარჩენილი პუნქტებით.",kind:"პასუხის ტიპი",allK:"ყველა ტიპი",num:"რიცხვი",mc:"არჩევა",text:"მოკლე პასუხი",essay:"ახსნა",notes:"შავი ფურცელი",notesPh:"აქ იმუშავეთ",attempts:"ცდები",prev:"წინა",next:"შემდეგი",reset:"პროგრესის წაშლა",confirm:"ყველაფრის წასაშლელად დააჭირეთ ხელახლა",local:"პროგრესი ინახება მხოლოდ ამ ბრაუზერში.",sheet:"პასუხების ფურცელი",of:"ამოხსნილი",q:"კითხვა",all:"ყველა",pts:"ქულა",pages:"გვერდები",found:"კითხვა",above:"ივარჯიშე",lead:"მათემატიკა, ფიზიკა, ქიმია, ისტორია და ინგლისური, კითხვა კითხვის მიყოლებით.",start:"დაწყება",scroll:"ჩამოსქროლე"}};
 const SUBJECTS=["math","physics","chemistry","history","english"];
 PROBLEMS.sort((a,b)=>SUBJECTS.indexOf(a.subject)-SUBJECTS.indexOf(b.subject));
 const PAGE=25;
-let shown=PAGE;
+let page=1;
 const GROUP=50; // numbered circles shown at a time on the answer sheet
 let group=null;
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
@@ -28,12 +28,21 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const option=(v,label,cur)=>`<option value="${v}"${v===cur?" selected":""}>${label}</option>`;
 
 const bubble=(p,extra="",n="")=>`<span class="bubble ${status(p)} ${extra}">${n}</span>`;
+// First, last and the pages around the current one; "…" stands for the rest.
+function pageNumbers(last){
+  const near=[...new Set([1,2,3,4].filter(()=>page<4).concat([page-1,page,page+1],[last-3,last-2,last-1,last].filter(()=>page>last-3),1,last))].filter(n=>n>=1&&n<=last).sort((a,b)=>a-b);
+  const list=near.flatMap((n,i)=>{const gap=i?n-near[i-1]:1;return gap===2?[n-1,n]:gap>2?["…",n]:[n]});
+  const button=(n,label,name,off)=>`<button type="button" data-page="${n}"${name?` aria-label="${name}"`:""}${off?" disabled":""}${n===page&&!name?' aria-current="page"':""}>${label}</button>`;
+  return `<nav class="pages" aria-label="${t("pages")}">${button(page-1,"‹",t("prev"),page===1)}${list.map(n=>n==="…"?"<span>…</span>":button(n,n)).join("")}${button(page+1,"›",t("next"),page===last)}</nav>`;
+}
 function rows(){
   const q=filters.q.trim().toLowerCase();
   const list=PROBLEMS.filter(p=>(!filters.subject||p.subject===filters.subject)&&(!filters.level||p.level==filters.level)&&(!filters.status||status(p)===filters.status)&&(!filters.kind||p.type===filters.kind)&&(!q||(p[lang][0]+" "+p[lang][1]).toLowerCase().includes(q)));
   if(!list.length)return `<li class="soft">${t("none")}</li>`;
-  return `<li class="soft count">${list.length} ${t("found")}</li>`+list.slice(0,shown).map(p=>`<li><a href="#${p.id}"><span role="img" aria-label="${t(status(p))}">${bubble(p)}</span><span class="item">${esc(p[lang][0])}<span class="soft clip">${esc(p[lang][1])}</span></span><span class="soft">${t("l"+p.level)}</span></a></li>`).join("")+
-    (list.length>shown?`<li class="more"><button type="button" class="btn" id="more">${t("more")}</button></li>`:"");
+  const last=Math.ceil(list.length/PAGE);
+  page=Math.min(page,last);
+  return `<li class="soft count">${list.length} ${t("found")}</li>`+list.slice((page-1)*PAGE,page*PAGE).map(p=>`<li><a href="#${p.id}"><span role="img" aria-label="${t(status(p))}">${bubble(p)}</span><span class="item">${esc(p[lang][0])}<span class="soft clip">${esc(p[lang][1])}</span></span><span class="soft">${t("l"+p.level)}</span></a></li>`).join("")+
+    (last>1?`<li>${pageNumbers(last)}</li>`:"");
 }
 const current=()=>PROBLEMS.find(p=>"#"+p.id===location.hash);
 function drawHero(){
@@ -63,7 +72,7 @@ function drawSheet(fresh){
   const r=document.getElementById("reset");let armed=false;
   if(r)r.onclick=()=>{if(!armed){armed=true;r.textContent=t("confirm");return}progress={};save(progressKey,progress);render()};
 }
-function openSubject(x){filters.subject=x;shown=PAGE;if(location.hash!=="#problems")location.hash="problems";else render()}
+function openSubject(x){filters.subject=x;page=1;if(location.hash!=="#problems")location.hash="problems";else render()}
 function drawTabs(){
   const cur=current(), on=cur?cur.subject:filters.subject, tabs=document.getElementById("tabs");
   tabs.hidden=Account.isPage();
@@ -82,8 +91,14 @@ function home(){
   </div>
   <ol id="rows">${rows()}</ol>`;
   const box=document.getElementById("rows");
-  for(const k of ["q","level","status","kind"]){const el=document.getElementById(k);el.oninput=()=>{filters[k]=el.value;shown=PAGE;box.innerHTML=rows()}}
-  box.onclick=e=>{if(e.target.id!=="more")return;const from=shown;shown+=PAGE;box.innerHTML=rows();box.querySelectorAll("li a")[from]?.focus()};
+  for(const k of ["q","level","status","kind"]){const el=document.getElementById(k);el.oninput=()=>{filters[k]=el.value;page=1;box.innerHTML=rows()}}
+  box.onclick=e=>{
+    const n=e.target.closest("[data-page]")?.dataset.page;
+    if(!n)return;
+    page=Number(n);box.innerHTML=rows();
+    document.getElementById("list").scrollIntoView();
+    box.querySelector("[aria-current=page]").focus({preventScroll:true});
+  };
 }
 function parse(s){
   s=s.trim().replace(/,/g,".").replace(/−/g,"-");
