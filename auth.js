@@ -38,7 +38,7 @@ async function setUser(next){
   progressKey=user?"px-progress-"+user.id:"px-progress";
   progress=load(progressKey,{});
   if(user){
-    me=(await db.from("profiles").select("avatar,admin").eq("id",user.id).maybeSingle()).data||{};
+    me=(await db.from("profiles").select("avatar,admin").eq("id",user.id).maybeSingle()).data||{off:true}; // off: database/social.sql has not been run yet
     // The server gives at most 1000 rows at a time.
     for(let from=0;;from+=1000){
       const {data}=await db.from("solves").select("problem_id").order("problem_id").range(from,from+999);
@@ -52,12 +52,12 @@ async function setUser(next){
 function form(){
   if(user){
     app.innerHTML=`<div class="card">${face(name(),picture(),"big")}<div><h1>${esc(name())}</h1><p class="soft">${w("hi")} ${esc(user.email)}</p><p class="statement">${points()} ${t("pts")}</p></div></div>
-    <p class="acts"><label class="btn" id="pick">${w(me.avatar?"change":"add")}<input type="file" class="hide" accept="image/jpeg,image/png,image/webp"></label>${me.avatar?`<button type="button" class="link" id="nopic">${w("remove")}</button>`:""}</p>
-    <p class="soft">${w("pic")}</p><p class="soft" id="picmsg" role="status"></p>
+    ${me.off?"":`<p class="acts"><label class="btn" id="pick">${w(me.avatar?"change":"add")}<input type="file" class="hide" accept="image/jpeg,image/png,image/webp"></label>${me.avatar?`<button type="button" class="link" id="nopic">${w("remove")}</button>`:""}</p>
+    <p class="soft">${w("pic")}</p><p class="soft" id="picmsg" role="status"></p>`}
     <button type="button" class="btn" id="out">${w("logout")}</button>${me.admin?'<section id="mod"></section>':""}`;
     const say=k=>{const m=document.getElementById("picmsg");if(m)m.textContent=k?w(k):""}, pick=document.querySelector("#pick input");
     const done=v=>{me.avatar=v;bar();if(location.hash==="#login")form()};
-    pick.onchange=async()=>{
+    if(pick)pick.onchange=async()=>{
       const file=pick.files[0], id=user.id;let blob;
       if(!file)return;
       say();pick.disabled=true;

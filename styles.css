@@ -272,7 +272,7 @@ aside.panel.open{transform:none;visibility:visible;box-shadow:0 0 0 100vmax #000
 .acts{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px}
 #pick{position:relative}#pick:focus-within{outline:2px solid var(--strong);outline-offset:3px}
 #mod{border-top:1px solid var(--line);margin-top:32px;padding-top:10px}#mod ul,#said{list-style:none;margin:0;padding:0}
-#comments details{padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}#comments+.pager{border-top:0;padding-top:0}
+#comments details{padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}#comments:not(:empty)+.pager{border-top:0;padding-top:0}
 #say textarea{min-height:98px;margin-top:6px;display:block}#say p{margin:8px 0 12px}#say{margin-bottom:22px}#told:empty{display:none}
 .comment{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line)}.comment>div{flex:1;min-width:0}.comment p{margin:0}.comment b{color:var(--ink);font-weight:500;margin-right:6px}
 .comment .said{white-space:pre-line;overflow-wrap:anywhere;margin:2px 0 4px}#said>li.soft{padding:12px 0}

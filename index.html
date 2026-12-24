@@ -8,7 +8,8 @@
 <meta name="claude:search" content="A bilingual English and Georgian practice site for math, physics, chemistry, history and English problems, similar to LeetCode. You filter problems, submit answers, get instant checking with hints and solutions, and track progress in your browser.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+Georgian:wght@400;500;700&display=swap">
 <script>try{if(localStorage.getItem("px-theme")==='"light"')document.documentElement.dataset.theme="light"}catch{}</script>
-<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css?v=14f83e209c">
 </head>
 <body>
 <header>
@@ -26,23 +27,9 @@
   <div class="paper"><nav id="tabs" class="tabs"></nav><main id="app"></main></div>
   <aside id="sheet" tabindex="-1"></aside>
 </div>
-<script src="common.js"></script>
-<script src="problems.js"></script>
-<script src="questions/add.js"></script>
-<script src="questions/math.js"></script>
-<script src="questions/physics.js"></script>
-<script src="questions/chemistry.js"></script>
-<script src="questions/history.js"></script>
-<script src="questions/english.js"></script>
-<script src="questions/math-more.js"></script>
-<script src="questions/physics-more.js"></script>
-<script src="questions/chemistry-more.js"></script>
-<script src="questions/history-more.js"></script>
-<script src="questions/english-more.js"></script>
+<!-- scripts -->
+<script src="site/base.js?v=5081904ac9"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script>
-<script src="auth.js"></script>
-<script src="comments.js"></script>
-<script src="app.js"></script>
+<script src="site/practice.js?v=55d57e06ee"></script>
 </body>
 </html>

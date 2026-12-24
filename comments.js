@@ -28,6 +28,7 @@ function show(p){
     if(fresh)last=null;
     const {data,error}=await Account.call("problem_comments",{p_id:p.id,p_before:last});
     if(!open())return;
+    if(error?.code==="PGRST202"){box.innerHTML="";return} // the database has no comments yet: run database/social.sql
     if(error){if(fresh)list.innerHTML=`<li class="soft">${w("down")}</li>`;else if(told)told.textContent=w("fail");return}
     if(fresh){box.querySelector("#many").textContent=data.length?`(${data[0].total})`:"";list.innerHTML=data.length?"":`<li class="soft">${w("none")}</li>`}
     list.insertAdjacentHTML("beforeend",data.map(c=>row(c,(c.mine||Account.admin?button("del",w("del")):"")+(!c.mine&&Account.loggedIn?button("report",w("report")):""))).join(""));
