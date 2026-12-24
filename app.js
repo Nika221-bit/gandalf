@@ -15,8 +15,6 @@ const PAGE=25;
 let page=1;
 const GROUP=50; // numbered circles shown at a time on the answer sheet
 let group=null;
-const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
-const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
 let lang=load("px-lang",(navigator.language||"").startsWith("ka")?"ka":"en");
 let progressKey="px-progress", progress=load("px-progress",{}), notes=load("px-notes",{});
 const filters={q:"",subject:"",level:"",status:"",kind:""};
@@ -24,7 +22,6 @@ const app=document.getElementById("app");
 const t=k=>T[lang][k];
 const status=p=>progress[p.id]?.solved?"solved":progress[p.id]?"tried":"new";
 const points=()=>PROBLEMS.reduce((n,p)=>n+(p.type!=="essay"&&status(p)==="solved"?p.level:0),0);
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const option=(v,label,cur)=>`<option value="${v}"${v===cur?" selected":""}>${label}</option>`;
 
 const bubble=(p,extra="",n="")=>`<span class="bubble ${status(p)} ${extra}">${n}</span>`;
@@ -100,12 +97,6 @@ function home(){
     box.querySelector("[aria-current=page]").focus({preventScroll:true});
   };
 }
-function parse(s){
-  s=s.trim().replace(/,/g,".").replace(/−/g,"-");
-  const m=s.match(/^(-?\d+(?:\.\d+)?)(?:\s*\/\s*(\d+(?:\.\d+)?))?$/);
-  return m?Number(m[1])/(m[2]?Number(m[2]):1):NaN;
-}
-const norm=s=>s.toLowerCase().replace(/₂/g,"2").replace(/[.,!?;:"'’‘`()]/g,"").replace(/\s+/g," ").trim();
 function solve(p){
   const [title,text,hint,sol,opts]=p[lang], i=PROBLEMS.indexOf(p), prev=PROBLEMS[i-1], next=PROBLEMS[i+1];
   const unit=p.unit?p.unit[lang==="en"?0:1]:"";
@@ -150,7 +141,7 @@ function solve(p){
       try{ok=await Account.check(p.id,given)}catch(err){res.textContent=err.message;return}
       if(current()!==p)return;
     }
-    else ok=p.type==="text"?[...p.en[4],...p.ka[4]].some(x=>norm(x)===given):p.type==="mc"?given===p.ans:Math.abs(given-p.ans)<=(p.tol??0.001);
+    else ok=isRight(p,given);
     record(ok);Account.bar();
     res.innerHTML=`<span class="${ok?"stamp":"bad"}">${t(ok?"right":"wrong")}</span>`;
     if(ok)document.getElementById("sol").open=true;
