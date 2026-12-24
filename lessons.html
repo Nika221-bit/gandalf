@@ -2,7 +2,8 @@
 <html lang="ka">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f2024">
 <title>Gandalf: გაკვეთილები აბიტურიენტებისთვის</title>
 <meta name="description" content="მოკლე გაკვეთილები ეროვნული გამოცდებისთვის: წესი, მაგალითი და სავარჯიშო კითხვები ექვს საგანში.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+Georgian:wght@400;500;700&display=swap">
@@ -12,7 +13,7 @@
 <body>
 <header>
   <a class="brand" href="index.html" aria-label="Gandalf">GAN<br>DALF</a>
-  <nav id="account" data-label="Menu" aria-label="მენიუ"><a href="index.html#problems" data-ka="ამოცანები" data-en="Problems">ამოცანები</a><a href="#" aria-current="page" data-ka="გაკვეთილები" data-en="Lessons">გაკვეთილები</a><a href="tests.html" data-ka="ტესტები" data-en="Tests">ტესტები</a></nav>
+  <nav id="account" data-label="Menu" aria-label="მენიუ"><a href="index.html#problems" data-ka="ამოცანები" data-en="Problems">ამოცანები</a><a href="#" aria-current="page" data-ka="გაკვეთილები" data-en="Lessons">გაკვეთილები</a><a href="tests.html" data-ka="ტესტები" data-en="Tests">ტესტები</a><a class="phone" href="index.html#leaderboard" data-ka="რეიტინგი" data-en="Leaderboard">რეიტინგი</a><a class="phone" href="index.html#login" data-ka="ანგარიში" data-en="Account">ანგარიში</a></nav>
   <div class="lang" role="group" aria-label="ენა / Language">
     <button type="button" data-lang="en">EN</button>
     <button type="button" data-lang="ka">ქა</button>
@@ -21,7 +22,7 @@
 </header>
 <div class="desk">
   <div class="paper"><nav id="tabs" class="tabs" data-label="Subjects" aria-label="საგნები"></nav><main id="app"></main></div>
-  <aside id="sheet"></aside>
+  <aside id="sheet" tabindex="-1"></aside>
 </div>
 <script src="common.js"></script>
 <script src="problems.js"></script>

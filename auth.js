@@ -14,6 +14,7 @@ const name=()=>user?.user_metadata?.username||user?.email;
 
 function bar(){
   const link=(to,label,cls="")=>`<a href="#${to}"${cls?` class="${cls}"`:""}${location.hash==="#"+to||(to==="problems"&&current())?' aria-current="page"':""}>${label}</a>`;
+  document.getElementById("score").textContent=`${points()} ${t("pts")}`;
   document.getElementById("account").innerHTML=link("problems",w("list"))+`<a href="lessons.html">${w("lessons")}</a><a href="tests.html">${w("tests")}</a>`+link("leaderboard",w("board"))+`<span>${points()} ${t("pts")}</span>`+
     (user?link("login",esc(name())):link("login",w("login"))+link("register",w("register"),"join"));
 }

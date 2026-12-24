@@ -62,16 +62,16 @@ function list(subject){
 function lesson(x){
   document.title="Gandalf: "+title(x);
   const mine=LESSONS[x.subject], next=mine[x.n];
-  app.innerHTML=`<p class="soft"><a href="#${x.subject}">${tab(x.subject)}: ${say("ყველა გაკვეთილი","all lessons")}</a></p><h1>${esc(title(x))}</h1>
+  app.innerHTML=`<p class="soft where"><a href="#${x.subject}">${tab(x.subject)}: ${say("ყველა გაკვეთილი","all lessons")}</a>${pull(`${x.n} / ${mine.length}`)}</p><h1>${esc(title(x))}</h1>
   <article class="lesson">${body(say(x.text,x.textEn))}</article>
   <section id="practice" aria-label="${say("სავარჯიშო","Practice")}"></section>
   <div class="pager end"><button type="button" class="btn" id="done">${read[x.id]?(next?say("შემდეგი გაკვეთილი","Next lesson"):say("ყველა გაკვეთილი","All lessons")):next?say("გავიგე, შემდეგი გაკვეთილი","Got it, next lesson"):say("გავიგე, ყველა გაკვეთილი","Got it, all lessons")}</button>${read[x.id]?`<button type="button" class="link" id="undo">${say("მონიშვნის მოხსნა","Mark as not read")}</button>`:""}</div>`;
   document.getElementById("done").onclick=()=>{read[x.id]=1;save("gl-read",read);location.hash=next?next.id:x.subject};
   const undo=document.getElementById("undo");
   if(undo)undo.onclick=()=>{delete read[x.id];save("gl-read",read);location.hash=x.subject};
-  sheet.innerHTML=`<h2>${tab(x.subject)}</h2><ol class="plan">${mine.map(l=>`<li><a href="#${l.id}"${l===x?' aria-current="page"':""}><span class="bubble ${read[l.id]?"solved":""}">${l.n}</span><span>${esc(title(l))}</span></a></li>`).join("")}</ol>`;
+  sheet.innerHTML=`${sheetTop(tab(x.subject),say("დახურვა","Close"))}<ol class="plan">${mine.map(l=>`<li><a href="#${l.id}"${l===x?' aria-current="page"':""}><span class="bubble ${read[l.id]?"solved":""}">${l.n}</span><span>${esc(title(l))}</span></a></li>`).join("")}</ol>`;
   const here=sheet.querySelector("[aria-current]");
-  if(sheet.scrollHeight>sheet.clientHeight)sheet.scrollTop=here.offsetTop-sheet.clientHeight/2;
+  if(!isPhone()&&sheet.scrollHeight>sheet.clientHeight)sheet.scrollTop=here.offsetTop-sheet.clientHeight/2;
   if(x.write)writing(x);else practice(x,Math.max(PART,Math.ceil(x.pool.filter(p=>answers[p.id]!==undefined).length/PART)*PART));
 }
 
@@ -90,7 +90,7 @@ function task(p,i,status){
   const el=document.getElementById("t-"+p.id), a=answers[p.id], done=a!==undefined, good=done&&right(p,a), l=letters(p);
   el.innerHTML=`<p class="q">${i+1}. ${esc(q(p)[1])}</p>${p.type==="mc"
     ?`<div class="picks">${q(p)[4].map((o,n)=>`<button type="button" class="pick-one ${done&&n===p.ans?"yes":done&&n===a?"wrong":""}" data-n="${n}"${done?" disabled":""}><span class="letter">${l[n]})</span> ${esc(o)}</button>`).join("")}</div>`
-    :`<form class="answer"><label for="a-${p.id}">${say("პასუხი","Answer")}</label><input id="a-${p.id}" autocomplete="off" value="${esc(a??"")}"${done?" readonly":""}><span>${sign(p)}</span>${done?"":`<button class="btn">${say("შემოწმება","Check")}</button>`}</form><p class="soft hint"></p>`}
+    :`<form class="answer"><label for="a-${p.id}">${say("პასუხი","Answer")}</label><input id="a-${p.id}" autocomplete="off" ${typing(p)} value="${esc(a??"")}"${done?" readonly":""}><span>${sign(p)}</span>${done?"":signKeys(p)}${done?"":`<button class="btn">${say("შემოწმება","Check")}</button>`}</form><p class="soft hint"></p>`}
   ${done?`<p class="${good?"ok":"no"}">${good?say("სწორია","Correct"):say("არასწორია","Wrong")+(p.type==="mc"?"":`. ${say("სწორი პასუხი:","Correct answer:")} ${esc(answer(p))}`)}</p>${q(p)[3]?`<p class="soft">${esc(q(p)[3])}</p>`:""}${good?"":`<button type="button" class="link again">${say("ხელახლა ცდა","Try again")}</button>`}`:""}`;
   const set=v=>{if(v===undefined)delete answers[p.id];else answers[p.id]=v;save("gl-answers",answers);task(p,i,status);status()};
   el.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{set(Number(b.dataset.n));el.tabIndex=-1;el.focus({preventScroll:true})});
@@ -124,6 +124,7 @@ function render(){
   if(at.startsWith("q=")){const x=lessonOf(byId[at.slice(2)]);at=x?x.id:"";history.replaceState(null,"","#"+at)}
   const x=all.find(l=>l.id===at), subject=x?x.subject:LESSONS[at]?at:load("gl-subject","georgian");
   save("gl-subject",subject);menu(subject);
+  openSheet(false);sheet.classList.toggle("panel",!!x);tabs.classList.toggle("solo",!!x);
   x?lesson(x):list(subject);
 }
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});

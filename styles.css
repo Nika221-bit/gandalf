@@ -186,3 +186,79 @@ aside .btn{display:inline-block}.hide{position:absolute;clip-path:inset(50%);wid
 /* the circle itself is drawn in common.js */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 .switching *{transition:none!important}
+
+/* phones: menu at the bottom, the question and its answer box first, the answer sheet as a panel */
+.phone{display:none!important}a.btn{text-decoration:none}
+@media(hover:none){li a:hover{background:none;padding-left:4px}li a:active{background:var(--hover)}.btn:hover{transform:none;background:var(--panel)}.subjects button:hover{transform:none}}
+.keys{display:none;gap:6px}.keys button{width:44px;height:44px;background:none;border:1px solid var(--line);font-size:20px;cursor:pointer}.keys button:active{background:var(--hover)}
+@media(pointer:coarse){.keys{display:flex}}
+@media(max-width:700px){
+.phone{display:revert!important}.desktop{display:none}
+:root{--menu:calc(58px + env(safe-area-inset-bottom))}
+html{scroll-padding:64px 0 calc(var(--menu) + 12px);-webkit-tap-highlight-color:transparent}
+html.locked{overflow:hidden}
+body{padding-bottom:var(--menu)}
+button,a,summary,label,select{touch-action:manipulation}
+header{position:sticky;height:52px;padding:0 16px;gap:16px;flex-wrap:nowrap;background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
+.brand br{display:none}.brand{font-size:18px;padding:12px 0}
+.lang{gap:2px}.lang button{padding:10px 8px;border:0}.lang button[aria-pressed=true]{text-decoration:underline;text-underline-offset:6px}.theme{width:44px;height:44px;margin:0 -14px 0 -10px}
+#score{white-space:nowrap}
+
+#account,nav#account,:lang(ka) #account,:lang(ka) nav#account{position:fixed;inset:auto 0 0;z-index:20;width:auto;height:var(--menu);padding:0 4px env(safe-area-inset-bottom);display:flex;flex-wrap:nowrap;gap:0;justify-content:space-between;align-items:stretch;background:var(--strip);border-top:1px solid var(--line);font-size:11px;line-height:1.2}
+#account a{flex:1 1 auto;min-width:0;max-width:34%;display:grid!important;justify-items:center;align-content:center;gap:4px;padding:2px 3px 0;color:var(--soft);border:0;border-top:2px solid transparent;margin-top:-1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#account a[aria-current=page]{color:var(--ink);border-color:var(--ink)}
+#account a::before{content:"";width:24px;height:24px;background:currentColor;-webkit-mask:var(--icon) center/contain no-repeat;mask:var(--icon) center/contain no-repeat}
+#account .join,#account span{display:none!important}
+
+#hero{min-height:calc(100svh - 52px - var(--menu))}
+.subjects{gap:0 2px;margin-top:32px}.subjects button{padding:12px 7px}
+.desk{padding:0;gap:10px}.paper{box-shadow:none;padding:18px 16px 24px}.paper h1{margin-top:4px}
+.tabs,.tabs.pick{margin:-18px -16px 16px}.tabs.pick{margin:20px -16px 0}.tabs.solo{display:none}
+.meta{margin-top:0;align-items:center;gap:12px}
+.statement{font-size:19px;line-height:1.6}
+.pull{background:none;border:0;padding:10px 0;margin:-6px 0;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--ring);text-underline-offset:4px}
+.pull::after{content:"";display:inline-block;width:7px;height:7px;margin:0 2px 3px 8px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.where{display:flex;justify-content:space-between;align-items:center;margin:0}.where a{padding:10px 0}
+.meta.run{position:sticky;top:52px;z-index:5;background:var(--panel);margin:-18px -16px 10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.meta.run>span:last-child{flex:1;display:flex;justify-content:space-between;align-items:center}.mini{font-size:18px;font-weight:700}
+
+.filters{display:grid;grid-template-columns:1fr auto;gap:10px 14px;margin:14px 0 4px}
+.filters input,.filters select{min-width:0;height:44px}.filters select{display:none;grid-column:1/-1}.filters.open select{display:block}
+#more{background:none;border:1px solid var(--line);padding:0 14px;cursor:pointer}#more[aria-expanded=true]{border-color:var(--ink)}
+#rows li a{gap:12px;padding:12px 0}
+.clip{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.45}
+.pages{gap:0;justify-content:space-between}.pages button{min-width:38px;height:44px}
+
+.opt{min-height:50px;padding:10px 0}.opt input{width:22px;height:22px}
+.answer{gap:10px;align-items:center;margin-top:8px}.answer label{flex-basis:100%;color:var(--soft);font-size:14px;margin-bottom:-8px}
+.answer input,.task .answer input{flex:1 1 90px;min-width:0;height:44px}
+.answer .btn,#f>.btn,#auth .btn,#grade{width:100%;min-height:50px;font-size:16px}
+#f>.btn{margin-top:12px}#grade{margin-top:14px}
+.result{min-height:0}#res{margin:14px 0 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}#att{margin:8px 0 14px}
+summary{padding:6px 0}
+.pager:not(#f .pager,.end){padding-top:4px;margin-top:4px}.pager>a,.pager>span>a{display:block;padding:12px 0}
+#f .pager{gap:12px}#f .pager .btn{flex:1;min-height:50px;padding:12px;font-size:16px}
+.end .btn{flex:1;min-height:50px}
+#board{overflow-x:auto}
+
+aside{max-width:none;padding:22px 16px 28px;box-shadow:none;outline:0}aside.away{display:none}
+.line{padding:8px 0}aside .block{padding:6px 0;margin-top:6px}.bar{margin-top:2px}
+.groups{gap:4px 16px}.groups button{padding:9px 0;font-size:14px}
+.bubbles{grid-template-columns:repeat(auto-fill,38px);gap:8px 6px}
+#sheet .bubbles .bubble{width:38px;height:38px;font-size:13px;line-height:35px}
+.top{display:flex;justify-content:space-between;align-items:center}.panel .top{position:sticky;top:0;z-index:1;background:var(--panel);margin:0 -16px;padding:18px 16px 12px}
+.close{width:44px;height:44px;margin:-8px -10px -8px 0;background:linear-gradient(var(--ink) 0 0) center/18px 1.5px no-repeat,linear-gradient(var(--ink) 0 0) center/1.5px 18px no-repeat;border:0;transform:rotate(45deg);cursor:pointer}
+aside:not(.panel) .close{display:none!important}
+aside.panel{position:fixed;inset:auto 0 0;z-index:30;max-height:78svh;padding-top:0;padding-bottom:calc(24px + env(safe-area-inset-bottom));overscroll-behavior:contain;border-top:1px solid var(--line);transform:translateY(100%);visibility:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility .28s}
+aside.panel.open{transform:none;visibility:visible;box-shadow:0 0 0 100vmax #000a}
+.plan li a{min-height:46px;font-size:15px}
+}
+@media(max-width:700px) and (prefers-reduced-motion:reduce){aside.panel{transition:none!important}}
+@media(max-height:480px) and (min-width:701px){header{position:static}}
+#account [href$="#problems"]{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M4 20l1-4.5L16.5 4 20 7.5 8.5 19zM14 6.5l3.5 3.5'/%3E%3C/svg%3E")}
+#account :is([href$="lessons.html"],[data-en=Lessons]){--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M12 7v13M12 7C10 5 7 4.5 3 4.5V17.5c4 0 7 .5 9 2.5 2-2 5-2.5 9-2.5V4.5c-4 0-7 .5-9 2.5z'/%3E%3C/svg%3E")}
+#account :is([href$="tests.html"],[data-en=Tests]){--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M5 3h14v18H5zM8 9l1.5 1.5L12 7.5M14 9h2.5M8 15.5l1.5 1.5 2.5-3M14 15.5h2.5'/%3E%3C/svg%3E")}
+#account [href$="#leaderboard"]{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M3 20.5h18M4.5 20v-7h5v7M9.5 20V5h5v15M14.5 20V10h5v10'/%3E%3C/svg%3E")}
+#account [href$="#login"]{--icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.6'%3E%3Cpath d='M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c.5-4 3.5-6 7.5-6s7 2 7.5 6'/%3E%3C/svg%3E")}
+@media(max-width:700px){#res .btn{padding:12px 16px;font-weight:400}#res .stamp{font-size:18px;padding:4px 14px}}
+@media(max-width:350px){.paper h1{font-size:21px;letter-spacing:0}:lang(ka) #account,:lang(ka) nav#account{font-size:9.5px;padding-left:0;padding-right:0}:lang(ka) #account a{padding:2px 1px 0}header{gap:10px;padding:0 12px}th,td{padding:10px 3px}}

@@ -108,13 +108,13 @@ function start(x){
 
 function question(x,run){
   const p=byId[run.ids[run.at]], a=run.answers[p.id];
-  const go=n=>{run.at=n;save("gt-runs",runs);question(x,run);if(p.text&&byId[run.ids[n]].text===p.text)return;if(app.getBoundingClientRect().top<0)scrollTo(0,0)};
-  app.innerHTML=`<div class="meta soft"><span>${x.title}</span><span>${run.at+1} / ${run.ids.length}<b class="mini"></b></span></div>
+  const go=n=>{openSheet(false);run.at=n;save("gt-runs",runs);question(x,run);if(p.text&&byId[run.ids[n]].text===p.text)return;if(app.getBoundingClientRect().top<0)scrollTo(0,0)};
+  app.innerHTML=`<div class="meta run soft"><span class="desktop">${x.title}</span><span><span class="desktop">${run.at+1} / ${run.ids.length}</span>${pull(`${say("კითხვა","Question")} ${run.at+1} / ${run.ids.length}`)}<b class="mini"></b></span></div>
   <h1>${say("კითხვა","Question")} ${run.at+1}</h1>${run.points?`<p class="soft">${worth(run,run.at)} ${say("ქულა",worth(run,run.at)===1?"point":"points")}</p>`:""}
   ${p.text?`<p class="soft">${esc(say(p.task,p.taskEn))}</p><div class="passage" tabindex="0">${passage(p)}</div>`:""}<p class="statement">${esc(q(p)[1])}</p>
   <form id="f">${p.type==="mc"
     ?`<fieldset aria-label="${say("პასუხები","Answers")}"${p.ka[4].length>4?' class="many"':""}>${q(p)[4].map((o,n)=>`<label class="opt"><input type="radio" name="o" value="${n}"${a===n?" checked":""}>${o===letters(p)[n]?"":`<span class="letter">${letters(p)[n]})</span> `}${esc(o)}</label>`).join("")}</fieldset>`
-    :`<div class="answer"><label for="a">${say("პასუხი","Answer")}</label><input id="a" autocomplete="off" value="${esc(a??"")}"><span>${sign(p)}</span></div><p class="soft">${p.type==="num"?say("ჩაწერეთ რიცხვი. შეგიძლიათ გამოიყენოთ ათწილადი ან წილადი, მაგალითად 3/4.","Type a number. You can use a decimal or a fraction, for example 3/4."):say("დიდ და პატარა ასოებს მნიშვნელობა არ აქვს.","Capital letters don't matter.")}</p>`}
+    :`<div class="answer"><label for="a">${say("პასუხი","Answer")}</label><input id="a" autocomplete="off" ${typing(p)} value="${esc(a??"")}"><span>${sign(p)}</span>${signKeys(p)}</div><p class="soft">${p.type==="num"?say("ჩაწერეთ რიცხვი. შეგიძლიათ გამოიყენოთ ათწილადი ან წილადი, მაგალითად 3/4.","Type a number. You can use a decimal or a fraction, for example 3/4."):say("დიდ და პატარა ასოებს მნიშვნელობა არ აქვს.","Capital letters don't matter.")}</p>`}
   <div class="pager"><button type="button" class="btn" id="prev"${run.at?"":" disabled"}>${say("წინა","Previous")}</button><button class="btn" id="next">${run.at<run.ids.length-1?say("შემდეგი","Next"):say("დასრულება","Finish")}</button></div></form><div id="ask" role="status"></div>`;
   const text=app.querySelector(".passage"), mark=text?.querySelector("mark");
   if(mark)text.scrollTop=mark.offsetTop-text.clientHeight/2;
@@ -132,8 +132,8 @@ function question(x,run){
   };
   document.getElementById("f").onsubmit=e=>{e.preventDefault();run.at<run.ids.length-1?go(run.at+1):ask()};
 
-  sheet.innerHTML=`<h2>${say("დარჩენილი დრო","Time left")}</h2><p id="clock" role="timer"></p><div class="bubbles"></div><p class="soft" id="count"></p><button type="button" class="btn" id="end">${say("დასრულება","Finish")}</button>`;
-  document.getElementById("end").onclick=ask;
+  sheet.innerHTML=`${sheetTop(say("დარჩენილი დრო","Time left"),say("დახურვა","Close"))}<p id="clock" role="timer"></p><div class="bubbles"></div><p class="soft" id="count"></p><button type="button" class="btn" id="end">${say("დასრულება","Finish")}</button>`;
+  document.getElementById("end").onclick=()=>{openSheet(false);ask()};
   function bubbles(){
     const box=sheet.querySelector(".bubbles");
     box.innerHTML=run.ids.map((id,i)=>`<button type="button" class="bubble ${run.answers[id]!==undefined?"solved":""} ${i===run.at?"current":""}" aria-label="${say("კითხვა","Question")} ${i+1}${run.answers[id]!==undefined?say(", პასუხი მონიშნულია",", answered"):""}">${i+1}</button>`).join("");
@@ -178,6 +178,8 @@ function render(){
   translatePage();
   clearInterval(clock);
   const x=test();
+  if(!x||!runs[x.id])openSheet(false);
+  sheet.classList.toggle("panel",!!(x&&runs[x.id]));
   if(!x)return list();
   document.title="Gandalf: "+x.title;
   if(runs[x.id])question(x,runs[x.id]);

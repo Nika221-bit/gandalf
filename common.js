@@ -15,6 +15,7 @@ function themeLabel(){
   const light=document.documentElement.dataset.theme==="light", ka=document.documentElement.lang==="ka", b=document.getElementById("theme");
   b.title=ka?(light?"მუქი რეჟიმი":"ღია რეჟიმი"):(light?"Dark mode":"Light mode");
   b.setAttribute("aria-label",b.title);
+  document.querySelector("[name=theme-color]").content=light?"#dcdfe5":"#1f2024"; // the browser's own bar on phones
 }
 document.getElementById("theme").onclick=e=>{
   const next=document.documentElement.dataset.theme==="light"?"dark":"light";
@@ -33,3 +34,37 @@ document.getElementById("theme").onclick=e=>{
     {duration:550,easing:"cubic-bezier(.4,0,.2,1)",pseudoElement:"::view-transition-new(root)"})).catch(()=>{});
 };
 themeLabel();
+
+// Phones. While a question is open, the answer sheet is a panel that a button pulls up from the bottom.
+const isPhone=()=>matchMedia("(max-width:700px)").matches;
+const pull=label=>`<button type="button" class="pull phone" aria-expanded="false" aria-controls="sheet">${label}</button>`;
+const sheetTop=(title,close)=>`<div class="top"><h2>${title}</h2><button type="button" class="close phone" aria-label="${close}"></button></div>`;
+function openSheet(on){
+  const panel=document.getElementById("sheet"), was=panel.classList.contains("open");
+  if(was===on)return;
+  panel.classList.toggle("open",on);
+  document.documentElement.classList.toggle("locked",on);
+  const button=document.querySelector(".pull");
+  button?.setAttribute("aria-expanded",on);
+  if(!on)return button?.focus({preventScroll:true});
+  panel.focus({preventScroll:true});
+  const here=panel.querySelector(".current,[aria-current]");
+  if(here)panel.scrollTop=here.getBoundingClientRect().top-panel.getBoundingClientRect().top-panel.clientHeight/2;
+}
+addEventListener("click",e=>{
+  const open=document.getElementById("sheet").classList.contains("open");
+  if(e.target.closest(".pull"))openSheet(!open);
+  else if(open&&(e.target.closest(".close")||!e.target.closest("#sheet"))){e.preventDefault();e.stopPropagation();openSheet(false)}
+},true);
+addEventListener("keydown",e=>{if(e.key==="Escape")openSheet(false)});
+// The number keyboard of a phone has no minus and no slash, so the answer box gets its own keys for them.
+const typing=p=>p.type==="num"?'inputmode="decimal" enterkeyhint="go"':'autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"';
+const signKeys=p=>p.type==="num"?`<span class="keys">${["−","/"].map(k=>`<button type="button" data-key="${k}">${k}</button>`).join("")}</span>`:"";
+addEventListener("pointerdown",e=>{if(e.target.closest("[data-key]"))e.preventDefault()}); // keeps the keyboard open
+addEventListener("click",e=>{
+  const key=e.target.closest("[data-key]"), box=key?.closest(".answer").querySelector("input");
+  if(!box||box.readOnly)return;
+  box.focus();
+  box.setRangeText(key.dataset.key,box.selectionStart,box.selectionEnd,"end");
+  box.dispatchEvent(new Event("input",{bubbles:true}));
+});
