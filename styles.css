@@ -4,7 +4,7 @@
 --glow:#eef0f3;--strip:#cdd1d9;--hover:#e8eaef;--ring:#8a8f9b;--strong:#000;--lift:#fff;--shade:#1d23324d;--drop:#1d233233;--on-ink:#c6cad2;--field:#fff;color-scheme:light}
 *{box-sizing:border-box}
 html,body{overflow-x:clip}
-:root{scroll-behavior:smooth}:root:not([data-theme=light]){color-scheme:dark}
+html{scroll-behavior:smooth}:root:not([data-theme=light]){color-scheme:dark}
 body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 50% 0,var(--glow),var(--bg) 75%) no-repeat,var(--bg);color:var(--ink);font:16px/1.65 Jost,"Noto Sans Georgian",sans-serif}
 a{color:var(--ink)}a:hover{color:var(--strong)}
 aside a{text-decoration:none}
@@ -148,3 +148,9 @@ button.bubble.solved{background:var(--ink)}
 .theme:hover::before{border-color:var(--ink);background:linear-gradient(90deg,var(--ink) 50%,transparent 50%)}
 [data-theme=light] .theme::before{transform:rotate(180deg)}
 @media(max-width:700px){.theme{margin:0 -8px}}
+.passage{white-space:pre-line;max-height:340px;overflow-y:auto;scrollbar-width:thin;position:relative;border:1px solid var(--line);padding:16px 20px;margin:10px 0 20px;line-height:1.75}
+.passage mark{background:var(--ink);color:var(--bg);padding:1px 6px}
+.check details{border:0}.check .passage{max-height:none}
+.many{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:0 24px}
+.many:has(.opt:nth-child(7):last-child),.many:has(.opt:nth-child(8):last-child){grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+@media(max-width:700px){.passage{max-height:46vh;padding:12px 14px}.many{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
