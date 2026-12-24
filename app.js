@@ -123,7 +123,9 @@ function solve(p){
   app.innerHTML=`<div class="meta soft"><span><span class="desktop">${place}</span>${pull(place)}<span class="desktop">, </span> ${t("l"+p.level)}</span><span>${p.level} ${t("pts")}</span></div>
     <h1>${esc(title)}</h1><p class="statement">${esc(text)}</p>
     ${isPhone()?form+help+paper:help+paper+form /* a phone shows the answer box right under the question */}
+  <section id="comments"></section>
   <div class="pager"><span>${prev?`<a href="#${prev.id}">${t("prev")}</a>`:""}</span><a href="#problems">${t("back")}</a><span>${next?`<a href="#${next.id}">${t("next")}</a>`:""}</span></div>`;
+  Comments.show(p);
   const n=document.getElementById("n");if(n)n.oninput=e=>{notes[p.id]=e.target.value;save("px-notes",notes)};
   const record=ok=>{
     const old=progress[p.id]||{n:0};progress[p.id]={n:old.n+1,solved:old.solved||ok};save(progressKey,progress);
@@ -168,7 +170,7 @@ function render(){
 }
 document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;save("px-lang",lang);render()});
 addEventListener("hashchange",e=>{
-  openSheet(false);render();
+  openSheet(false);Account.from(e.oldURL);render();
   // Coming back from a problem opens the list where it was left.
   const back=location.hash==="#problems"&&PROBLEMS.some(p=>e.oldURL.endsWith("#"+p.id));
   scrollTo({top:back?listTop:0,behavior:"instant"});app.classList.remove("turn");void app.offsetWidth;app.classList.add("turn");

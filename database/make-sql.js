@@ -1,4 +1,4 @@
-// Rebuilds setup.sql from ../problems.js and ../questions. Run after adding questions:  node make-sql.js
+// Rebuilds setup.sql from ../problems.js, ../questions and social.sql (pictures and comments). Run after adding questions:  node make-sql.js
 const fs=require("fs"), path=require("path");
 const files=["problems","questions/add","questions/math","questions/physics","questions/chemistry","questions/history","questions/english",
   ...["math","physics","chemistry","history","english"].map(s=>`questions/${s}-more`)];
@@ -66,20 +66,12 @@ begin
   return coalesce(ok,false);
 end $$;
 
-create or replace function public.leaderboard() returns table(username text, points bigint, solved bigint)
-language sql stable security definer set search_path=public as $$
-  select p.username, sum(s.points)::bigint, count(*)::bigint
-  from solves s join profiles p on p.id=s.user_id
-  group by p.id, p.username order by 2 desc, max(s.solved_at) asc limit 50
-$$;
-
-revoke execute on function public.submit_answer(text,text), public.leaderboard(), public.new_profile() from public, anon, authenticated;
+revoke execute on function public.submit_answer(text,text), public.new_profile() from public, anon, authenticated;
 grant execute on function public.submit_answer(text,text) to authenticated;
-grant execute on function public.leaderboard() to anon, authenticated;
 
 insert into public.answers(problem_id,kind,num,tol,choice,accepted,points) values
 ${rows.join(",\n")}
 on conflict (problem_id) do update set kind=excluded.kind, num=excluded.num, tol=excluded.tol,
   choice=excluded.choice, accepted=excluded.accepted, points=excluded.points;
-`);
+`+fs.readFileSync(path.join(__dirname,"social.sql"),"utf8"));
 console.log(rows.length+" questions written to setup.sql");
