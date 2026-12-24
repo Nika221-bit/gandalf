@@ -148,7 +148,7 @@ function solve(p){
   };
 }
 function render(){
-  document.documentElement.lang=lang;
+  document.documentElement.lang=lang;themeLabel();
   document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
   const p=current();
   if(p)solve(p);else if(!Account.page())home();

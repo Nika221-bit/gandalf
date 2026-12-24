@@ -60,7 +60,7 @@ function list(){
     Array.from({length:s.count},(_,v)=>{
       const id=key+"-t"+(v+1), r=results[id], state=runs[id]?"გრძელდება":r?percent(r)+"%":"";
       return `<a href="#${id}" class="${runs[id]?"open":r?"done":""}" aria-label="${s.name}, ${ROMAN[v]} ვარიანტი${state?", "+state:""}"><b>${ROMAN[v]}</b><span>${state}</span></a>`}).join("")}</div></li>`).join("")}</ul>
-  <p class="soft">ეს სავარჯიშო ტესტებია და არა ოფიციალური საგამოცდო ვარიანტები. თემები 2026 წლის საგამოცდო პროგრამებს ეყრდნობა, კითხვების რაოდენობა და დრო კი ჩვენია.</p>`;
+  <p class="soft">ეს სავარჯიშო ტესტებია და არა ოფიციალური საგამოცდო ვარიანტები. კითხვები, მათი რაოდენობა და დრო ჩვენია.</p>`;
   const done=Object.entries(results).filter(([id])=>TESTS[id]).sort((a,b)=>b[1].at-a[1].at);
   sheet.innerHTML=`<h2>ჩემი შედეგები</h2>${done.length?`<p class="soft">დასრულებულია ${done.length} / ${Object.keys(TESTS).length} ტესტი</p>${
     Object.values(SUBJECTS).map(s=>{
