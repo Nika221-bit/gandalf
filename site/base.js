@@ -17,6 +17,7 @@ function themeLabel(){
   b.title=ka?(light?"მუქი რეჟიმი":"ღია რეჟიმი"):(light?"Dark mode":"Light mode");
   b.setAttribute("aria-label",b.title);
   document.querySelector("[name=theme-color]").content=light?"#dcdfe5":"#1f2024"; // the browser's own bar on phones
+  window.GandalfApp?.theme(light); // the bars of the Android app
 }
 document.getElementById("theme").onclick=e=>{
   const next=document.documentElement.dataset.theme==="light"?"dark":"light";
@@ -53,11 +54,11 @@ function openSheet(on){
   if(here)panel.scrollTop=here.getBoundingClientRect().top-panel.getBoundingClientRect().top-panel.clientHeight/2;
 }
 addEventListener("click",e=>{
-  const open=document.getElementById("sheet").classList.contains("open");
+  const open=document.getElementById("sheet")?.classList.contains("open");
   if(e.target.closest(".pull"))openSheet(!open);
   else if(open&&(e.target.closest(".close")||!e.target.closest("#sheet"))){e.preventDefault();e.stopPropagation();openSheet(false)}
 },true);
-addEventListener("keydown",e=>{if(e.key==="Escape")openSheet(false)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&document.getElementById("sheet"))openSheet(false)});
 // The number keyboard of a phone has no minus and no slash, so the answer box gets its own keys for them.
 const typing=p=>p.type==="num"?'inputmode="decimal" enterkeyhint="go"':'autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go"';
 const signKeys=p=>p.type==="num"?`<span class="keys">${["−","/"].map(k=>`<button type="button" data-key="${k}">${k}</button>`).join("")}</span>`:"";
@@ -69,6 +70,9 @@ addEventListener("click",e=>{
   box.setRangeText(key.dataset.key,box.selectionStart,box.selectionEnd,"end");
   box.dispatchEvent(new Event("input",{bubbles:true}));
 });
+// Offline: sw.js keeps a copy of the site on the phone or computer.
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+const inApp=/GandalfApp/.test(navigator.userAgent); // the page is open in our Android app
 // problems.js
 // Each problem: id, subject, level (1 easy, 2 medium, 3 hard), English and Georgian text.
 // type "num": answer is a number, tol is the allowed error. type "mc": ans is the index of the right option.

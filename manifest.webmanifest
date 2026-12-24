@@ -1,0 +1,10 @@
+{
+  "name": "Gandalf", "short_name": "Gandalf", "id": "/", "start_url": "/index.html", "scope": "/", "display": "standalone",
+  "description": "Practice in math, physics, chemistry, history and English, in English and Georgian.",
+  "background_color": "#1f2024", "theme_color": "#1f2024",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
