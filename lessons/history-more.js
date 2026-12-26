@@ -260,3 +260,200 @@ because, for this reason, as a result, although, at the same time.
 write:{min:80,max:150,task:"უპასუხეთ კითხვას 80–150 სიტყვით:\n\nრატომ მოაწერა ხელი ერეკლე II-მ გეორგიევსკის ტრაქტატს და რა შედეგი მოჰყვა ამ ნაბიჯს ქართლ-კახეთის სამეფოსთვის?",points:["პირველივე წინადადება კითხვას პასუხობს.","დასახელებულია საფრთხე: ირანი, ოსმალეთი, თავდასხმები ჩრდილოეთ კავკასიიდან.","წერია, რას ჰპირდებოდა რუსეთი: მფარველობას და სამეფოს შენარჩუნებას.","მოყვანილია ფაქტი: 1783 წელი, 1795 წლის კრწანისის ბრძოლა, 1801 წელს სამეფოს გაუქმება.","მიზეზი და შედეგი ერთმანეთთან სიტყვებითაა დაკავშირებული: რადგან, ამის გამო, შედეგად.","შეფასება დასაბუთებულია და არა მხოლოდ გამოთქმული."]},
 writeEn:{task:"Answer the question in 80–150 words:\n\nWhy did Erekle II sign the Treaty of Georgievsk, and what did this step bring to the Kingdom of Kartli-Kakheti?",points:["The first sentence answers the question.","The danger is named: Iran, the Ottoman Empire, raids from the North Caucasus.","You wrote what Russia promised: protection and the preservation of the kingdom.","There are facts: 1783, the battle of Krtsanisi in 1795, the end of the kingdom in 1801.","Cause and result are connected with words: because, for this reason, as a result.","Your judgement has reasons."]}}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("history",[
+{ka:["ხალხთა დიდი გადასახლება, საეკლესიო კრებები და ნორმანები",`# ხალხთა დიდი გადასახლება
+IV საუკუნის ბოლოს ჰუნები ევროპაში შემოიჭრნენ და გერმანული ტომები რომის იმპერიის საზღვრებისკენ დაიძრნენ.
+|წელი|მოვლენა
+|410|ვესტგოთები რომს იღებენ
+|455|ვანდალები რომს ძარცვავენ
+|476|დასავლეთ რომის იმპერიის დაცემა
+მის ტერიტორიაზე ბარბაროსული სამეფოები გაჩნდა: ფრანკების, ვესტგოთების, ოსტგოთების, ვანდალების.
+# მსოფლიო საეკლესიო კრებები
+|კრება|წელი, ადგილი|რა გადაწყვიტა
+|I|325, ნიკეა|არიოზის მოძღვრება დაგმო
+|IV|451, ქალკედონი|ქრისტეს ორი ბუნება: ღვთაებრივი და ადამიანური
+|VII|787, ნიკეა|ხატების თაყვანისცემა აღადგინა
+# ნორმანები (ვიკინგები)
+- სკანდინავიიდან VIII საუკუნის ბოლოდან ევროპის სანაპიროებს ესხმოდნენ.
+- 911: როლონი საფრანგეთის მეფისგან მიწას იღებს, ჩნდება ნორმანდია.
+- 1066: ნორმანდიის ჰერცოგი უილიამი ინგლისს იპყრობს.
+? რატომ დაეცა დასავლეთ რომის იმპერია?
+! გარე მიზეზი: ტომების თავდასხმები. შიდა მიზეზები: ეკონომიკური კრიზისი, ბრძოლა ტახტისთვის, დაქირავებული ჯარი.`],
+en:["The Great Migration, Church councils and the Normans",`# The Great Migration
+At the end of the 4th century the Huns came to Europe, and the Germanic tribes moved towards the borders of the Roman Empire.
+|Year|Event
+|410|the Visigoths take Rome
+|455|the Vandals rob Rome
+|476|the fall of the Western Roman Empire
+Barbarian kingdoms appeared on its land: of the Franks, Visigoths, Ostrogoths and Vandals.
+# Ecumenical councils
+|Council|Year, place|What it decided
+|1st|325, Nicaea|condemned the teaching of Arius
+|4th|451, Chalcedon|Christ has two natures: divine and human
+|7th|787, Nicaea|restored the veneration of icons
+# Normans (Vikings)
+- They came from Scandinavia and attacked the coasts of Europe from the end of the 8th century.
+- 911: Rollo gets land from the king of France, and Normandy appears.
+- 1066: William, Duke of Normandy, conquers England.
+? Why did the Western Roman Empire fall?
+! Outside cause: attacks by the tribes. Inside causes: economic crisis, fights for the throne, a hired army.`],
+tasks:[
+[1,"რომელ წელს დაეცა დასავლეთ რომის იმპერია?","In which year did the Western Roman Empire fall?",476],
+[1,"საიდან იყვნენ ნორმანები?","Where did the Normans (Vikings) come from?",{k:["სკანდინავიიდან","იტალიიდან","არაბეთიდან","აღმოსავლეთ აზიიდან"],e:["Scandinavia","Italy","Arabia","East Asia"]}],
+[2,"რომელმა კრებამ დაგმო არიოზის მოძღვრება?","Which council condemned the teaching of Arius?",{k:["ნიკეის, 325","ქალკედონის, 451","ნიკეის, 787","ფერარა-ფლორენციის"],e:["Nicaea, 325","Chalcedon, 451","Nicaea, 787","Ferrara-Florence"]}],
+[2,"რა გადაწყვიტა VII მსოფლიო საეკლესიო კრებამ?","What did the 7th ecumenical council decide?",{k:["ხატების თაყვანისცემის აღდგენა","ჯვაროსნული ლაშქრობის დაწყება","პაპის არჩევის წესი","ლათინური ენის აკრძალვა"],e:["to restore the veneration of icons","to start a crusade","how to elect a pope","to ban Latin"]},"მან ხატმებრძოლობა დაგმო.","It condemned iconoclasm."],
+[3,"დაალაგეთ დროის მიხედვით: ა) ნორმანდიის გაჩენა, ბ) ვესტგოთები რომს იღებენ, გ) ქალკედონის კრება, დ) ინგლისის დაპყრობა უილიამის მიერ.","Put in order of time: a) Normandy appears, b) the Visigoths take Rome, c) the council of Chalcedon, d) William conquers England.",{k:["ბ, გ, ა, დ","გ, ბ, ა, დ","ბ, ა, გ, დ","ბ, გ, დ, ა"],e:["b, c, a, d","c, b, a, d","b, a, c, d","b, c, d, a"]},"410, 451, 911, 1066.","410, 451, 911, 1066."]]},
+{ka:["ჰაბსბურგები, ნიდერლანდების რევოლუცია და განმანათლებლობა",`# ჰაბსბურგები XVI საუკუნეში
+- კარლოს V: ესპანეთის მეფე და საღვთო რომის იმპერატორი. მის დროს დაიწყო რეფორმაცია, ის ოსმალებსაც ებრძოდა.
+- ფილიპე II: ესპანეთის მეფე, კათოლიკობის დამცველი. „უძლეველი არმადა“ 1588 წელს დამარცხდა.
+# ნიდერლანდების რევოლუცია
+|მიზეზები|მიმდინარეობა|შედეგები
+|მძიმე გადასახადები|აჯანყება 1560-იანი წლებიდან, ლიდერი ვილჰელმ ორანელი|ჩრდილოეთის პროვინციების რესპუბლიკა
+|პროტესტანტების დევნა|1579: უტრეხტის უნია|1648: დამოუკიდებლობის აღიარება
+|ესპანური მმართველობა|1581: ფილიპე II-ის ძალაუფლების უარყოფა|ვაჭრობის აყვავება
+# განმანათლებლობა (XVIII საუკუნე)
+მთავარი იდეა: საზოგადოება გონებასა და კანონს უნდა ეყრდნობოდეს.
+|მოაზროვნე|იდეა
+|ლოკი|ადამიანის ბუნებითი უფლებები
+|მონტესკიე|ხელისუფლების სამ შტოდ დაყოფა
+|ვოლტერი|აზრისა და რწმენის თავისუფლება
+|რუსო|საზოგადოებრივი ხელშეკრულება, ხალხის სუვერენიტეტი
+|დიდრო|„ენციკლოპედია“
+? როგორ უკავშირდება განმანათლებლობა აშშ-სა და საფრანგეთს?
+! მისი იდეები 1776 წლის დამოუკიდებლობის დეკლარაციასა და 1789 წლის ადამიანის უფლებათა დეკლარაციაში აისახა.`],
+en:["The Habsburgs, the Dutch Revolution and the Enlightenment",`# The Habsburgs in the 16th century
+- Charles V: king of Spain and Holy Roman Emperor. The Reformation began in his time, and he also fought the Ottomans.
+- Philip II: king of Spain, defender of Catholicism. The "Invincible Armada" was defeated in 1588.
+# The Dutch Revolution
+|Causes|Course|Results
+|heavy taxes|revolt from the 1560s, leader William of Orange|a republic of the northern provinces
+|persecution of Protestants|1579: the Union of Utrecht|1648: independence recognised
+|Spanish rule|1581: the power of Philip II rejected|trade flourishes
+# The Enlightenment (18th century)
+The main idea: society should rest on reason and law.
+|Thinker|Idea
+|Locke|natural rights of people
+|Montesquieu|three separate branches of power
+|Voltaire|freedom of thought and belief
+|Rousseau|the social contract, power of the people
+|Diderot|the "Encyclopaedia"
+? How is the Enlightenment connected with the USA and France?
+! Its ideas appeared in the Declaration of Independence of 1776 and in the French Declaration of the Rights of Man of 1789.`],
+tasks:[
+[1,"ვის ეკუთვნის ხელისუფლების სამ შტოდ დაყოფის იდეა?","Whose idea is the division of power into three branches?",{k:["მონტესკიეს","რუსოს","ვოლტერს","დიდროს"],e:["Montesquieu","Rousseau","Voltaire","Diderot"]}],
+[1,"რომელი ქვეყნის წინააღმდეგ აჯანყდნენ ნიდერლანდები?","Against which country did the Netherlands revolt?",{k:["ესპანეთის","ინგლისის","საფრანგეთის","პორტუგალიის"],e:["Spain","England","France","Portugal"]}],
+[2,"რომელ წელს აღიარეს საერთაშორისოდ ნიდერლანდების დამოუკიდებლობა?","In which year was the independence of the Netherlands recognised?",1648,"ოცდაათწლიანი ომის დამამთავრებელი ზავით.","By the peace that ended the Thirty Years' War."],
+[2,"ვინ ხელმძღვანელობდა ნიდერლანდების აჯანყებას?","Who led the Dutch revolt?",{k:["ვილჰელმ ორანელი","ფილიპე II","კრომველი","რიშელიე"],e:["William of Orange","Philip II","Cromwell","Richelieu"]}],
+[3,"რომელი იყო ნიდერლანდების რევოლუციის რელიგიური მიზეზი?","Which was a religious cause of the Dutch Revolution?",{k:["პროტესტანტების დევნა","ვაჭრობაზე გადასახადი","საზღვაო გზების გახსნა","არმადის დამარცხება"],e:["persecution of Protestants","a tax on trade","the opening of sea routes","the defeat of the Armada"]},"ესპანეთის მეფე კათოლიკობას იცავდა, ნიდერლანდებში კი პროტესტანტიზმი გავრცელდა.","The Spanish king defended Catholicism, while Protestantism spread in the Netherlands."]]},
+{ka:["სამოქალაქო ომი აშშ-ში",`# მიზეზები
+|ჩრდილოეთი|სამხრეთი
+|მრეწველობა, თავისუფალი შრომა|პლანტაციები, მონების შრომა
+|ძლიერი ცენტრალური ხელისუფლება|შტატების უფლებები
+აბოლიციონისტები მონობის გაუქმებას ითხოვდნენ. დავა იმაზეც იყო, დაშვებული იქნებოდა თუ არა მონობა ახალ შტატებში.
+# მიმდინარეობა
+|წელი|მოვლენა
+|1860|პრეზიდენტად რესპუბლიკელ აბრაამ ლინკოლნს ირჩევენ, სამხრეთის შტატები გამოყოფას იწყებენ
+|1861|იწყება ომი კონფედერაციასთან
+|1863|მონების გათავისუფლების პროკლამაცია, გეტისბერგის ბრძოლა
+|1865|ჩრდილოეთის გამარჯვება, ლინკოლნის მკვლელობა
+|1865|კონსტიტუციის XIII შესწორება: მონობა გაუქმებულია
+# შედეგები
+ქვეყანა ერთიანი დარჩა, მონობა გაუქმდა, მრეწველობა სწრაფად განვითარდა. თუმცა შავკანიანთა უთანასწორობა სამხრეთში კიდევ დიდხანს გაგრძელდა.
+= დაიმახსოვრეთ: 1863 წლის პროკლამაცია მხოლოდ აჯანყებულ შტატებს ეხებოდა, მთელ ქვეყანაში მონობა XIII შესწორებამ გააუქმა.`],
+en:["The American Civil War",`# Causes
+|North|South
+|industry, free labour|plantations, slave labour
+|a strong central government|the rights of states
+Abolitionists demanded an end to slavery. People also argued about whether slavery would be allowed in new states.
+# Course
+|Year|Event
+|1860|the Republican Abraham Lincoln is elected president, southern states begin to leave
+|1861|war with the Confederacy begins
+|1863|the Emancipation Proclamation, the battle of Gettysburg
+|1865|victory of the North, murder of Lincoln
+|1865|the 13th Amendment: slavery is abolished
+# Results
+The country stayed united, slavery ended and industry grew fast. But inequality of Black people in the South lasted for a long time.
+= Remember: the proclamation of 1863 was only for the rebel states. The 13th Amendment ended slavery in the whole country.`],
+tasks:[
+[1,"ვინ იყო აშშ-ის პრეზიდენტი სამოქალაქო ომის დროს?","Who was the US president during the Civil War?",{k:["აბრაამ ლინკოლნი","ჯორჯ ვაშინგტონი","თომას ჯეფერსონი","ვუდრო ვილსონი"],e:["Abraham Lincoln","George Washington","Thomas Jefferson","Woodrow Wilson"]}],
+[1,"რას ითხოვდნენ აბოლიციონისტები?","What did the abolitionists demand?",{k:["მონობის გაუქმებას","სამხრეთის გამოყოფას","მონარქიის დამყარებას","გადასახადების გაზრდას"],e:["an end to slavery","that the South leave","a monarchy","higher taxes"]}],
+[2,"რომელ წელს დაიწყო ომი?","In which year did the war begin?",1861],
+[2,"რამ გააუქმა მონობა მთელ აშშ-ში?","What ended slavery in the whole of the USA?",{k:["კონსტიტუციის XIII შესწორებამ","1863 წლის პროკლამაციამ","დამოუკიდებლობის დეკლარაციამ","გეტისბერგის ბრძოლამ"],e:["the 13th Amendment","the proclamation of 1863","the Declaration of Independence","the battle of Gettysburg"]}],
+[3,"რომელი იყო ომის ეკონომიკური მიზეზი?","Which was an economic cause of the war?",{k:["სამხრეთის პლანტაციები მონების შრომას ეყრდნობოდა","ლინკოლნი მოკლეს","ჩრდილოეთმა გაიმარჯვა","ბრიტანეთმა კოლონიები დაკარგა"],e:["plantations of the South depended on slave labour","Lincoln was killed","the North won","Britain lost its colonies"]},"დანარჩენი ვარიანტები შედეგი ან სხვა დროის მოვლენაა.","The other options are results or events of another time."]]},
+{ka:["მსოფლიო და საქართველო 1920–1930-იან წლებში",`# ევროპა და აზია
+|ქვეყანა|მოვლენა
+|იტალია|1922: მუსოლინი ხელისუფლებაში მოდის, ფაშიზმი
+|გერმანია|1933: ჰიტლერი კანცლერი ხდება, ნაციზმი
+|ესპანეთი|1936–1939: სამოქალაქო ომი, იმარჯვებს ფრანკო
+|იაპონია|1931: მანჯურიის დაპყრობა
+|სსრკ|1922: კავშირის შექმნა. 1930-იანები: ინდუსტრიალიზაცია, კოლექტივიზაცია, ტერორი
+1929 წელს დაწყებულმა მსოფლიო ეკონომიკურმა კრიზისმა რადიკალური პარტიები გააძლიერა.
+# საქართველო
+- 1922: საქართველო ამიერკავკასიის ფედერაციის შემადგენლობაში სსრკ-ში აღმოჩნდა.
+- 1922–1924: ანტისაბჭოთა გამოსვლები. ერთ-ერთი ლიდერი ქაქუცა ჩოლოყაშვილი იყო.
+- 1924, აგვისტო: აჯანყება დამარცხდა, მას მასობრივი დახვრეტები მოჰყვა.
+- კოლექტივიზაცია: გლეხებს მიწა და პირუტყვი კოლმეურნეობისთვის ჩამოართვეს.
+- 1937–1938: დიდი ტერორი. რეპრესიებს შეეწირნენ მიხეილ ჯავახიშვილი, ტიციან ტაბიძე და პაოლო იაშვილი.
+? რატომ დამარცხდა 1924 წლის აჯანყება?
+! საიდუმლო გეგმა ნაწილობრივ გაიხსნა, აჯანყება ყველგან ერთდროულად არ დაიწყო, გარედან დახმარება არ მოვიდა, წითელი არმია კი ბევრად ძლიერი იყო.`],
+en:["The world and Georgia in the 1920s and 1930s",`# Europe and Asia
+|Country|Event
+|Italy|1922: Mussolini comes to power, fascism
+|Germany|1933: Hitler becomes chancellor, Nazism
+|Spain|1936–1939: civil war, Franco wins
+|Japan|1931: conquest of Manchuria
+|USSR|1922: the Union is created. 1930s: industrialisation, collectivisation, terror
+The world economic crisis that began in 1929 made radical parties stronger.
+# Georgia
+- 1922: Georgia became part of the USSR inside the Transcaucasian Federation.
+- 1922–1924: anti-Soviet uprisings. One of the leaders was Kakutsa Cholokashvili.
+- August 1924: the uprising was defeated, and mass shootings followed.
+- Collectivisation: land and animals were taken from peasants for collective farms.
+- 1937–1938: the Great Terror. Mikheil Javakhishvili, Titsian Tabidze and Paolo Iashvili were among those who died.
+? Why did the uprising of 1924 fail?
+! The secret plan was partly discovered, the uprising did not start everywhere at once, no help came from abroad, and the Red Army was much stronger.`],
+tasks:[
+[1,"რომელ წელს შეიქმნა სსრკ?","In which year was the USSR created?",1922],
+[1,"ვინ მოვიდა ხელისუფლებაში იტალიაში 1922 წელს?","Who came to power in Italy in 1922?",{k:["მუსოლინი","ფრანკო","ჰიტლერი","გარიბალდი"],e:["Mussolini","Franco","Hitler","Garibaldi"]}],
+[2,"ვინ იყო 1922–1924 წლების ანტისაბჭოთა ბრძოლის ერთ-ერთი ლიდერი?","Who was one of the leaders of the anti-Soviet struggle of 1922–1924?",{k:["ქაქუცა ჩოლოყაშვილი","ილია ჭავჭავაძე","სოლომონ დოდაშვილი","ზვიად გამსახურდია"],e:["Kakutsa Cholokashvili","Ilia Chavchavadze","Solomon Dodashvili","Zviad Gamsakhurdia"]}],
+[2,"რა იყო კოლექტივიზაცია?","What was collectivisation?",{k:["გლეხური მეურნეობების იძულებითი გაერთიანება","ქარხნების გაყიდვა","ქალაქების შეერთება","ახალი კონსტიტუცია"],e:["peasant farms were joined by force","factories were sold","towns were joined","a new constitution"]}],
+[3,"როგორ შეუწყო ხელი 1929 წლის კრიზისმა ნაცისტების გაძლიერებას?","How did the crisis of 1929 help the Nazis grow stronger?",{k:["უმუშევრობამ ხალხი რადიკალური დაპირებებისკენ გადახარა","გერმანიამ ომი მოიგო","ერთა ლიგამ ნაცისტებს დაუჭირა მხარი","კრიზისი გერმანიას არ შეხებია"],e:["unemployment pushed people towards radical promises","Germany won a war","the League of Nations supported the Nazis","the crisis did not touch Germany"]}]]},
+{ka:["დეკოლონიზაცია, უნგრეთი 1956 და ჩეხოსლოვაკია 1968",`# დეკოლონიზაცია
+მეორე მსოფლიო ომის შემდეგ ევროპის სახელმწიფოები დასუსტდნენ, კოლონიებში კი ეროვნული მოძრაობები გაძლიერდა.
+|წელი|მოვლენა
+|1947|ინდოეთი და პაკისტანი დამოუკიდებელია
+|1960|„აფრიკის წელი“: 17 ქვეყანა დამოუკიდებლობას იღებს
+|1962|ალჟირი საფრანგეთისგან თავისუფლდება
+ინდოეთში მაჰათმა განდი არაძალადობრივ ბრძოლას ხელმძღვანელობდა.
+# გამოსვლები სოციალისტურ ბანაკში
+|სად|რა ითხოვეს|როგორ დამთავრდა
+|უნგრეთი, 1956|თავისუფალი არჩევნები, საბჭოთა ჯარის გაყვანა|საბჭოთა ტანკებმა აჯანყება ჩაახშო
+|ჩეხოსლოვაკია, 1968|„პრაღის გაზაფხული“: დუბჩეკის რეფორმები, სიტყვის თავისუფლება|ვარშავის პაქტის ჯარები შევიდნენ
+# კავშირი საქართველოსთან
+1956 წლის 9 მარტს თბილისში დემონსტრაცია დაარბიეს. ეს იმავე წელს მოხდა, რა წელსაც უნგრეთის აჯანყება, მაგრამ მიზეზი განსხვავებული იყო: გამოსვლები სტალინის კრიტიკას მოჰყვა და შემდეგ ეროვნული მოთხოვნებიც გაჩნდა.
+? რა აერთიანებს უნგრეთსა და ჩეხოსლოვაკიას?
+! ორივე ქვეყანამ მეტი თავისუფლება მოითხოვა და ორივეგან საბჭოთა კავშირმა ცვლილება ძალით შეაჩერა.`],
+en:["Decolonisation, Hungary 1956 and Czechoslovakia 1968",`# Decolonisation
+After the Second World War the states of Europe were weaker, and national movements in the colonies grew stronger.
+|Year|Event
+|1947|India and Pakistan are independent
+|1960|the "Year of Africa": 17 countries become independent
+|1962|Algeria becomes free from France
+In India Mahatma Gandhi led a non-violent struggle.
+# Protests in the socialist camp
+|Where|What they demanded|How it ended
+|Hungary, 1956|free elections, Soviet troops out|Soviet tanks crushed the uprising
+|Czechoslovakia, 1968|the "Prague Spring": Dubček's reforms, free speech|troops of the Warsaw Pact came in
+# The link with Georgia
+On 9 March 1956 a demonstration in Tbilisi was broken up. It was the same year as the Hungarian uprising, but the cause was different: the protests followed the criticism of Stalin, and national demands appeared later.
+? What do Hungary and Czechoslovakia have in common?
+! Both countries demanded more freedom, and in both the Soviet Union stopped the change by force.`],
+tasks:[
+[1,"რომელ წელს მოიპოვა ინდოეთმა დამოუკიდებლობა?","In which year did India become independent?",1947],
+[1,"რომელ წელს უწოდებენ „აფრიკის წელს“?","Which year is called the \"Year of Africa\"?",1960],
+[2,"სად იყო „პრაღის გაზაფხული“ და როდის?","Where and when was the \"Prague Spring\"?",{k:["ჩეხოსლოვაკიაში, 1968","უნგრეთში, 1956","პოლონეთში, 1980","რუმინეთში, 1989"],e:["Czechoslovakia, 1968","Hungary, 1956","Poland, 1980","Romania, 1989"]}],
+[2,"რით გამოირჩეოდა მაჰათმა განდის ბრძოლა?","What was special about Mahatma Gandhi's struggle?",{k:["არაძალადობრივი იყო","პარტიზანულ ომს ეყრდნობოდა","საბჭოთა ჯარი ეხმარებოდა","მონარქიის აღდგენა სურდა"],e:["it was non-violent","it was a guerrilla war","Soviet troops helped it","it wanted a monarchy"]}],
+[3,"დაალაგეთ დროის მიხედვით: ა) პრაღის გაზაფხული, ბ) ინდოეთის დამოუკიდებლობა, გ) უნგრეთის აჯანყება, დ) ალჟირის დამოუკიდებლობა.","Put in order of time: a) the Prague Spring, b) independence of India, c) the Hungarian uprising, d) independence of Algeria.",{k:["ბ, გ, დ, ა","გ, ბ, დ, ა","ბ, დ, გ, ა","ბ, გ, ა, დ"],e:["b, c, d, a","c, b, d, a","b, d, c, a","b, c, a, d"]},"1947, 1956, 1962, 1968.","1947, 1956, 1962, 1968."]]}
+]);

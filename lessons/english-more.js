@@ -239,3 +239,78 @@ tasks:[
 [2,"She ___ here since 2020.","",["has worked","works","is working","worked"],"since 2020: დაიწყო წარსულში და გრძელდება.","since 2020: it started in the past and continues."],
 [3,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["Most people are afraid of change.","Most people is afraid of change.","Most people are afraid from change.","Most peoples are afraid of change."],"people მრავლობითია, afraid-ს კი of სჭირდება.","people is plural, and afraid takes of."]]}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("english",[
+{ka:["Perfect Continuous, Future Perfect და Future in the Past",`|დრო|ფორმა|რას გამოხატავს
+|Present Perfect Continuous|have / has been + -ing|დაიწყო წარსულში, ახლაც გრძელდება
+|Past Perfect Continuous|had been + -ing|გრძელდებოდა წარსულის სხვა მომენტამდე
+|Future Perfect|will have + III ფორმა|მომავლის მომენტისთვის უკვე დასრულებული იქნება
+|Future Continuous|will be + -ing|მომავლის მომენტში მიმდინარე იქნება
+|Future in the Past|would + ზმნა|მომავალი წარსულის თვალთახედვით
+- I have been waiting for two hours. (ახლაც ველოდები)
+- She was tired because she had been working all day.
+- By June I will have finished school.
+- He said he would call me.
+= სიტყვები, რომლებიც გვკარნახობს: for, since, all day: Continuous. by + მომავალი დრო: Future Perfect.
+? By the time you arrive, we ___ dinner. (cook)
+! will have cooked: მოსვლის მომენტისთვის უკვე მზად იქნება.`],
+en:["Perfect Continuous, Future Perfect and Future in the Past",`|Tense|Form|Meaning
+|Present Perfect Continuous|have / has been + -ing|started in the past and still going on
+|Past Perfect Continuous|had been + -ing|was going on up to another moment in the past
+|Future Perfect|will have + 3rd form|will be finished by a moment in the future
+|Future Continuous|will be + -ing|will be going on at a moment in the future
+|Future in the Past|would + verb|the future seen from the past
+- I have been waiting for two hours. (I am still waiting)
+- She was tired because she had been working all day.
+- By June I will have finished school.
+- He said he would call me.
+= Words that help: for, since, all day: Continuous. by + a future time: Future Perfect.
+? By the time you arrive, we ___ dinner. (cook)
+! will have cooked: it will be ready before you come.`],
+tasks:[
+[1,"It ___ since morning, and it hasn't stopped yet.","",["has been raining","rained","will rain","was raining"],"since morning და ჯერ არ შეწყვეტილა.","since morning, and it is still going on."],
+[1,"She promised that she ___ me the next day.","",["would call","will call","calls","has called"],"promised წარსულია, ამიტომ would.","promised is in the past, so would."],
+[2,"By 2030 they ___ the new bridge.","",["will have built","will be build","have built","built"],"by 2030: იმ დროისთვის დასრულებული იქნება.","by 2030: finished before that time."],
+[2,"His eyes were red because he ___ all night.","",["had been reading","has been reading","reads","will have read"],"მოქმედება წარსულის მომენტამდე გრძელდებოდა.","It was going on up to a moment in the past."],
+[3,"This time tomorrow we ___ over the Black Sea.","",["will be flying","will have flown","would fly","have been flying"],"მომავლის კონკრეტულ მომენტში მიმდინარე მოქმედება.","It will be in progress at that moment."]]},
+{ka:["myself, let და make, ზედსართავების რიგი, look და feel",`# უკუქცევითი და ემფატური ნაცვალსახელები
+myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.
+- უკუქცევითი: He cut himself. (თავისი თავი)
+- ემფატური: I made it myself. (მე თვითონ)
+- by myself: მარტო.
+# let და make
+= let / make + ადამიანი + ზმნა to-ს გარეშე
+- My parents let me stay out late. (ნებას მრთავენ)
+- The teacher made us rewrite the essay. (გვაიძულა)
+# ზედსართავების რიგი
+აზრი, ზომა, ასაკი, ფერი, წარმომავლობა, მასალა, შემდეგ არსებითი.
+- a beautiful old wooden house, a big black Italian car
+# მაერთი ზმნები
+be, look, feel, sound, taste, smell, seem, become: მათ შემდეგ ზედსართავი დგას და არა ზმნიზედა.
+- The soup smells good. (არა well)
+? She looks (happy / happily) today.
+! happy: look აქ მდგომარეობას აღწერს.`],
+en:["myself, let and make, order of adjectives, look and feel",`# Reflexive and emphatic pronouns
+myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.
+- Reflexive: He cut himself.
+- Emphatic: I made it myself. (nobody helped me)
+- by myself: alone.
+# let and make
+= let / make + person + verb without to
+- My parents let me stay out late. (they allow it)
+- The teacher made us rewrite the essay. (we had to)
+# The order of adjectives
+Opinion, size, age, colour, origin, material, then the noun.
+- a beautiful old wooden house, a big black Italian car
+# Linking verbs
+be, look, feel, sound, taste, smell, seem, become: an adjective follows them, not an adverb.
+- The soup smells good. (not well)
+? She looks (happy / happily) today.
+! happy: here look describes a state.`],
+tasks:[
+[1,"My parents let me ___ to the party.","",["go","to go","going","went"],"let-ის შემდეგ to არ იწერება.","No to after let."],
+[1,"Be careful! You may hurt ___.","",["yourself","you","your","yours"],"შენს თავს: yourself.","The action goes back to you."],
+[2,"This cake tastes ___.","",["wonderful","wonderfully","well","badly"],"taste მაერთი ზმნაა, მას ზედსართავი მოსდევს.","taste is a linking verb, so an adjective follows."],
+[2,"She bought a ___ bag.","",["lovely small red leather","red lovely leather small","leather small lovely red","small leather red lovely"],"აზრი, ზომა, ფერი, მასალა.","Opinion, size, colour, material."],
+[3,"The film was so sad that it made everyone ___.","",["cry","to cry","crying","cried"],"make + ადამიანი + ზმნა to-ს გარეშე.","make + person + verb without to."]]}
+]);

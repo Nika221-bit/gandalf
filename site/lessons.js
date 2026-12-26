@@ -2880,6 +2880,257 @@ en:["How to write a full solution",`In the last problems of the exam the answer 
 write:{task:"დაწერეთ სრული ამოხსნა:\n\nორი ქალაქი ერთმანეთისგან 120 კმ-ითაა დაშორებული. მოტოციკლი ამ გზას ველოსიპედზე 6 საათით ნაკლებ დროში გადის, რადგან მისი სიჩქარე 45 კმ/სთ-ით მეტია. იპოვეთ ველოსიპედის სიჩქარე.",points:["წერია, რა არის x: ველოსიპედის სიჩქარე.","განტოლება: 120/x − 120/(x + 45) = 6.","გამარტივება: x² + 45x − 900 = 0.","ფესვები: x = 15 და x = −60. ახსნილია, რატომ არ გამოდგება −60.","შემოწმება: 120/15 = 8 სთ, 120/60 = 2 სთ, სხვაობა 6 სთ.","პასუხი ერთეულით: 15 კმ/სთ."]},
 writeEn:{task:"Write a full solution:\n\nTwo towns are 120 km apart. A motorcycle covers this distance in 6 hours less than a bicycle, because its speed is 45 km/h higher. Find the speed of the bicycle.",points:["You wrote what x is: the speed of the bicycle.","The equation: 120/x − 120/(x + 45) = 6.","Simplified: x² + 45x − 900 = 0.","The roots: x = 15 and x = −60. You explained why −60 doesn't work.","The check: 120/15 = 8 h, 120/60 = 2 h, the difference is 6 h.","The answer with its unit: 15 km/h."]}}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("math",[
+{ka:["ნაშთი და ორობითი ჩანაწერი",`# ნაშთიანი გაყოფა
+= a = b · q + r, სადაც 0 ≤ r < b
+? იპოვეთ 45-ის 7-ზე გაყოფის ნაშთი.
+! 7 · 6 = 42, 45 − 42 = 3.
+# ორობითი სისტემა
+მხოლოდ 0 და 1 გამოიყენება. ადგილები მარჯვნიდან ნიშნავს: 1, 2, 4, 8, 16, 32.
+? რას უდრის ორობითი 1101 ათობითში?
+! 8 + 4 + 0 + 1 = 13.
+? ჩაწერეთ 25 ორობითში.
+! 25 = 16 + 8 + 1, ამიტომ 11001.
+= სხვა გზა: რიცხვი თანმიმდევრულად გაყავით 2-ზე და ნაშთები ბოლოდან წაიკითხეთ.`],
+en:["Remainders and binary numbers",`# Division with a remainder
+= a = b · q + r, where 0 ≤ r < b
+? Find the remainder when 45 is divided by 7.
+! 7 · 6 = 42, 45 − 42 = 3.
+# The binary system
+It uses only 0 and 1. From the right, the places mean 1, 2, 4, 8, 16, 32.
+? What is binary 1101 in the decimal system?
+! 8 + 4 + 0 + 1 = 13.
+? Write 25 in binary.
+! 25 = 16 + 8 + 1, so 11001.
+= Another way: keep dividing by 2 and read the remainders from the last to the first.`],
+tasks:[
+[1,"რა ნაშთი რჩება 50-ის 8-ზე გაყოფისას?","What is the remainder when 50 is divided by 8?",2,"8 · 6 = 48.","8 · 6 = 48."],
+[1,"ჩაწერეთ ორობითი 1010 ათობითში.","Write binary 1010 in the decimal system.",10,"8 + 2 = 10.","8 + 2 = 10."],
+[2,"ჩაწერეთ ორობითი 10110 ათობითში.","Write binary 10110 in the decimal system.",22,"16 + 4 + 2 = 22.","16 + 4 + 2 = 22."],
+[2,"როგორ იწერება 19 ორობითში?","How is 19 written in binary?",["10011","10101","11001","1011"],"19 = 16 + 2 + 1.","19 = 16 + 2 + 1."],
+[3,"რიცხვი 9-ზე გაყოფისას განაყოფში 5-ს და ნაშთში 7-ს იძლევა. იპოვეთ რიცხვი.","A number divided by 9 gives the quotient 5 and the remainder 7. Find the number.",52,"9 · 5 + 7 = 52.","9 · 5 + 7 = 52."]]},
+{ka:["მედიანა, შუახაზი და სიმაღლე ჰიპოტენუზაზე",`# მედიანები
+სამივე მედიანა ერთ წერტილში იკვეთება და თითოეულს 2 : 1 შეფარდებით ყოფს, წვეროს მხრიდან.
+? მედიანა 12-ია. რა მანძილია წვეროდან გადაკვეთის წერტილამდე?
+! 12 · 2/3 = 8.
+# შუახაზი
+- სამკუთხედის შუახაზი მესამე გვერდის პარალელურია და მისი ნახევარია.
+- ტრაპეციის შუახაზი ფუძეების ჯამის ნახევარია.
+# თალესის თეორემა
+პარალელური წრფეები კუთხის გვერდებზე პროპორციულ მონაკვეთებს კვეთს.
+# მართკუთხა სამკუთხედი
+h ჰიპოტენუზაზე დაშვებული სიმაღლეა, x და y კათეტების გეგმილები.
+= h² = x · y, a² = c · x, b² = c · y, c · h = a · b
+? გეგმილებია 4 და 9. იპოვეთ სიმაღლე.
+! h = √36 = 6.
+# პარალელოგრამი
+= d₁² + d₂² = 2(a² + b²)`],
+en:["Medians, midlines and the height to the hypotenuse",`# Medians
+The three medians meet at one point, which divides each of them 2 : 1 from the vertex.
+? A median is 12. How far is the vertex from the meeting point?
+! 12 · 2/3 = 8.
+# Midlines
+- The midline of a triangle is parallel to the third side and half as long.
+- The midline of a trapezium is half of the sum of its bases.
+# Thales' theorem
+Parallel lines cut proportional segments on the sides of an angle.
+# Right triangle
+h is the height to the hypotenuse, x and y are the projections of the legs.
+= h² = x · y, a² = c · x, b² = c · y, c · h = a · b
+? The projections are 4 and 9. Find the height.
+! h = √36 = 6.
+# Parallelogram
+= d₁² + d₂² = 2(a² + b²)`],
+tasks:[
+[1,"სამკუთხედის გვერდია 14. იპოვეთ მისი პარალელური შუახაზი.","A side of a triangle is 14. Find the midline parallel to it.",7,"შუახაზი გვერდის ნახევარია.","The midline is half of the side."],
+[1,"ტრაპეციის ფუძეებია 6 და 10. იპოვეთ შუახაზი.","The bases of a trapezium are 6 and 10. Find the midline.",8,"(6 + 10)/2 = 8.","(6 + 10)/2 = 8."],
+[2,"მედიანა 15-ია. იპოვეთ მანძილი წვეროდან მედიანების გადაკვეთის წერტილამდე.","A median is 15. Find the distance from the vertex to the point where the medians meet.",10,"15 · 2/3 = 10.","15 · 2/3 = 10."],
+[2,"ჰიპოტენუზა 20-ია, კათეტის გეგმილი მასზე 5. იპოვეთ ეს კათეტი.","The hypotenuse is 20 and the projection of a leg on it is 5. Find this leg.",10,"a² = 20 · 5 = 100.","a² = 20 · 5 = 100."],
+[3,"პარალელოგრამის გვერდებია 7 და 9, ერთი დიაგონალი 8. იპოვეთ მეორე დიაგონალი.","The sides of a parallelogram are 7 and 9, one diagonal is 8. Find the other diagonal.",14,"2(49 + 81) − 64 = 196, √196 = 14.","2(49 + 81) − 64 = 196, √196 = 14."]]},
+{ka:["ვექტორები სივრცეში: კოლინეარული და კომპლანარული",`2027 წლის პროგრამაში ეს ცნებები ცალკეა დასახელებული.
+|ცნება|რას ნიშნავს|როგორ შევამოწმოთ
+|კოლინეარული|ერთი წრფის პარალელურია|კოორდინატები პროპორციულია
+|მართობული (ორთოგონალური)|კუთხე 90°-ია|სკალარული ნამრავლი 0-ია
+|კომპლანარული|ერთი სიბრტყის პარალელურია|ერთი ვექტორი დანარჩენი ორით გამოისახება
+- ნებისმიერი ორი ვექტორი კომპლანარულია. კითხვა მხოლოდ სამი ან მეტი ვექტორისთვის ჩნდება.
+? კოლინეარულია თუ არა (1, 2, 3) და (2, 4, 6)?
+! დიახ: მეორე პირველზე 2-ჯერ დიდია.
+? კომპლანარულია თუ არა a, b და a + b?
+! დიახ: a + b იმავე სიბრტყეშია, რომელშიც a და b.
+# სივრცეში ფორმულები იგივეა
+= |a| = √(x² + y² + z²), a · b = x₁x₂ + y₁y₂ + z₁z₂
+? იპოვეთ (2, 3, 6) ვექტორის სიგრძე.
+! √(4 + 9 + 36) = 7.`],
+en:["Vectors in space: collinear and coplanar",`The 2027 programme names these ideas separately.
+|Idea|Meaning|How to check
+|collinear|parallel to one line|the coordinates are proportional
+|perpendicular (orthogonal)|the angle is 90°|the dot product is 0
+|coplanar|parallel to one plane|one vector is made from the other two
+- Any two vectors are coplanar. The question matters only for three or more.
+? Are (1, 2, 3) and (2, 4, 6) collinear?
+! Yes: the second is 2 times the first.
+? Are a, b and a + b coplanar?
+! Yes: a + b lies in the same plane as a and b.
+# The formulas are the same in space
+= |a| = √(x² + y² + z²), a · b = x₁x₂ + y₁y₂ + z₁z₂
+? Find the length of (2, 3, 6).
+! √(4 + 9 + 36) = 7.`],
+tasks:[
+[1,"იპოვეთ (1, 2, 2) ვექტორის სიგრძე.","Find the length of the vector (1, 2, 2).",3,"√(1 + 4 + 4) = 3.","√(1 + 4 + 4) = 3."],
+[1,"(2, 3) და (6, k) კოლინეარულია. იპოვეთ k.","(2, 3) and (6, k) are collinear. Find k.",9,"6 : 2 = 3, k = 3 · 3 = 9.","6 : 2 = 3, k = 3 · 3 = 9."],
+[2,"(1, 2, 3) და (4, k, −2) მართობულია. იპოვეთ k.","(1, 2, 3) and (4, k, −2) are perpendicular. Find k.",1,"4 + 2k − 6 = 0, k = 1.","4 + 2k − 6 = 0, k = 1."],
+[2,"რომელი სამეულია ყოველთვის კომპლანარული?","Which three vectors are always coplanar?",{k:["a, b და a − b","კუბის ერთი წვეროდან გამოსული სამი წიბო","ნებისმიერი სამი ვექტორი","სამი ურთიერთმართობული ვექტორი"],e:["a, b and a − b","three edges of a cube from one vertex","any three vectors","three vectors perpendicular to each other"]},"a − b იმავე სიბრტყეშია, რომელშიც a და b.","a − b lies in the same plane as a and b."],
+[3,"იპოვეთ კუთხე (1, 0) და (1, 1) ვექტორებს შორის გრადუსებში.","Find the angle between (1, 0) and (1, 1) in degrees.",45,"cos α = 1/√2.","cos α = 1/√2.","°"]]},
+{ka:["სამი მართობის თეორემა, შლილი და ბრუნვის სხეულები",`# სამი მართობის თეორემა
+PA სიბრტყის მართობია, AH კი სიბრტყეში მდებარე წრფის მართობი. მაშინ PH-იც ამ წრფის მართობია.
+? PA = 12, AH = 5. იპოვეთ მანძილი P-დან წრფემდე.
+! PH = √(144 + 25) = 13.
+# ეილერის ფორმულა
+= წვეროები − წიბოები + წახნაგები = 2
+კუბი: 8 − 12 + 6 = 2. ფორმულა ამოზნექილი მრავალწახნაგასთვის სრულდება.
+# შლილი
+|სხეული|გვერდითი ზედაპირის შლილი
+|ცილინდრი|მართკუთხედი 2πr × h
+|კონუსი|სექტორი, რომლის რადიუსია l
+|კუბი (მთლიანი)|6 კვადრატი
+# ბრუნვის სხეულები
+- მართკუთხედი გვერდის გარშემო: ცილინდრი.
+- მართკუთხა სამკუთხედი კათეტის გარშემო: კონუსი.
+? სამკუთხედი კათეტებით 3 და 4 ბრუნავს 4-ის ტოლი კათეტის გარშემო.
+! კონუსი: r = 3, h = 4, V = π · 9 · 4 / 3 = 12π.`],
+en:["Three perpendiculars, nets and solids of revolution",`# The theorem of three perpendiculars
+PA is perpendicular to a plane, and AH is perpendicular to a line in that plane. Then PH is also perpendicular to the line.
+? PA = 12, AH = 5. Find the distance from P to the line.
+! PH = √(144 + 25) = 13.
+# Euler's formula
+= vertices − edges + faces = 2
+Cube: 8 − 12 + 6 = 2. The formula works for convex polyhedra.
+# Nets
+|Solid|Net of the lateral surface
+|cylinder|a rectangle 2πr × h
+|cone|a sector with radius l
+|cube (whole)|6 squares
+# Solids of revolution
+- A rectangle around its side: a cylinder.
+- A right triangle around a leg: a cone.
+? A triangle with legs 3 and 4 turns around the leg 4.
+! A cone: r = 3, h = 4, V = π · 9 · 4 / 3 = 12π.`],
+tasks:[
+[1,"რა ფიგურაა ცილინდრის გვერდითი ზედაპირის შლილი?","What shape is the net of the lateral surface of a cylinder?",{k:["მართკუთხედი","წრე","სექტორი","სამკუთხედი"],e:["a rectangle","a circle","a sector","a triangle"]}],
+[1,"ამოზნექილ მრავალწახნაგას 6 წვერო და 10 წიბო აქვს. რამდენი წახნაგი აქვს?","A convex polyhedron has 6 vertices and 10 edges. How many faces does it have?",6,"6 − 10 + F = 2, F = 6.","6 − 10 + F = 2, F = 6."],
+[2,"PA = 8 სიბრტყის მართობია, A-დან სიბრტყის წრფემდე მანძილი 6-ია. იპოვეთ მანძილი P-დან ამ წრფემდე.","PA = 8 is perpendicular to a plane, and A is 6 away from a line in the plane. Find the distance from P to the line.",10,"√(64 + 36) = 10.","√(64 + 36) = 10."],
+[2,"მართკუთხედი 2 × 5 ბრუნავს 5-ის ტოლი გვერდის გარშემო. მოცულობა kπ-ია. იპოვეთ k.","A 2 × 5 rectangle turns around the side 5. The volume is kπ. Find k.",20,"ცილინდრი: π · 4 · 5 = 20π.","A cylinder: π · 4 · 5 = 20π."],
+[3,"სამკუთხედი კათეტებით 6 და 8 ბრუნავს 8-ის ტოლი კათეტის გარშემო. გვერდითი ზედაპირი kπ-ია. იპოვეთ k.","A right triangle with legs 6 and 8 turns around the leg 8. The lateral surface is kπ. Find k.",60,"l = 10, πrl = 60π.","l = 10, πrl = 60π."]]},
+{ka:["გეომეტრიული გარდაქმნები",`|გარდაქმნა|წერტილი (x, y) გადადის
+|სიმეტრია სათავის მიმართ|(−x, −y)
+|სიმეტრია x ღერძის მიმართ|(x, −y)
+|სიმეტრია y ღერძის მიმართ|(−x, y)
+|პარალელური გადატანა (a, b)|(x + a, y + b)
+|ჰომოთეტია სათავიდან, კოეფიციენტი k|(kx, ky)
+|მობრუნება 90°-ით, საათის ისრის საწინააღმდეგოდ|(−y, x)
+- სიმეტრია, გადატანა და მობრუნება ზომებს არ ცვლის.
+- ჰომოთეტია სიგრძეებს |k|-ჯერ ცვლის, ფართობს k²-ჯერ. კუთხეები რჩება.
+? იპოვეთ A(3, −2) წერტილის სიმეტრიული წერტილი x ღერძის მიმართ.
+! x იგივეა, y ნიშანს იცვლის: (3, 2).
+# სიმეტრიის ღერძები
+კვადრატს 4 აქვს, მართკუთხედს 2, ტოლგვერდა სამკუთხედს 3, წრეს უსასრულოდ ბევრი. პარალელოგრამს ზოგადად ღერძი არ აქვს, მაგრამ სიმეტრიის ცენტრი აქვს.`],
+en:["Geometric transformations",`|Transformation|The point (x, y) goes to
+|symmetry about the origin|(−x, −y)
+|reflection in the x-axis|(x, −y)
+|reflection in the y-axis|(−x, y)
+|translation (a, b)|(x + a, y + b)
+|homothety from the origin with factor k|(kx, ky)
+|rotation by 90° anticlockwise|(−y, x)
+- Symmetry, translation and rotation don't change sizes.
+- A homothety changes lengths |k| times and the area k² times. Angles stay the same.
+? Reflect A(3, −2) in the x-axis.
+! x stays, y changes its sign: (3, 2).
+# Axes of symmetry
+A square has 4, a rectangle 2, an equilateral triangle 3, a circle infinitely many. A parallelogram in general has no axis, but it has a centre of symmetry.`],
+tasks:[
+[1,"რომელ წერტილში გადადის (4, −1) სათავის მიმართ სიმეტრიისას?","Where does (4, −1) go under symmetry about the origin?",["(−4, 1)","(4, 1)","(−4, −1)","(−1, 4)"],"ორივე კოორდინატი ნიშანს იცვლის.","Both coordinates change sign."],
+[1,"სიმეტრიის რამდენი ღერძი აქვს კვადრატს?","How many axes of symmetry does a square have?",4,"ორი დიაგონალი და ორი შუამართობი.","Two diagonals and two lines through the midpoints of the sides."],
+[2,"(2, 5) წერტილი (−3, 1) ვექტორით გადაიტანეს. რას უდრის ახალი x?","The point (2, 5) is moved by the vector (−3, 1). What is the new x?",-1,"2 − 3 = −1.","2 − 3 = −1."],
+[2,"ფიგურის ფართობია 5. ჰომოთეტიის კოეფიციენტია 3. იპოვეთ ახალი ფართობი.","The area of a figure is 5. The factor of a homothety is 3. Find the new area.",45,"5 · 3² = 45.","5 · 3² = 45."],
+[3,"რომელ წერტილში გადადის (3, 1) სათავის გარშემო საათის ისრის საწინააღმდეგოდ 90°-ით მობრუნებისას?","Where does (3, 1) go when it is rotated by 90° anticlockwise about the origin?",["(−1, 3)","(1, −3)","(−3, −1)","(1, 3)"],"(x, y) გადადის (−y, x)-ში.","(x, y) goes to (−y, x)."]]},
+{ka:["სტატისტიკა და ალბათობა: რაც პროგრამას ემატება",`# მონაცემები
+|სიდიდე|რას ნიშნავს
+|მედიანა|დალაგებული რიგის შუა რიცხვი
+|მოდა|ყველაზე ხშირი რიცხვი
+|გაბნევის დიაპაზონი|უდიდესი − უმცირესი
+|საშუალო კვადრატული გადახრა|√(გადახრების კვადრატების საშუალო)
+? იპოვეთ 1, 3, 5, 7 რიცხვების საშუალო კვადრატული გადახრა.
+! საშუალო 4. გადახრები −3, −1, 1, 3. კვადრატების საშუალო (9 + 1 + 1 + 9)/4 = 5. პასუხი √5.
+= თუ რიცხვების რაოდენობა ლუწია, მედიანა ორი შუა რიცხვის საშუალოა.
+# ალბათობის წესები
+= P(A ან B) = P(A) + P(B) − P(A და B)
+- არათავსებადი: P(A და B) = 0. დამოუკიდებელი: P(A და B) = P(A) · P(B).
+# გეომეტრიული ალბათობა
+= P = საჭირო ნაწილის სიგრძე ან ფართობი / მთლიანი
+? 10 სმ მონაკვეთზე შემთხვევით წერტილს ირჩევენ. რა არის ალბათობა, რომ ის შუაწერტილიდან 2 სმ-ზე ახლოს იქნება?
+! საჭირო ნაწილი 4 სმ-ია: 4/10 = 0.4.`],
+en:["Statistics and probability: the rest of the programme",`# Data
+|Quantity|Meaning
+|median|the middle number of the ordered list
+|mode|the most frequent number
+|range|the greatest − the least
+|standard deviation|√(mean of the squared deviations)
+? Find the standard deviation of 1, 3, 5, 7.
+! The mean is 4. The deviations are −3, −1, 1, 3. The mean of the squares is (9 + 1 + 1 + 9)/4 = 5. Answer: √5.
+= If there is an even number of values, the median is the mean of the two middle ones.
+# Rules of probability
+= P(A or B) = P(A) + P(B) − P(A and B)
+- Mutually exclusive: P(A and B) = 0. Independent: P(A and B) = P(A) · P(B).
+# Geometric probability
+= P = length or area of the needed part / the whole
+? A random point is chosen on a 10 cm segment. What is the probability that it is closer than 2 cm to the midpoint?
+! The needed part is 4 cm: 4/10 = 0.4.`],
+tasks:[
+[1,"იპოვეთ მედიანა: 3, 7, 1, 9, 5.","Find the median of 3, 7, 1, 9, 5.",5,"დალაგებული: 1, 3, 5, 7, 9.","In order: 1, 3, 5, 7, 9."],
+[1,"იპოვეთ გაბნევის დიაპაზონი: 4, 11, 6, 2.","Find the range of 4, 11, 6, 2.",9,"11 − 2 = 9.","11 − 2 = 9."],
+[2,"P(A) = 0.5, P(B) = 0.4, P(A და B) = 0.2. იპოვეთ P(A ან B).","P(A) = 0.5, P(B) = 0.4, P(A and B) = 0.2. Find P(A or B).",0.7,"0.5 + 0.4 − 0.2 = 0.7.","0.5 + 0.4 − 0.2 = 0.7."],
+[2,"კვადრატში, რომლის გვერდია 4, შემთხვევით წერტილს ირჩევენ. რა არის ალბათობა, რომ ის შიგნით მდებარე 2-ის ტოლი გვერდის კვადრატში მოხვდება?","A random point is chosen in a square with side 4. What is the probability that it falls in a smaller square with side 2 inside it?",0.25,"4/16 = 0.25.","4/16 = 0.25."],
+[3,"იპოვეთ საშუალო კვადრატული გადახრა: 2, 4, 4, 4, 5, 5, 7, 9.","Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.",2,"საშუალო 5, გადახრების კვადრატების ჯამი 32, 32/8 = 4, √4 = 2.","The mean is 5, the sum of squared deviations is 32, 32/8 = 4, √4 = 2."]]},
+{ka:["კუბების ფორმულები, ლოგარითმის ფუძის შეცვლა და დაყვანა",`# კუბები
+= a³ + b³ = (a + b)(a² − ab + b²)
+= a³ − b³ = (a − b)(a² + ab + b²)
+= (a ± b)³ = a³ ± 3a²b + 3ab² ± b³
+? a + b = 5, ab = 6. იპოვეთ a³ + b³.
+! (a + b)³ − 3ab(a + b) = 125 − 90 = 35.
+# ფუძის შეცვლა
+= logₐ b = logₙ b / logₙ a
+? log₄ 8
+! log₂ 8 / log₂ 4 = 3/2.
+# დაყვანის ფორმულები
+- 180°-სა და 360°-თან ფუნქციის სახელი რჩება: sin(180° + α) = −sin α.
+- 90°-სა და 270°-თან სახელი იცვლება: sin(90° + α) = cos α, cos(90° + α) = −sin α.
+= ნიშანი იმ მეოთხედით დაადგინეთ, რომელშიც საწყისი კუთხე დევს.
+? cos 240°
+! cos(180° + 60°) = −cos 60° = −0.5.`],
+en:["Cubes, change of base and reduction formulas",`# Cubes
+= a³ + b³ = (a + b)(a² − ab + b²)
+= a³ − b³ = (a − b)(a² + ab + b²)
+= (a ± b)³ = a³ ± 3a²b + 3ab² ± b³
+? a + b = 5, ab = 6. Find a³ + b³.
+! (a + b)³ − 3ab(a + b) = 125 − 90 = 35.
+# Change of base
+= logₐ b = logₙ b / logₙ a
+? log₄ 8
+! log₂ 8 / log₂ 4 = 3/2.
+# Reduction formulas
+- With 180° and 360° the name of the function stays: sin(180° + α) = −sin α.
+- With 90° and 270° the name changes: sin(90° + α) = cos α, cos(90° + α) = −sin α.
+= Find the sign from the quadrant of the original angle.
+? cos 240°
+! cos(180° + 60°) = −cos 60° = −0.5.`],
+tasks:[
+[1,"გამოთვალეთ sin 150°.","Calculate sin 150°.",0.5,"sin(180° − 30°) = sin 30°.","sin(180° − 30°) = sin 30°."],
+[1,"დაშალეთ მამრავლებად: x³ − 8.","Factor x³ − 8.",["(x − 2)(x² + 2x + 4)","(x − 2)(x² − 2x + 4)","(x − 2)³","(x + 2)(x² − 2x + 4)"],"a³ − b³, სადაც b = 2.","a³ − b³ with b = 2."],
+[2,"გამოთვალეთ log₈ 16.","Calculate log₈ 16.",4/3,"log₂ 16 / log₂ 8 = 4/3.","log₂ 16 / log₂ 8 = 4/3."],
+[2,"გამოთვალეთ log₂ 3 · log₃ 8.","Calculate log₂ 3 · log₃ 8.",3,"ფუძის შეცვლით ეს log₂ 8 = 3-ია.","By changing the base this is log₂ 8 = 3."],
+[3,"a + b = 4, ab = 1. იპოვეთ a³ + b³.","a + b = 4, ab = 1. Find a³ + b³.",52,"64 − 3 · 1 · 4 = 52.","64 − 3 · 1 · 4 = 52."]]}
+]);
 // lessons/physics-more.js
 moreLessons("physics",[
 {ka:["ფარდობითი მოძრაობა და მოძრაობის გრაფიკები",`სიჩქარე იმაზეა დამოკიდებული, საიდან ვაკვირდებით სხეულს.
@@ -3077,7 +3328,7 @@ tasks:[
 [1,"2 ომი და 4 ომი მიმდევრობითაა, ძაბვა 12 ვ. რა ძაბვაა 4 ომზე?","2 Ω and 4 Ω are in series, the voltage is 12 V. What is the voltage on the 4 Ω resistor?",8,"I = 12/6 = 2 ა, U = 2 · 4 = 8 ვ.","I = 12/6 = 2 A, U = 2 · 4 = 8 V.","V"],
 [2,"12 ომი და 6 ომი პარალელურადაა, მათთან მიმდევრობით 5 ომი. იპოვეთ საერთო წინაღობა.","12 Ω and 6 Ω are in parallel, and 5 Ω is in series with them. Find the total resistance.",9,"12 · 6/18 = 4, 4 + 5 = 9 ომი.","12 · 6/18 = 4, 4 + 5 = 9 Ω.","Ω"],
 [2,"ელემენტის ემძ 12 ვ-ია, შიდა წინაღობა 0.5 ომი. იპოვეთ მოკლე ჩართვის დენი.","The EMF of a cell is 12 V, its internal resistance is 0.5 Ω. Find the short-circuit current.",24,"12/0.5 = 24 ა.","12/0.5 = 24 A.","A"],
-[2,"2 და 3 მკფ კონდენსატორები პარალელურადაა შეერთებული. იპოვეთ საერთო ტევადობა.","Capacitors of 2 and 3 µF are in parallel. Find the total capacitance.",5,"კონდენსატორებისთვის პარალელურად ვკრებთ: 2 + 3 = 5 მკფ.","For capacitors in parallel we add: 2 + 3 = 5 µF.","µF"],
+[2,"10 ვ ძაბვაზე 20 ომი წინაღობაა ჩართული. იპოვეთ სიმძლავრე.","A 20 Ω resistor is connected to 10 V. Find the power.",5,"U²/R = 100/20 = 5 ვტ.","U²/R = 100/20 = 5 W.","W"],
 [3,"ორი ერთნაირი წინაღობა მიმდევრობითი შეერთებიდან პარალელურზე გადართეს, ძაბვა იგივე დარჩა. რამდენჯერ გაიზარდა საერთო სიმძლავრე?","Two equal resistors were switched from series to parallel at the same voltage. How many times did the total power grow?",4,"2R-დან R/2-მდე წინაღობა 4-ჯერ შემცირდა, P = U²/R კი 4-ჯერ გაიზარდა.","The resistance fell 4 times, from 2R to R/2, so P = U²/R grew 4 times."]]},
 
 {ka:["ფიზიკის ამოცანის სრული ამოხსნა",`გამოცდის რთულ ამოცანებს ამოხსნა სჭირდება, არა მარტო პასუხი.
@@ -3104,6 +3355,103 @@ en:["A full solution of a physics problem",`The hard problems of the exam need a
 = Solving in letters means fewer mistakes, and the examiner can easily see your idea.`],
 write:{task:"დაწერეთ სრული ამოხსნა:\n\n2 კგ ყუთს ჰორიზონტალურ იატაკზე 14 ნ ჰორიზონტალური ძალით ექაჩებიან. ხახუნის კოეფიციენტია 0.3, ყუთი უძრაობიდან იძვრის. რა მანძილს გაივლის ის 3 წამში? g = 10 მ/წმ².",points:["ჩამოწერილია მოცემულობა: m, F, μ, t, v₀ = 0.","ნახაზზე ოთხი ძალაა: სიმძიმე, რეაქცია, წევა და ხახუნი.","ხახუნი: μmg = 0.3 · 2 · 10 = 6 ნ.","ნიუტონის II კანონი: a = (14 − 6)/2 = 4 მ/წმ².","მანძილი: s = at²/2 = 4 · 9/2 = 18 მ.","პასუხს ერთეული აქვს: 18 მ."]},
 writeEn:{task:"Write a full solution:\n\nA 2 kg box is pulled along a horizontal floor with a horizontal force of 14 N. The coefficient of friction is 0.3, the box starts from rest. How far does it move in 3 seconds? g = 10 m/s².",points:["The given values are listed: m, F, μ, t, v₀ = 0.","The drawing has four forces: gravity, reaction, pull and friction.","Friction: μmg = 0.3 · 2 · 10 = 6 N.","Newton's second law: a = (14 − 6)/2 = 4 m/s².","Distance: s = at²/2 = 4 · 9/2 = 18 m.","The answer has a unit: 18 m."]}}
+]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("physics",[
+{ka:["მარტივი მექანიზმები და მ.ქ.კ.",`= მექანიკის ოქროს წესი: რამდენჯერაც ძალაში ვიგებთ, იმდენჯერ ვაგებთ მანძილში
+|მექანიზმი|რას გვაძლევს (ხახუნის გარეშე)
+|უძრავი ჭოჭონაქი|ძალის მიმართულებას ცვლის, ძალაში არ ვიგებთ
+|მოძრავი ჭოჭონაქი|ძალაში 2-ჯერ ვიგებთ, თოკს 2-ჯერ მეტად ვწევთ
+|დახრილი სიბრტყე|F = mg · h / l
+|ბერკეტი|F₁l₁ = F₂l₂
+# მარგი ქმედების კოეფიციენტი
+= η = სასარგებლო მუშაობა / სრული მუშაობა · 100%
+ხახუნის გამო მ.ქ.კ. ყოველთვის 100%-ზე ნაკლებია.
+? 200 ნ ტვირთი 2 მ-ზე ასწიეს, დახარჯეს 500 ჯ. იპოვეთ მ.ქ.კ.
+! სასარგებლო: 200 · 2 = 400 ჯ. 400/500 = 80%.`],
+en:["Simple machines and efficiency",`= The golden rule of mechanics: as many times as we gain in force, we lose in distance
+|Machine|What it gives (without friction)
+|fixed pulley|changes the direction of the force, no gain in force
+|movable pulley|2 times less force, 2 times more rope to pull
+|inclined plane|F = mg · h / l
+|lever|F₁l₁ = F₂l₂
+# Efficiency
+= η = useful work / total work · 100%
+Because of friction, the efficiency is always below 100%.
+? A load of 200 N was lifted 2 m, and 500 J was spent. Find the efficiency.
+! Useful work: 200 · 2 = 400 J. 400/500 = 80%.`],
+tasks:[
+[1,"რა ძალა სჭირდება 300 ნ ტვირთის აწევას ერთი მოძრავი ჭოჭონაქით ხახუნის გარეშე?","What force lifts a load of 300 N with one movable pulley without friction?",150,"300/2 = 150 ნ.","300/2 = 150 N.","N"],
+[1,"რას გვაძლევს უძრავი ჭოჭონაქი?","What does a fixed pulley give?",{k:["ცვლის ძალის მიმართულებას","ძალაში 2-ჯერ მოგებას","მუშაობაში მოგებას","მ.ქ.კ.-ს 100%-ზე მეტს"],e:["a change in the direction of the force","2 times less force","a gain in work","an efficiency above 100%"]}],
+[2,"სასარგებლო მუშაობაა 60 ჯ, სრული 80 ჯ. იპოვეთ მ.ქ.კ.","The useful work is 60 J, the total work is 80 J. Find the efficiency.",75,"60/80 = 75%.","60/80 = 75%.","%"],
+[2,"500 ნ ტვირთი 5 მ სიგრძისა და 1 მ სიმაღლის დახრილ სიბრტყეზე ააქვთ ხახუნის გარეშე. რა ძალაა საჭირო?","A load of 500 N is pulled up an inclined plane 5 m long and 1 m high without friction. What force is needed?",100,"500 · 1/5 = 100 ნ.","500 · 1/5 = 100 N.","N"],
+[3,"მოძრავი ჭოჭონაქით ტვირთი 3 მ-ზე ასწიეს. რამდენ მეტრ თოკს გამოსწევდნენ?","A load was lifted 3 m with a movable pulley. How many metres of rope were pulled?",6,"მანძილში 2-ჯერ ვაგებთ.","We lose 2 times in distance.","m"]]},
+{ka:["დნობა და დუღილი: გრაფიკის წაკითხვა",`# გათბობის გრაფიკი
+- დახრილი მონაკვეთი: ნივთიერება თბება, Q = cmΔT.
+- ჰორიზონტალური მონაკვეთი: დნება ან დუღს. ტემპერატურა არ იცვლება, სითბო კი გარდაქმნაზე იხარჯება.
+= დნობისას ტემპერატურა მუდმივია, მაგრამ შინაგანი ენერგია იზრდება.
+? 1 კგ ყინული 0 °C-ზეა. რა სითბო სჭირდება 10 °C წყლად გადაქცევას? λ = 330 კჯ/კგ, c = 4.2 კჯ/(კგ·°C).
+! დნობა: 330 კჯ. გათბობა: 4.2 · 10 = 42 კჯ. ჯამი: 372 კჯ.
+# დუღილი და წნევა
+წნევის ზრდისას დუღილის ტემპერატურა იზრდება. ამიტომ წნევიან ქვაბში საკვები სწრაფად იხარშება, მაღალ მთაში კი ნელა.
+# მოლეკულების მოძრაობა
+- დიფუზია: ნივთიერებების თავისთავადი შერევა. გათბობისას უფრო სწრაფია.
+- ბროუნის მოძრაობა: მცირე ნაწილაკის უწესრიგო მოძრაობა, რადგან მას მოლეკულები ეჯახება.
+= T = t + 273. აბსოლუტური ნული −273 °C-ია.`],
+en:["Melting and boiling: reading the graph",`# A heating graph
+- A sloping part: the substance gets warmer, Q = cmΔT.
+- A horizontal part: it melts or boils. The temperature doesn't change, the heat goes into the change of state.
+= During melting the temperature is constant, but the internal energy grows.
+? 1 kg of ice is at 0 °C. How much heat turns it into water at 10 °C? λ = 330 kJ/kg, c = 4.2 kJ/(kg·°C).
+! Melting: 330 kJ. Heating: 4.2 · 10 = 42 kJ. Total: 372 kJ.
+# Boiling and pressure
+When the pressure grows, the boiling point grows. So food cooks fast in a pressure cooker and slowly on a high mountain.
+# Motion of molecules
+- Diffusion: substances mix by themselves. It is faster when they are warm.
+- Brownian motion: a small particle moves randomly, because molecules hit it.
+= T = t + 273. Absolute zero is −273 °C.`],
+tasks:[
+[1,"რას ნიშნავს ჰორიზონტალური მონაკვეთი მყარი სხეულის გათბობის გრაფიკზე?","What does a horizontal part mean on the heating graph of a solid?",{k:["სხეული დნება","სხეული ცივდება","გამათბობელი გამორთეს","სხეული სწრაფად თბება"],e:["it is melting","it is cooling","the heater is off","it is warming fast"]},"დნობისას ტემპერატურა მუდმივია.","The temperature is constant during melting."],
+[1,"როგორ იცვლება დუღილის ტემპერატურა წნევის ზრდისას?","How does the boiling point change when the pressure grows?",{k:["იზრდება","მცირდება","არ იცვლება","ნულის ტოლი ხდება"],e:["it grows","it falls","it doesn't change","it becomes zero"]}],
+[2,"რამდენი კილოჯოულია საჭირო 2 კგ ყინულის დასადნობად 0 °C-ზე? λ = 330 კჯ/კგ.","How many kilojoules melt 2 kg of ice at 0 °C? λ = 330 kJ/kg.",660,"330 · 2 = 660 კჯ.","330 · 2 = 660 kJ.","kJ"],
+[2,"რამდენი კელვინია 27 °C?","How many kelvins is 27 °C?",300,"27 + 273 = 300.","27 + 273 = 300.","K"],
+[3,"1 კგ ყინული 0 °C-დან 20 °C წყლად აქციეს. რამდენი კილოჯოული დაიხარჯა? λ = 330 კჯ/კგ, c = 4.2 კჯ/(კგ·°C).","1 kg of ice at 0 °C was turned into water at 20 °C. How many kilojoules were used? λ = 330 kJ/kg, c = 4.2 kJ/(kg·°C).",414,"330 + 4.2 · 20 = 414 კჯ.","330 + 4.2 · 20 = 414 kJ.","kJ"]]},
+{ka:["ელექტრული ველი: ძალწირები და პოტენციალი",`# ძალწირები
+- დადებითი მუხტიდან გამოდის და უარყოფითზე მთავრდება.
+- სადაც ძალწირები ხშირია, ველი ძლიერია.
+- ძალწირები ერთმანეთს არ კვეთს.
+# სუპერპოზიციის პრინციპი
+რამდენიმე მუხტის ველები ვექტორულად იკრიბება.
+? ერთ წერტილში ორი მართობული ველია, 3 ნ/კ და 4 ნ/კ.
+! E = √(9 + 16) = 5 ნ/კ.
+# პოტენციალი
+= A = q(φ₁ − φ₂) = qU, ერთგვაროვან ველში U = Ed
+? 2 კ მუხტი 5 ვ პოტენციალთა სხვაობას გადის. იპოვეთ მუშაობა.
+! A = 2 · 5 = 10 ჯ.
+# დიელექტრიკი
+= დიელექტრიკული შეღწევადობა ε გვიჩვენებს, რამდენჯერ სუსტდება ველი ნივთიერებაში
+მუხტებს შორის ძალა ε-ჯერ მცირდება, კონდენსატორის ტევადობა კი ε-ჯერ იზრდება.`],
+en:["The electric field: field lines and potential",`# Field lines
+- They start at positive charges and end at negative ones.
+- Where the lines are close together, the field is strong.
+- Field lines never cross.
+# The principle of superposition
+The fields of several charges add up as vectors.
+? Two perpendicular fields act at one point, 3 N/C and 4 N/C.
+! E = √(9 + 16) = 5 N/C.
+# Potential
+= A = q(φ₁ − φ₂) = qU, in a uniform field U = Ed
+? A charge of 2 C passes a potential difference of 5 V. Find the work.
+! A = 2 · 5 = 10 J.
+# Dielectric
+= The permittivity ε shows how many times weaker the field is inside a substance
+The force between charges falls ε times, and the capacitance of a capacitor grows ε times.`],
+tasks:[
+[1,"საიდან საით არის მიმართული ელექტრული ველის ძალწირები?","Which way do electric field lines go?",{k:["დადებითი მუხტიდან უარყოფითისკენ","უარყოფითი მუხტიდან დადებითისკენ","ყოველთვის წრეზე","ქვევით, დედამიწისკენ"],e:["from positive to negative charges","from negative to positive charges","always in circles","down, towards the Earth"]}],
+[1,"3 კ მუხტი 4 ვ პოტენციალთა სხვაობას გადის. იპოვეთ ველის მუშაობა.","A charge of 3 C passes a potential difference of 4 V. Find the work of the field.",12,"A = qU = 12 ჯ.","A = qU = 12 J.","J"],
+[2,"ერთგვაროვან ველში U = 100 ვ, d = 0.02 მ. იპოვეთ დაძაბულობა.","In a uniform field U = 100 V, d = 0.02 m. Find the field strength.",5000,"E = U/d = 5000 ვ/მ, იგივე ნ/კ.","E = U/d = 5000 V/m, the same as N/C.","N/C"],
+[2,"მუხტები ჰაერიდან ნივთიერებაში გადაიტანეს, ε = 4. რამდენჯერ შემცირდა ძალა?","Charges were moved from air into a substance with ε = 4. How many times did the force fall?",4,"ძალა ε-ჯერ მცირდება.","The force falls ε times."],
+[3,"წერტილში ორი მართობული ველია: 6 ნ/კ და 8 ნ/კ. იპოვეთ ჯამური დაძაბულობა.","Two perpendicular fields act at a point: 6 N/C and 8 N/C. Find the total field strength.",10,"√(36 + 64) = 10.","√(36 + 64) = 10.","N/C"]]}
 ]);
 // lessons/chemistry-more.js
 moreLessons("chemistry",[
@@ -3379,6 +3727,187 @@ tasks:[
 [3,"რამდენი ნახშირბადის ატომია 2,3-დიმეთილპენტანის მოლეკულაში?","How many carbon atoms are in a molecule of 2,3-dimethylpentane?",7,"პენტანი 5, ორი მეთილი 2: სულ 7.","Pentane has 5, two methyl groups have 2: 7 in total."],
 [3,"დაასახელეთ CH₃–C(CH₃)₂–CH₃.","Name CH₃–C(CH₃)₂–CH₃.",{k:["2,2-დიმეთილპროპანი","2-მეთილბუტანი","პენტანი","2-მეთილპროპანი"],e:["2,2-dimethylpropane","2-methylbutane","pentane","2-methylpropane"]},"გრძელი ჯაჭვი 3 ატომიანია, მეორე ატომზე ორი მეთილია.","The longest chain has 3 atoms, and the second one has two methyl groups."]]}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("chemistry",[
+{ka:["რეაქცია და ენერგია: სითბური ეფექტი, დენის ქიმიური წყარო",`|რეაქცია|რა ხდება|მაგალითი
+|ეგზოთერმული|სითბო გამოიყოფა (+Q)|წვა, ნეიტრალიზაცია
+|ენდოთერმული|სითბო შთაინთქმება (−Q)|CaCO₃-ის დაშლა
+# გამოთვლა
+სითბო მოლების პროპორციულია.
+? CH₄ + 2O₂ → CO₂ + 2H₂O + 890 კჯ. რამდენი სითბო გამოიყოფა 8 გ მეთანის წვისას?
+! n = 8/16 = 0.5 მოლი. 890 · 0.5 = 445 კჯ.
+# შექცევადი რეაქცია
+ორივე მიმართულებით მიდის: N₂ + 3H₂ ⇄ 2NH₃ + Q. გათბობა წონასწორობას ენდოთერმული რეაქციისკენ წევს, აქ მარცხნივ.
+# გალვანური ელემენტი
+ჟანგვა-აღდგენის ენერგია ელექტრულ ენერგიად იქცევა.
+- თუთია-სპილენძის ელემენტში აქტიური ლითონი Zn იჟანგება და ელექტრონებს გასცემს.
+- ელექტრონები მავთულით სპილენძისკენ მიდის, სადაც Cu²⁺ აღდგება.
+= ელექტროლიზი პირიქითაა: დენი იწვევს რეაქციას.`],
+en:["Reactions and energy: heat effect and chemical cells",`|Reaction|What happens|Example
+|exothermic|heat is given out (+Q)|burning, neutralisation
+|endothermic|heat is taken in (−Q)|breaking down CaCO₃
+# Calculation
+Heat is proportional to the number of moles.
+? CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ. How much heat forms when 8 g of methane burns?
+! n = 8/16 = 0.5 mol. 890 · 0.5 = 445 kJ.
+# Reversible reactions
+They go both ways: N₂ + 3H₂ ⇄ 2NH₃ + Q. Heating moves the equilibrium towards the endothermic reaction, here to the left.
+# Galvanic cell
+The energy of a redox reaction becomes electrical energy.
+- In a zinc-copper cell the more active metal, Zn, is oxidised and gives electrons.
+- The electrons go through the wire to the copper, where Cu²⁺ is reduced.
+= Electrolysis is the opposite: a current causes the reaction.`],
+tasks:[
+[1,"რომელი პროცესია ენდოთერმული?","Which process is endothermic?",{k:["CaCO₃-ის დაშლა გაცხელებით","მეთანის წვა","მჟავისა და ტუტის ნეიტრალიზაცია","მაგნიუმის წვა"],e:["breaking down CaCO₃ by heating","burning methane","neutralisation of an acid and an alkali","burning magnesium"]}],
+[1,"2H₂ + O₂ → 2H₂O + 572 კჯ. რამდენი კილოჯოული გამოიყოფა 1 მოლი H₂-ის წვისას?","2H₂ + O₂ → 2H₂O + 572 kJ. How many kilojoules form when 1 mol of H₂ burns?",286,"572/2 = 286.","572/2 = 286.","kJ"],
+[2,"C + O₂ → CO₂ + 394 კჯ. რამდენი კილოჯოული გამოიყოფა 6 გ ნახშირბადის წვისას?","C + O₂ → CO₂ + 394 kJ. How many kilojoules form when 6 g of carbon burns?",197,"6/12 = 0.5 მოლი, 394 · 0.5 = 197.","6/12 = 0.5 mol, 394 · 0.5 = 197.","kJ"],
+[2,"თუთია-სპილენძის გალვანურ ელემენტში რომელი ლითონი იჟანგება?","Which metal is oxidised in a zinc-copper cell?",{k:["თუთია","სპილენძი","ორივე","არც ერთი"],e:["zinc","copper","both","neither"]},"თუთია უფრო აქტიურია.","Zinc is more active."],
+[3,"2SO₂ + O₂ ⇄ 2SO₃ + Q. საით გადაიხრება წონასწორობა გათბობისას?","2SO₂ + O₂ ⇄ 2SO₃ + Q. Which way does the equilibrium move on heating?",{k:["მარცხნივ, SO₂-ისკენ","მარჯვნივ, SO₃-ისკენ","არ გადაიხრება","ჯერ მარჯვნივ, მერე შეჩერდება"],e:["left, towards SO₂","right, towards SO₃","it doesn't move","first right, then it stops"]},"გათბობა ენდოთერმულ მიმართულებას უწყობს ხელს.","Heating favours the endothermic direction."]]},
+{ka:["ლუისის ფორმულები და კრისტალური მესერი",`# ლუისის ფორმულა
+თითო ხაზი ელექტრონების საერთო წყვილია. დანარჩენი გარე ელექტრონები თავისუფალ წყვილებად იწერება.
+|მოლეკულა|საერთო წყვილები|თავისუფალი წყვილები ცენტრალურ ატომზე
+|CH₄|4|0
+|NH₃|3|1
+|H₂O|2|2
+N₂-ში ორ ატომს შორის 3 საერთო წყვილია, ანუ სამმაგი ბმა.
+= ატომების უმრავლესობა გარე შრეზე 8 ელექტრონისკენ ისწრაფვის, წყალბადი 2-ისკენ.
+# კრისტალური მესერი
+|მესერი|ნაწილაკები|მაგალითი|თვისება
+|იონური|იონები|NaCl|ძნელდნობადი, ნალღობი დენს ატარებს
+|ატომური|ატომები|ალმასი, SiO₂|ძალიან მაგარი, ძალიან ძნელდნობადი
+|მოლეკულური|მოლეკულები|ყინული, მშრალი ყინული CO₂|ადვილდნობადი
+|ლითონური|იონები და თავისუფალი ელექტრონები|Cu, Fe|ჭედადი, დენს ატარებს
+მოლეკულურ მესერში მოლეკულებს სუსტი ძალები აკავებს. წყალბადური ბმა ამ ძალებს შორის ძლიერია.`],
+en:["Lewis formulas and crystal structures",`# Lewis formula
+Each line is a shared pair of electrons. The other outer electrons are written as lone pairs.
+|Molecule|Shared pairs|Lone pairs on the central atom
+|CH₄|4|0
+|NH₃|3|1
+|H₂O|2|2
+In N₂ there are 3 shared pairs between the atoms, a triple bond.
+= Most atoms tend to have 8 electrons in the outer shell, hydrogen 2.
+# Crystal structures
+|Structure|Particles|Example|Property
+|ionic|ions|NaCl|high melting point, conducts when molten
+|atomic|atoms|diamond, SiO₂|very hard, very high melting point
+|molecular|molecules|ice, dry ice CO₂|low melting point
+|metallic|ions and free electrons|Cu, Fe|can be hammered, conducts electricity
+In a molecular crystal weak forces hold the molecules. The hydrogen bond is strong among these forces.`],
+tasks:[
+[1,"რამდენი თავისუფალი ელექტრონული წყვილი აქვს ჟანგბადს H₂O-ში?","How many lone pairs does oxygen have in H₂O?",2,"6 გარე ელექტრონიდან 2 ბმებშია, 4 ორ წყვილს ქმნის.","Of 6 outer electrons, 2 are in bonds and 4 make two pairs."],
+[1,"რომელს აქვს ატომური კრისტალური მესერი?","Which has an atomic crystal structure?",{k:["ალმასს","ყინულს","სუფრის მარილს","რკინას"],e:["diamond","ice","table salt","iron"]}],
+[2,"რამდენი საერთო ელექტრონული წყვილია N₂-ის მოლეკულაში?","How many shared electron pairs are in a molecule of N₂?",3,"სამმაგი ბმა.","A triple bond."],
+[2,"ნივთიერება მყარ მდგომარეობაში დენს არ ატარებს, ნალღობში კი ატარებს. რომელი მესერი აქვს?","A solid doesn't conduct electricity, but it does when molten. Which structure does it have?",{k:["იონური","მოლეკულური","ატომური","ლითონური"],e:["ionic","molecular","atomic","metallic"]},"ნალღობში იონები თავისუფლად მოძრაობს.","In the melt the ions can move."],
+[3,"რატომ დნება ყინული ადვილად, თუმცა O–H ბმა მტკიცეა?","Why does ice melt easily although the O–H bond is strong?",{k:["დნობისას მოლეკულებს შორის სუსტი ძალები ირღვევა","დნობისას O–H ბმა წყდება","ყინულს იონური მესერი აქვს","ყინულში თავისუფალი ელექტრონებია"],e:["melting breaks the weak forces between molecules","melting breaks the O–H bond","ice has an ionic structure","ice has free electrons"]}]]},
+{ka:["ჰიბრიდიზაცია და იზომერიის სახეები",`# ნახშირბადის ჰიბრიდიზაცია
+|სახე|ბმები|კუთხე|მაგალითი
+|sp³|მხოლოდ ერთმაგი|109.5°|მეთანი
+|sp²|ერთი ორმაგი|120°|ეთილენი, ბენზოლი
+|sp|სამმაგი|180°|აცეტილენი
+# იზომერიის სახეები
+- ჩონჩხის: ჯაჭვის ფორმა განსხვავდება (ბუტანი და 2-მეთილპროპანი).
+- მდებარეობის: ორმაგი ბმის ან ჯგუფის ადგილი (ბუტენ-1 და ბუტენ-2).
+- ცის-ტრანს: ჯგუფები ორმაგი ბმის ერთ ან სხვადასხვა მხარესაა.
+- კლასთაშორისი: ერთი ფორმულა, სხვადასხვა კლასი.
+|ფორმულა|იზომერული კლასები
+|CₙH₂ₙ|ალკენი და ციკლოალკანი
+|CₙH₂ₙ₋₂|ალკინი და ალკადიენი
+|CₙH₂ₙ₊₂O|სპირტი და ეთერი
+= ცის-ტრანს იზომერია მხოლოდ მაშინაა, როცა ორმაგი ბმის ორივე ნახშირბადთან ორი განსხვავებული ჯგუფია.
+? აქვს თუ არა ცის-ტრანს იზომერები ბუტენ-1-ს (CH₂=CH–CH₂–CH₃)?
+! არა: პირველ ნახშირბადთან ორი ერთნაირი H ატომია.`],
+en:["Hybridisation and types of isomers",`# Hybridisation of carbon
+|Type|Bonds|Angle|Example
+|sp³|only single|109.5°|methane
+|sp²|one double|120°|ethylene, benzene
+|sp|triple|180°|acetylene
+# Types of isomers
+- Chain: the shape of the chain differs (butane and 2-methylpropane).
+- Position: the place of the double bond or group (but-1-ene and but-2-ene).
+- Cis-trans: the groups are on the same side or on opposite sides of the double bond.
+- Between classes: one formula, different classes.
+|Formula|Isomeric classes
+|CₙH₂ₙ|alkene and cycloalkane
+|CₙH₂ₙ₋₂|alkyne and alkadiene
+|CₙH₂ₙ₊₂O|alcohol and ether
+= Cis-trans isomers exist only if each carbon of the double bond has two different groups.
+? Does but-1-ene (CH₂=CH–CH₂–CH₃) have cis-trans isomers?
+! No: the first carbon has two equal H atoms.`],
+tasks:[
+[1,"როგორი ჰიბრიდიზაცია აქვს ნახშირბადს აცეტილენში?","What is the hybridisation of carbon in acetylene?",["sp","sp²","sp³","sp³d"],"სამმაგი ბმა, კუთხე 180°.","A triple bond, the angle is 180°."],
+[1,"რომელ კლასს აქვს იგივე ზოგადი ფორმულა, რაც ალკენებს?","Which class has the same general formula as alkenes?",{k:["ციკლოალკანებს","ალკინებს","ალკანებს","არენებს"],e:["cycloalkanes","alkynes","alkanes","arenes"]},"CₙH₂ₙ.","CₙH₂ₙ."],
+[2,"რომელს აქვს ცის-ტრანს იზომერები?","Which one has cis-trans isomers?",{k:["ბუტენ-2-ს","ბუტენ-1-ს","პროპენს","ეთილენს"],e:["but-2-ene","but-1-ene","propene","ethylene"]},"ორმაგი ბმის ორივე ნახშირბადთან H და CH₃ დგას.","Each carbon of the double bond has H and CH₃."],
+[2,"რამდენი წყალბადის ატომია ციკლოპროპანის მოლეკულაში?","How many hydrogen atoms are in a molecule of cyclopropane?",6,"C₃H₆.","C₃H₆."],
+[3,"რომელია ეთანოლის C₂H₅OH იზომერი?","Which is an isomer of ethanol C₂H₅OH?",["CH₃–O–CH₃","CH₃CHO","CH₃OH","CH₃COOH"],"ორივე C₂H₆O-ა: სპირტი და ეთერი.","Both are C₂H₆O: an alcohol and an ether."]]},
+{ka:["მრავალატომიანი სპირტები, ფენოლი და ანილინი",`|ნაერთი|აგებულება|დაიმახსოვრეთ
+|ეთილენგლიკოლი|2 ჯგუფი –OH|ანტიფრიზი, შხამიანია
+|გლიცერინი|3 ჯგუფი –OH|კოსმეტიკა, ცხიმების ნაწილი
+|ფენოლი C₆H₅OH|–OH ბენზოლის რგოლთან|სუსტი მჟავა, შხამიანია
+|ანილინი C₆H₅NH₂|–NH₂ ბენზოლის რგოლთან|სუსტი ფუძე, საღებავების წარმოება
+# როგორ ამოვიცნოთ
+- მრავალატომიანი სპირტი: ახლად დალექილ Cu(OH)₂-თან მუქი ლურჯი ხსნარი.
+- ფენოლი და ანილინი: ბრომიან წყალთან თეთრი ნალექი.
+# ატომთა ურთიერთგავლენა
+- ბენზოლის რგოლი ფენოლში –OH-ის წყალბადს უფრო მოძრავს ხდის. ფენოლი NaOH-თან რეაგირებს, ეთანოლი კი პრაქტიკულად არა.
+- ანილინი ამიაკზე სუსტი ფუძეა, რადგან რგოლი აზოტის ელექტრონულ წყვილს თავისკენ ეწევა.
+= C₆H₅OH + NaOH → C₆H₅ONa + H₂O
+ანილინს ნიტრობენზოლის აღდგენით იღებენ.`],
+en:["Polyhydric alcohols, phenol and aniline",`|Compound|Structure|Remember
+|ethylene glycol|2 –OH groups|antifreeze, poisonous
+|glycerol|3 –OH groups|cosmetics, a part of fats
+|phenol C₆H₅OH|–OH on a benzene ring|weak acid, poisonous
+|aniline C₆H₅NH₂|–NH₂ on a benzene ring|weak base, used to make dyes
+# How to recognise them
+- A polyhydric alcohol: a deep blue solution with fresh Cu(OH)₂.
+- Phenol and aniline: a white solid with bromine water.
+# How atoms affect each other
+- In phenol the benzene ring makes the hydrogen of –OH more mobile. Phenol reacts with NaOH, ethanol practically doesn't.
+- Aniline is a weaker base than ammonia, because the ring pulls the electron pair of nitrogen.
+= C₆H₅OH + NaOH → C₆H₅ONa + H₂O
+Aniline is made by reducing nitrobenzene.`],
+tasks:[
+[1,"რამდენი –OH ჯგუფი აქვს ეთილენგლიკოლს?","How many –OH groups does ethylene glycol have?",2],
+[1,"რომელი ნივთიერება იძლევა ბრომიან წყალთან თეთრ ნალექს?","Which substance gives a white solid with bromine water?",{k:["ფენოლი","ეთანოლი","გლიცერინი","მეთანი"],e:["phenol","ethanol","glycerol","methane"]}],
+[2,"რომელი რეაგირებს NaOH-ის ხსნართან?","Which one reacts with a solution of NaOH?",{k:["ფენოლი","ეთანოლი","ეთილენი","ბენზოლი"],e:["phenol","ethanol","ethylene","benzene"]},"ფენოლს სუსტი მჟავური თვისება აქვს.","Phenol is a weak acid."],
+[2,"რით ამოვიცნობთ გლიცერინს?","How do we recognise glycerol?",{k:["Cu(OH)₂-ით: მუქი ლურჯი ხსნარი","იოდით: ლურჯი ფერი","AgNO₃-ით: თეთრი ნალექი","კირიანი წყლით: ამღვრევა"],e:["with Cu(OH)₂: a deep blue solution","with iodine: a blue colour","with AgNO₃: a white solid","with limewater: it turns cloudy"]}],
+[3,"დაალაგეთ ფუძე თვისების ზრდის მიხედვით: ანილინი, ამიაკი, მეთილამინი.","Put in order of growing base strength: aniline, ammonia, methylamine.",{k:["ანილინი, ამიაკი, მეთილამინი","ამიაკი, ანილინი, მეთილამინი","მეთილამინი, ამიაკი, ანილინი","ანილინი, მეთილამინი, ამიაკი"],e:["aniline, ammonia, methylamine","ammonia, aniline, methylamine","methylamine, ammonia, aniline","aniline, methylamine, ammonia"]},"მეთილის ჯგუფი აზოტს ელექტრონებს აწვდის, ბენზოლის რგოლი კი ართმევს.","The methyl group gives electrons to nitrogen, the benzene ring takes them."]]},
+{ka:["პოლიმერები და ცხიმები",`# ძირითადი ცნებები
+- მონომერი: საწყისი მცირე მოლეკულა. პოლიმერი: გრძელი ჯაჭვი.
+- პოლიმერიზაციის ხარისხი n: ჯაჭვში განმეორებული ნაწილების რაოდენობა.
+= n = M(პოლიმერი) / M(მონომერული ერთეული)
+? პოლიეთილენის M = 28 000. იპოვეთ n.
+! ეთილენის M = 28, n = 1000.
+|რეაქცია|რა გამოიყოფა|მაგალითი
+|პოლიმერიზაცია|არაფერი|პოლიეთილენი, პოლიპროპილენი, კაუჩუკი
+|პოლიკონდენსაცია|მცირე მოლეკულა, ხშირად წყალი|ცილა ამინომჟავებისგან
+აცეტატურ ბოჭკოს ცელულოზისგან იღებენ.
+# ცხიმები
+ცხიმი გლიცერინისა და უმაღლესი კარბონმჟავების ესტერია.
+- თხევადი ცხიმი (ზეთი) უჯერ მჟავებს შეიცავს, მყარი ძირითადად ნაჯერს.
+- ჰიდროგენიზაცია: თხევადი ცხიმი + H₂ → მყარი ცხიმი (მარგარინის წარმოება).
+- ტუტე ჰიდროლიზი: ცხიმი + NaOH → გლიცერინი + საპონი.`],
+en:["Polymers and fats",`# Basic ideas
+- Monomer: the small starting molecule. Polymer: a long chain.
+- Degree of polymerisation n: the number of repeating units in the chain.
+= n = M(polymer) / M(monomer unit)
+? Polyethylene has M = 28 000. Find n.
+! For ethylene M = 28, n = 1000.
+|Reaction|What is released|Example
+|polymerisation|nothing|polyethylene, polypropylene, rubber
+|polycondensation|a small molecule, often water|protein from amino acids
+Acetate fibre is made from cellulose.
+# Fats
+A fat is an ester of glycerol and higher carboxylic acids.
+- Liquid fats (oils) contain unsaturated acids, solid fats mainly saturated ones.
+- Hydrogenation: liquid fat + H₂ → solid fat (making margarine).
+- Hydrolysis with alkali: fat + NaOH → glycerol + soap.`],
+tasks:[
+[1,"რომელი ნივთიერებაა პოლიეთილენის მონომერი?","Which substance is the monomer of polyethylene?",{k:["ეთილენი","ეთანი","ეთანოლი","პროპილენი"],e:["ethylene","ethane","ethanol","propylene"]}],
+[1,"რა გამოიყოფა ჩვეულებრივ პოლიკონდენსაციისას?","What is usually released in polycondensation?",{k:["წყალი","წყალბადი","ჟანგბადი","არაფერი"],e:["water","hydrogen","oxygen","nothing"]}],
+[2,"პოლიპროპილენის M = 84 000, მონომერული ერთეულის M = 42. იპოვეთ n.","Polypropylene has M = 84 000, its monomer unit has M = 42. Find n.",2000,"84 000/42 = 2000.","84 000/42 = 2000."],
+[2,"როგორ იქცევა თხევადი ცხიმი მყარად?","How does a liquid fat become solid?",{k:["წყალბადის მიერთებით","წყლის დამატებით","ჟანგბადში წვით","ტუტესთან დუღილით"],e:["by adding hydrogen","by adding water","by burning in oxygen","by boiling with alkali"]},"უჯერი ბმები წყალბადს იერთებს.","The unsaturated bonds take hydrogen."],
+[3,"რომელი მიიღება პოლიკონდენსაციით?","Which one is made by polycondensation?",{k:["ცილა","პოლიეთილენი","პოლიპროპილენი","კაუჩუკი"],e:["protein","polyethylene","polypropylene","rubber"]},"ამინომჟავები პეპტიდურ ბმას წყლის გამოყოფით ქმნის.","Amino acids form peptide bonds and release water."]]}
+]);
 // lessons/history-more.js
 moreLessons("history",[
 {ka:["როგორ ვიმუშაოთ ისტორიულ წყაროზე",`გამოცდაზე მოცემულია ტექსტი და კითხვები მის შესახებ. პასუხი ჯერ ტექსტში ეძებეთ, შემდეგ დაუმატეთ თქვენი ცოდნა.
@@ -3642,6 +4171,203 @@ because, for this reason, as a result, although, at the same time.
 write:{min:80,max:150,task:"უპასუხეთ კითხვას 80–150 სიტყვით:\n\nრატომ მოაწერა ხელი ერეკლე II-მ გეორგიევსკის ტრაქტატს და რა შედეგი მოჰყვა ამ ნაბიჯს ქართლ-კახეთის სამეფოსთვის?",points:["პირველივე წინადადება კითხვას პასუხობს.","დასახელებულია საფრთხე: ირანი, ოსმალეთი, თავდასხმები ჩრდილოეთ კავკასიიდან.","წერია, რას ჰპირდებოდა რუსეთი: მფარველობას და სამეფოს შენარჩუნებას.","მოყვანილია ფაქტი: 1783 წელი, 1795 წლის კრწანისის ბრძოლა, 1801 წელს სამეფოს გაუქმება.","მიზეზი და შედეგი ერთმანეთთან სიტყვებითაა დაკავშირებული: რადგან, ამის გამო, შედეგად.","შეფასება დასაბუთებულია და არა მხოლოდ გამოთქმული."]},
 writeEn:{task:"Answer the question in 80–150 words:\n\nWhy did Erekle II sign the Treaty of Georgievsk, and what did this step bring to the Kingdom of Kartli-Kakheti?",points:["The first sentence answers the question.","The danger is named: Iran, the Ottoman Empire, raids from the North Caucasus.","You wrote what Russia promised: protection and the preservation of the kingdom.","There are facts: 1783, the battle of Krtsanisi in 1795, the end of the kingdom in 1801.","Cause and result are connected with words: because, for this reason, as a result.","Your judgement has reasons."]}}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("history",[
+{ka:["ხალხთა დიდი გადასახლება, საეკლესიო კრებები და ნორმანები",`# ხალხთა დიდი გადასახლება
+IV საუკუნის ბოლოს ჰუნები ევროპაში შემოიჭრნენ და გერმანული ტომები რომის იმპერიის საზღვრებისკენ დაიძრნენ.
+|წელი|მოვლენა
+|410|ვესტგოთები რომს იღებენ
+|455|ვანდალები რომს ძარცვავენ
+|476|დასავლეთ რომის იმპერიის დაცემა
+მის ტერიტორიაზე ბარბაროსული სამეფოები გაჩნდა: ფრანკების, ვესტგოთების, ოსტგოთების, ვანდალების.
+# მსოფლიო საეკლესიო კრებები
+|კრება|წელი, ადგილი|რა გადაწყვიტა
+|I|325, ნიკეა|არიოზის მოძღვრება დაგმო
+|IV|451, ქალკედონი|ქრისტეს ორი ბუნება: ღვთაებრივი და ადამიანური
+|VII|787, ნიკეა|ხატების თაყვანისცემა აღადგინა
+# ნორმანები (ვიკინგები)
+- სკანდინავიიდან VIII საუკუნის ბოლოდან ევროპის სანაპიროებს ესხმოდნენ.
+- 911: როლონი საფრანგეთის მეფისგან მიწას იღებს, ჩნდება ნორმანდია.
+- 1066: ნორმანდიის ჰერცოგი უილიამი ინგლისს იპყრობს.
+? რატომ დაეცა დასავლეთ რომის იმპერია?
+! გარე მიზეზი: ტომების თავდასხმები. შიდა მიზეზები: ეკონომიკური კრიზისი, ბრძოლა ტახტისთვის, დაქირავებული ჯარი.`],
+en:["The Great Migration, Church councils and the Normans",`# The Great Migration
+At the end of the 4th century the Huns came to Europe, and the Germanic tribes moved towards the borders of the Roman Empire.
+|Year|Event
+|410|the Visigoths take Rome
+|455|the Vandals rob Rome
+|476|the fall of the Western Roman Empire
+Barbarian kingdoms appeared on its land: of the Franks, Visigoths, Ostrogoths and Vandals.
+# Ecumenical councils
+|Council|Year, place|What it decided
+|1st|325, Nicaea|condemned the teaching of Arius
+|4th|451, Chalcedon|Christ has two natures: divine and human
+|7th|787, Nicaea|restored the veneration of icons
+# Normans (Vikings)
+- They came from Scandinavia and attacked the coasts of Europe from the end of the 8th century.
+- 911: Rollo gets land from the king of France, and Normandy appears.
+- 1066: William, Duke of Normandy, conquers England.
+? Why did the Western Roman Empire fall?
+! Outside cause: attacks by the tribes. Inside causes: economic crisis, fights for the throne, a hired army.`],
+tasks:[
+[1,"რომელ წელს დაეცა დასავლეთ რომის იმპერია?","In which year did the Western Roman Empire fall?",476],
+[1,"საიდან იყვნენ ნორმანები?","Where did the Normans (Vikings) come from?",{k:["სკანდინავიიდან","იტალიიდან","არაბეთიდან","აღმოსავლეთ აზიიდან"],e:["Scandinavia","Italy","Arabia","East Asia"]}],
+[2,"რომელმა კრებამ დაგმო არიოზის მოძღვრება?","Which council condemned the teaching of Arius?",{k:["ნიკეის, 325","ქალკედონის, 451","ნიკეის, 787","ფერარა-ფლორენციის"],e:["Nicaea, 325","Chalcedon, 451","Nicaea, 787","Ferrara-Florence"]}],
+[2,"რა გადაწყვიტა VII მსოფლიო საეკლესიო კრებამ?","What did the 7th ecumenical council decide?",{k:["ხატების თაყვანისცემის აღდგენა","ჯვაროსნული ლაშქრობის დაწყება","პაპის არჩევის წესი","ლათინური ენის აკრძალვა"],e:["to restore the veneration of icons","to start a crusade","how to elect a pope","to ban Latin"]},"მან ხატმებრძოლობა დაგმო.","It condemned iconoclasm."],
+[3,"დაალაგეთ დროის მიხედვით: ა) ნორმანდიის გაჩენა, ბ) ვესტგოთები რომს იღებენ, გ) ქალკედონის კრება, დ) ინგლისის დაპყრობა უილიამის მიერ.","Put in order of time: a) Normandy appears, b) the Visigoths take Rome, c) the council of Chalcedon, d) William conquers England.",{k:["ბ, გ, ა, დ","გ, ბ, ა, დ","ბ, ა, გ, დ","ბ, გ, დ, ა"],e:["b, c, a, d","c, b, a, d","b, a, c, d","b, c, d, a"]},"410, 451, 911, 1066.","410, 451, 911, 1066."]]},
+{ka:["ჰაბსბურგები, ნიდერლანდების რევოლუცია და განმანათლებლობა",`# ჰაბსბურგები XVI საუკუნეში
+- კარლოს V: ესპანეთის მეფე და საღვთო რომის იმპერატორი. მის დროს დაიწყო რეფორმაცია, ის ოსმალებსაც ებრძოდა.
+- ფილიპე II: ესპანეთის მეფე, კათოლიკობის დამცველი. „უძლეველი არმადა“ 1588 წელს დამარცხდა.
+# ნიდერლანდების რევოლუცია
+|მიზეზები|მიმდინარეობა|შედეგები
+|მძიმე გადასახადები|აჯანყება 1560-იანი წლებიდან, ლიდერი ვილჰელმ ორანელი|ჩრდილოეთის პროვინციების რესპუბლიკა
+|პროტესტანტების დევნა|1579: უტრეხტის უნია|1648: დამოუკიდებლობის აღიარება
+|ესპანური მმართველობა|1581: ფილიპე II-ის ძალაუფლების უარყოფა|ვაჭრობის აყვავება
+# განმანათლებლობა (XVIII საუკუნე)
+მთავარი იდეა: საზოგადოება გონებასა და კანონს უნდა ეყრდნობოდეს.
+|მოაზროვნე|იდეა
+|ლოკი|ადამიანის ბუნებითი უფლებები
+|მონტესკიე|ხელისუფლების სამ შტოდ დაყოფა
+|ვოლტერი|აზრისა და რწმენის თავისუფლება
+|რუსო|საზოგადოებრივი ხელშეკრულება, ხალხის სუვერენიტეტი
+|დიდრო|„ენციკლოპედია“
+? როგორ უკავშირდება განმანათლებლობა აშშ-სა და საფრანგეთს?
+! მისი იდეები 1776 წლის დამოუკიდებლობის დეკლარაციასა და 1789 წლის ადამიანის უფლებათა დეკლარაციაში აისახა.`],
+en:["The Habsburgs, the Dutch Revolution and the Enlightenment",`# The Habsburgs in the 16th century
+- Charles V: king of Spain and Holy Roman Emperor. The Reformation began in his time, and he also fought the Ottomans.
+- Philip II: king of Spain, defender of Catholicism. The "Invincible Armada" was defeated in 1588.
+# The Dutch Revolution
+|Causes|Course|Results
+|heavy taxes|revolt from the 1560s, leader William of Orange|a republic of the northern provinces
+|persecution of Protestants|1579: the Union of Utrecht|1648: independence recognised
+|Spanish rule|1581: the power of Philip II rejected|trade flourishes
+# The Enlightenment (18th century)
+The main idea: society should rest on reason and law.
+|Thinker|Idea
+|Locke|natural rights of people
+|Montesquieu|three separate branches of power
+|Voltaire|freedom of thought and belief
+|Rousseau|the social contract, power of the people
+|Diderot|the "Encyclopaedia"
+? How is the Enlightenment connected with the USA and France?
+! Its ideas appeared in the Declaration of Independence of 1776 and in the French Declaration of the Rights of Man of 1789.`],
+tasks:[
+[1,"ვის ეკუთვნის ხელისუფლების სამ შტოდ დაყოფის იდეა?","Whose idea is the division of power into three branches?",{k:["მონტესკიეს","რუსოს","ვოლტერს","დიდროს"],e:["Montesquieu","Rousseau","Voltaire","Diderot"]}],
+[1,"რომელი ქვეყნის წინააღმდეგ აჯანყდნენ ნიდერლანდები?","Against which country did the Netherlands revolt?",{k:["ესპანეთის","ინგლისის","საფრანგეთის","პორტუგალიის"],e:["Spain","England","France","Portugal"]}],
+[2,"რომელ წელს აღიარეს საერთაშორისოდ ნიდერლანდების დამოუკიდებლობა?","In which year was the independence of the Netherlands recognised?",1648,"ოცდაათწლიანი ომის დამამთავრებელი ზავით.","By the peace that ended the Thirty Years' War."],
+[2,"ვინ ხელმძღვანელობდა ნიდერლანდების აჯანყებას?","Who led the Dutch revolt?",{k:["ვილჰელმ ორანელი","ფილიპე II","კრომველი","რიშელიე"],e:["William of Orange","Philip II","Cromwell","Richelieu"]}],
+[3,"რომელი იყო ნიდერლანდების რევოლუციის რელიგიური მიზეზი?","Which was a religious cause of the Dutch Revolution?",{k:["პროტესტანტების დევნა","ვაჭრობაზე გადასახადი","საზღვაო გზების გახსნა","არმადის დამარცხება"],e:["persecution of Protestants","a tax on trade","the opening of sea routes","the defeat of the Armada"]},"ესპანეთის მეფე კათოლიკობას იცავდა, ნიდერლანდებში კი პროტესტანტიზმი გავრცელდა.","The Spanish king defended Catholicism, while Protestantism spread in the Netherlands."]]},
+{ka:["სამოქალაქო ომი აშშ-ში",`# მიზეზები
+|ჩრდილოეთი|სამხრეთი
+|მრეწველობა, თავისუფალი შრომა|პლანტაციები, მონების შრომა
+|ძლიერი ცენტრალური ხელისუფლება|შტატების უფლებები
+აბოლიციონისტები მონობის გაუქმებას ითხოვდნენ. დავა იმაზეც იყო, დაშვებული იქნებოდა თუ არა მონობა ახალ შტატებში.
+# მიმდინარეობა
+|წელი|მოვლენა
+|1860|პრეზიდენტად რესპუბლიკელ აბრაამ ლინკოლნს ირჩევენ, სამხრეთის შტატები გამოყოფას იწყებენ
+|1861|იწყება ომი კონფედერაციასთან
+|1863|მონების გათავისუფლების პროკლამაცია, გეტისბერგის ბრძოლა
+|1865|ჩრდილოეთის გამარჯვება, ლინკოლნის მკვლელობა
+|1865|კონსტიტუციის XIII შესწორება: მონობა გაუქმებულია
+# შედეგები
+ქვეყანა ერთიანი დარჩა, მონობა გაუქმდა, მრეწველობა სწრაფად განვითარდა. თუმცა შავკანიანთა უთანასწორობა სამხრეთში კიდევ დიდხანს გაგრძელდა.
+= დაიმახსოვრეთ: 1863 წლის პროკლამაცია მხოლოდ აჯანყებულ შტატებს ეხებოდა, მთელ ქვეყანაში მონობა XIII შესწორებამ გააუქმა.`],
+en:["The American Civil War",`# Causes
+|North|South
+|industry, free labour|plantations, slave labour
+|a strong central government|the rights of states
+Abolitionists demanded an end to slavery. People also argued about whether slavery would be allowed in new states.
+# Course
+|Year|Event
+|1860|the Republican Abraham Lincoln is elected president, southern states begin to leave
+|1861|war with the Confederacy begins
+|1863|the Emancipation Proclamation, the battle of Gettysburg
+|1865|victory of the North, murder of Lincoln
+|1865|the 13th Amendment: slavery is abolished
+# Results
+The country stayed united, slavery ended and industry grew fast. But inequality of Black people in the South lasted for a long time.
+= Remember: the proclamation of 1863 was only for the rebel states. The 13th Amendment ended slavery in the whole country.`],
+tasks:[
+[1,"ვინ იყო აშშ-ის პრეზიდენტი სამოქალაქო ომის დროს?","Who was the US president during the Civil War?",{k:["აბრაამ ლინკოლნი","ჯორჯ ვაშინგტონი","თომას ჯეფერსონი","ვუდრო ვილსონი"],e:["Abraham Lincoln","George Washington","Thomas Jefferson","Woodrow Wilson"]}],
+[1,"რას ითხოვდნენ აბოლიციონისტები?","What did the abolitionists demand?",{k:["მონობის გაუქმებას","სამხრეთის გამოყოფას","მონარქიის დამყარებას","გადასახადების გაზრდას"],e:["an end to slavery","that the South leave","a monarchy","higher taxes"]}],
+[2,"რომელ წელს დაიწყო ომი?","In which year did the war begin?",1861],
+[2,"რამ გააუქმა მონობა მთელ აშშ-ში?","What ended slavery in the whole of the USA?",{k:["კონსტიტუციის XIII შესწორებამ","1863 წლის პროკლამაციამ","დამოუკიდებლობის დეკლარაციამ","გეტისბერგის ბრძოლამ"],e:["the 13th Amendment","the proclamation of 1863","the Declaration of Independence","the battle of Gettysburg"]}],
+[3,"რომელი იყო ომის ეკონომიკური მიზეზი?","Which was an economic cause of the war?",{k:["სამხრეთის პლანტაციები მონების შრომას ეყრდნობოდა","ლინკოლნი მოკლეს","ჩრდილოეთმა გაიმარჯვა","ბრიტანეთმა კოლონიები დაკარგა"],e:["plantations of the South depended on slave labour","Lincoln was killed","the North won","Britain lost its colonies"]},"დანარჩენი ვარიანტები შედეგი ან სხვა დროის მოვლენაა.","The other options are results or events of another time."]]},
+{ka:["მსოფლიო და საქართველო 1920–1930-იან წლებში",`# ევროპა და აზია
+|ქვეყანა|მოვლენა
+|იტალია|1922: მუსოლინი ხელისუფლებაში მოდის, ფაშიზმი
+|გერმანია|1933: ჰიტლერი კანცლერი ხდება, ნაციზმი
+|ესპანეთი|1936–1939: სამოქალაქო ომი, იმარჯვებს ფრანკო
+|იაპონია|1931: მანჯურიის დაპყრობა
+|სსრკ|1922: კავშირის შექმნა. 1930-იანები: ინდუსტრიალიზაცია, კოლექტივიზაცია, ტერორი
+1929 წელს დაწყებულმა მსოფლიო ეკონომიკურმა კრიზისმა რადიკალური პარტიები გააძლიერა.
+# საქართველო
+- 1922: საქართველო ამიერკავკასიის ფედერაციის შემადგენლობაში სსრკ-ში აღმოჩნდა.
+- 1922–1924: ანტისაბჭოთა გამოსვლები. ერთ-ერთი ლიდერი ქაქუცა ჩოლოყაშვილი იყო.
+- 1924, აგვისტო: აჯანყება დამარცხდა, მას მასობრივი დახვრეტები მოჰყვა.
+- კოლექტივიზაცია: გლეხებს მიწა და პირუტყვი კოლმეურნეობისთვის ჩამოართვეს.
+- 1937–1938: დიდი ტერორი. რეპრესიებს შეეწირნენ მიხეილ ჯავახიშვილი, ტიციან ტაბიძე და პაოლო იაშვილი.
+? რატომ დამარცხდა 1924 წლის აჯანყება?
+! საიდუმლო გეგმა ნაწილობრივ გაიხსნა, აჯანყება ყველგან ერთდროულად არ დაიწყო, გარედან დახმარება არ მოვიდა, წითელი არმია კი ბევრად ძლიერი იყო.`],
+en:["The world and Georgia in the 1920s and 1930s",`# Europe and Asia
+|Country|Event
+|Italy|1922: Mussolini comes to power, fascism
+|Germany|1933: Hitler becomes chancellor, Nazism
+|Spain|1936–1939: civil war, Franco wins
+|Japan|1931: conquest of Manchuria
+|USSR|1922: the Union is created. 1930s: industrialisation, collectivisation, terror
+The world economic crisis that began in 1929 made radical parties stronger.
+# Georgia
+- 1922: Georgia became part of the USSR inside the Transcaucasian Federation.
+- 1922–1924: anti-Soviet uprisings. One of the leaders was Kakutsa Cholokashvili.
+- August 1924: the uprising was defeated, and mass shootings followed.
+- Collectivisation: land and animals were taken from peasants for collective farms.
+- 1937–1938: the Great Terror. Mikheil Javakhishvili, Titsian Tabidze and Paolo Iashvili were among those who died.
+? Why did the uprising of 1924 fail?
+! The secret plan was partly discovered, the uprising did not start everywhere at once, no help came from abroad, and the Red Army was much stronger.`],
+tasks:[
+[1,"რომელ წელს შეიქმნა სსრკ?","In which year was the USSR created?",1922],
+[1,"ვინ მოვიდა ხელისუფლებაში იტალიაში 1922 წელს?","Who came to power in Italy in 1922?",{k:["მუსოლინი","ფრანკო","ჰიტლერი","გარიბალდი"],e:["Mussolini","Franco","Hitler","Garibaldi"]}],
+[2,"ვინ იყო 1922–1924 წლების ანტისაბჭოთა ბრძოლის ერთ-ერთი ლიდერი?","Who was one of the leaders of the anti-Soviet struggle of 1922–1924?",{k:["ქაქუცა ჩოლოყაშვილი","ილია ჭავჭავაძე","სოლომონ დოდაშვილი","ზვიად გამსახურდია"],e:["Kakutsa Cholokashvili","Ilia Chavchavadze","Solomon Dodashvili","Zviad Gamsakhurdia"]}],
+[2,"რა იყო კოლექტივიზაცია?","What was collectivisation?",{k:["გლეხური მეურნეობების იძულებითი გაერთიანება","ქარხნების გაყიდვა","ქალაქების შეერთება","ახალი კონსტიტუცია"],e:["peasant farms were joined by force","factories were sold","towns were joined","a new constitution"]}],
+[3,"როგორ შეუწყო ხელი 1929 წლის კრიზისმა ნაცისტების გაძლიერებას?","How did the crisis of 1929 help the Nazis grow stronger?",{k:["უმუშევრობამ ხალხი რადიკალური დაპირებებისკენ გადახარა","გერმანიამ ომი მოიგო","ერთა ლიგამ ნაცისტებს დაუჭირა მხარი","კრიზისი გერმანიას არ შეხებია"],e:["unemployment pushed people towards radical promises","Germany won a war","the League of Nations supported the Nazis","the crisis did not touch Germany"]}]]},
+{ka:["დეკოლონიზაცია, უნგრეთი 1956 და ჩეხოსლოვაკია 1968",`# დეკოლონიზაცია
+მეორე მსოფლიო ომის შემდეგ ევროპის სახელმწიფოები დასუსტდნენ, კოლონიებში კი ეროვნული მოძრაობები გაძლიერდა.
+|წელი|მოვლენა
+|1947|ინდოეთი და პაკისტანი დამოუკიდებელია
+|1960|„აფრიკის წელი“: 17 ქვეყანა დამოუკიდებლობას იღებს
+|1962|ალჟირი საფრანგეთისგან თავისუფლდება
+ინდოეთში მაჰათმა განდი არაძალადობრივ ბრძოლას ხელმძღვანელობდა.
+# გამოსვლები სოციალისტურ ბანაკში
+|სად|რა ითხოვეს|როგორ დამთავრდა
+|უნგრეთი, 1956|თავისუფალი არჩევნები, საბჭოთა ჯარის გაყვანა|საბჭოთა ტანკებმა აჯანყება ჩაახშო
+|ჩეხოსლოვაკია, 1968|„პრაღის გაზაფხული“: დუბჩეკის რეფორმები, სიტყვის თავისუფლება|ვარშავის პაქტის ჯარები შევიდნენ
+# კავშირი საქართველოსთან
+1956 წლის 9 მარტს თბილისში დემონსტრაცია დაარბიეს. ეს იმავე წელს მოხდა, რა წელსაც უნგრეთის აჯანყება, მაგრამ მიზეზი განსხვავებული იყო: გამოსვლები სტალინის კრიტიკას მოჰყვა და შემდეგ ეროვნული მოთხოვნებიც გაჩნდა.
+? რა აერთიანებს უნგრეთსა და ჩეხოსლოვაკიას?
+! ორივე ქვეყანამ მეტი თავისუფლება მოითხოვა და ორივეგან საბჭოთა კავშირმა ცვლილება ძალით შეაჩერა.`],
+en:["Decolonisation, Hungary 1956 and Czechoslovakia 1968",`# Decolonisation
+After the Second World War the states of Europe were weaker, and national movements in the colonies grew stronger.
+|Year|Event
+|1947|India and Pakistan are independent
+|1960|the "Year of Africa": 17 countries become independent
+|1962|Algeria becomes free from France
+In India Mahatma Gandhi led a non-violent struggle.
+# Protests in the socialist camp
+|Where|What they demanded|How it ended
+|Hungary, 1956|free elections, Soviet troops out|Soviet tanks crushed the uprising
+|Czechoslovakia, 1968|the "Prague Spring": Dubček's reforms, free speech|troops of the Warsaw Pact came in
+# The link with Georgia
+On 9 March 1956 a demonstration in Tbilisi was broken up. It was the same year as the Hungarian uprising, but the cause was different: the protests followed the criticism of Stalin, and national demands appeared later.
+? What do Hungary and Czechoslovakia have in common?
+! Both countries demanded more freedom, and in both the Soviet Union stopped the change by force.`],
+tasks:[
+[1,"რომელ წელს მოიპოვა ინდოეთმა დამოუკიდებლობა?","In which year did India become independent?",1947],
+[1,"რომელ წელს უწოდებენ „აფრიკის წელს“?","Which year is called the \"Year of Africa\"?",1960],
+[2,"სად იყო „პრაღის გაზაფხული“ და როდის?","Where and when was the \"Prague Spring\"?",{k:["ჩეხოსლოვაკიაში, 1968","უნგრეთში, 1956","პოლონეთში, 1980","რუმინეთში, 1989"],e:["Czechoslovakia, 1968","Hungary, 1956","Poland, 1980","Romania, 1989"]}],
+[2,"რით გამოირჩეოდა მაჰათმა განდის ბრძოლა?","What was special about Mahatma Gandhi's struggle?",{k:["არაძალადობრივი იყო","პარტიზანულ ომს ეყრდნობოდა","საბჭოთა ჯარი ეხმარებოდა","მონარქიის აღდგენა სურდა"],e:["it was non-violent","it was a guerrilla war","Soviet troops helped it","it wanted a monarchy"]}],
+[3,"დაალაგეთ დროის მიხედვით: ა) პრაღის გაზაფხული, ბ) ინდოეთის დამოუკიდებლობა, გ) უნგრეთის აჯანყება, დ) ალჟირის დამოუკიდებლობა.","Put in order of time: a) the Prague Spring, b) independence of India, c) the Hungarian uprising, d) independence of Algeria.",{k:["ბ, გ, დ, ა","გ, ბ, დ, ა","ბ, დ, გ, ა","ბ, გ, ა, დ"],e:["b, c, d, a","c, b, d, a","b, d, c, a","b, c, a, d"]},"1947, 1956, 1962, 1968.","1947, 1956, 1962, 1968."]]}
+]);
 // lessons/english-more.js
 moreLessons("english",[
 {ka:["დამაკავშირებელი სიტყვები: because, although, however",`ტექსტის შევსებისა და ესეს დავალებებში ეს სიტყვები აჩვენებს, როგორაა ორი აზრი დაკავშირებული.
@@ -3884,6 +4610,81 @@ tasks:[
 [2,"She ___ here since 2020.","",["has worked","works","is working","worked"],"since 2020: დაიწყო წარსულში და გრძელდება.","since 2020: it started in the past and continues."],
 [3,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["Most people are afraid of change.","Most people is afraid of change.","Most people are afraid from change.","Most peoples are afraid of change."],"people მრავლობითია, afraid-ს კი of სჭირდება.","people is plural, and afraid takes of."]]}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("english",[
+{ka:["Perfect Continuous, Future Perfect და Future in the Past",`|დრო|ფორმა|რას გამოხატავს
+|Present Perfect Continuous|have / has been + -ing|დაიწყო წარსულში, ახლაც გრძელდება
+|Past Perfect Continuous|had been + -ing|გრძელდებოდა წარსულის სხვა მომენტამდე
+|Future Perfect|will have + III ფორმა|მომავლის მომენტისთვის უკვე დასრულებული იქნება
+|Future Continuous|will be + -ing|მომავლის მომენტში მიმდინარე იქნება
+|Future in the Past|would + ზმნა|მომავალი წარსულის თვალთახედვით
+- I have been waiting for two hours. (ახლაც ველოდები)
+- She was tired because she had been working all day.
+- By June I will have finished school.
+- He said he would call me.
+= სიტყვები, რომლებიც გვკარნახობს: for, since, all day: Continuous. by + მომავალი დრო: Future Perfect.
+? By the time you arrive, we ___ dinner. (cook)
+! will have cooked: მოსვლის მომენტისთვის უკვე მზად იქნება.`],
+en:["Perfect Continuous, Future Perfect and Future in the Past",`|Tense|Form|Meaning
+|Present Perfect Continuous|have / has been + -ing|started in the past and still going on
+|Past Perfect Continuous|had been + -ing|was going on up to another moment in the past
+|Future Perfect|will have + 3rd form|will be finished by a moment in the future
+|Future Continuous|will be + -ing|will be going on at a moment in the future
+|Future in the Past|would + verb|the future seen from the past
+- I have been waiting for two hours. (I am still waiting)
+- She was tired because she had been working all day.
+- By June I will have finished school.
+- He said he would call me.
+= Words that help: for, since, all day: Continuous. by + a future time: Future Perfect.
+? By the time you arrive, we ___ dinner. (cook)
+! will have cooked: it will be ready before you come.`],
+tasks:[
+[1,"It ___ since morning, and it hasn't stopped yet.","",["has been raining","rained","will rain","was raining"],"since morning და ჯერ არ შეწყვეტილა.","since morning, and it is still going on."],
+[1,"She promised that she ___ me the next day.","",["would call","will call","calls","has called"],"promised წარსულია, ამიტომ would.","promised is in the past, so would."],
+[2,"By 2030 they ___ the new bridge.","",["will have built","will be build","have built","built"],"by 2030: იმ დროისთვის დასრულებული იქნება.","by 2030: finished before that time."],
+[2,"His eyes were red because he ___ all night.","",["had been reading","has been reading","reads","will have read"],"მოქმედება წარსულის მომენტამდე გრძელდებოდა.","It was going on up to a moment in the past."],
+[3,"This time tomorrow we ___ over the Black Sea.","",["will be flying","will have flown","would fly","have been flying"],"მომავლის კონკრეტულ მომენტში მიმდინარე მოქმედება.","It will be in progress at that moment."]]},
+{ka:["myself, let და make, ზედსართავების რიგი, look და feel",`# უკუქცევითი და ემფატური ნაცვალსახელები
+myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.
+- უკუქცევითი: He cut himself. (თავისი თავი)
+- ემფატური: I made it myself. (მე თვითონ)
+- by myself: მარტო.
+# let და make
+= let / make + ადამიანი + ზმნა to-ს გარეშე
+- My parents let me stay out late. (ნებას მრთავენ)
+- The teacher made us rewrite the essay. (გვაიძულა)
+# ზედსართავების რიგი
+აზრი, ზომა, ასაკი, ფერი, წარმომავლობა, მასალა, შემდეგ არსებითი.
+- a beautiful old wooden house, a big black Italian car
+# მაერთი ზმნები
+be, look, feel, sound, taste, smell, seem, become: მათ შემდეგ ზედსართავი დგას და არა ზმნიზედა.
+- The soup smells good. (არა well)
+? She looks (happy / happily) today.
+! happy: look აქ მდგომარეობას აღწერს.`],
+en:["myself, let and make, order of adjectives, look and feel",`# Reflexive and emphatic pronouns
+myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.
+- Reflexive: He cut himself.
+- Emphatic: I made it myself. (nobody helped me)
+- by myself: alone.
+# let and make
+= let / make + person + verb without to
+- My parents let me stay out late. (they allow it)
+- The teacher made us rewrite the essay. (we had to)
+# The order of adjectives
+Opinion, size, age, colour, origin, material, then the noun.
+- a beautiful old wooden house, a big black Italian car
+# Linking verbs
+be, look, feel, sound, taste, smell, seem, become: an adjective follows them, not an adverb.
+- The soup smells good. (not well)
+? She looks (happy / happily) today.
+! happy: here look describes a state.`],
+tasks:[
+[1,"My parents let me ___ to the party.","",["go","to go","going","went"],"let-ის შემდეგ to არ იწერება.","No to after let."],
+[1,"Be careful! You may hurt ___.","",["yourself","you","your","yours"],"შენს თავს: yourself.","The action goes back to you."],
+[2,"This cake tastes ___.","",["wonderful","wonderfully","well","badly"],"taste მაერთი ზმნაა, მას ზედსართავი მოსდევს.","taste is a linking verb, so an adjective follows."],
+[2,"She bought a ___ bag.","",["lovely small red leather","red lovely leather small","leather small lovely red","small leather red lovely"],"აზრი, ზომა, ფერი, მასალა.","Opinion, size, colour, material."],
+[3,"The film was so sad that it made everyone ___.","",["cry","to cry","crying","cried"],"make + ადამიანი + ზმნა to-ს გარეშე.","make + person + verb without to."]]}
+]);
 // lessons/georgian-more.js
 moreLessons("georgian",[
 {ka:["წაკითხული ტექსტის გააზრება",`ამ დავალებაში მოწმდება, რა გაიგეთ ტექსტიდან, და არა ის, რას ფიქრობთ თემაზე.
@@ -3992,6 +4793,96 @@ tasks:[
 ? დაწერეთ მსგავსების ერთი წინადადება.
 ! ორივე გმირი საკუთარ სინდისს უჯერებს მაშინაც, როცა მთელი თემი მის წინააღმდეგაა.`],en:["Comparing characters in an essay"],
 write:{min:120,max:250,task:"შეადარეთ ალუდა ქეთელაური და ჯოყოლა (120–250 სიტყვა):\n\nრა აერთიანებს და რა განასხვავებს ამ ორ გმირს, როცა ისინი თემს უპირისპირდებიან?",points:["შესავალში ნათქვამია, რა ნიშნით ადარებთ გმირებს.","მსგავსება და განსხვავება ცალკე აბზაცებშია.","ყოველ აბზაცში ორივე გმირზე წერთ.","მოყვანილია ეპიზოდი ორივე პოემიდან.","შინაარსს მხოლოდ იმდენად ჰყვებით, რამდენადაც არგუმენტს სჭირდება.","დასკვნა ვაჟა-ფშაველას სათქმელს უკავშირდება.","ტექსტი შემოწმებულია: მძიმეები, ბრუნვები, გამეორებები."]}}
+]);
+// 2027 წლის საგამოცდო პროგრამის (naec.ge) თემები, რომლებიც ზემოთ არ იყო.
+moreLessons("georgian",[
+{ka:["ლექსიკა და სტილი: პარონიმი, ბარბარიზმი, ევფემიზმი",`|ტერმინი|რას ნიშნავს|მაგალითი
+|პარონიმი|მსგავსი ჟღერადობის, მაგრამ სხვადასხვა მნიშვნელობის სიტყვები|კომპანია და კამპანია
+|ბარბარიზმი|უცხო სიტყვა, რომელიც სალიტერატურო ენაში არ დამკვიდრებულა|პადიეზდი (სწორია: სადარბაზო)
+|ნეოლოგიზმი|ახალი სიტყვა|სმარტფონი
+|არქაიზმი|მოძველებული სიტყვა|აწ (ახლა)
+|დიალექტიზმი|კუთხური სიტყვა|ბოვში (ბავშვი)
+|ევფემიზმი|უხეში ან მძიმე სიტყვის შერბილება|„გარდაიცვალა“ „მოკვდას“ ნაცვლად
+# ხშირი პარონიმები
+|სიტყვა|მნიშვნელობა
+|კომპანია|ფირმა
+|კამპანია|ღონისძიებათა წყება: საარჩევნო კამპანია
+|ადრესატი|ვინც წერილს იღებს
+|ადრესანტი|ვინც წერილს გზავნის
+|ეკონომიკური|ეკონომიკასთან დაკავშირებული
+|ეკონომიური|მომჭირნე, ხარჯის დამზოგავი
+# სტილის ხარვეზები
+- ტავტოლოგია: ერთისა და იმავეს გამეორება (ზევით აიწია).
+- კალკი: უცხო გამოთქმის სიტყვასიტყვითი თარგმანი (ღებულობს მონაწილეობას).
+- ატროფია: სიტყვის გამოყენება არაზუსტი მნიშვნელობით.`],en:["Vocabulary and style: similar words, borrowings, euphemisms"],
+tasks:[
+[1,"რომელია სწორი?","",["საარჩევნო კამპანია","საარჩევნო კომპანია","საარჩევნო კამპანიონი","საარჩევნო კომპანიონი"],"კამპანია ღონისძიებათა წყებაა, კომპანია კი ფირმა."],
+[1,"ვინ არის ადრესატი?","",["ვინც წერილს იღებს","ვინც წერილს გზავნის","ვინც წერილს არიგებს","ვინც წერილს კითხულობს ხმამაღლა"],"გამომგზავნს ადრესანტი ჰქვია."],
+[2,"რომელი სიტყვაა ბარბარიზმი?","",["პადიეზდი","სადარბაზო","აწ","სმარტფონი"],"სალიტერატურო შესატყვისია „სადარბაზო“."],
+[2,"შეარჩიეთ სწორი სიტყვა: „ეს მანქანა ძალიან ... არის, ცოტა საწვავს ხარჯავს“.","",["ეკონომიური","ეკონომიკური","ეკონომიკა","ეკონომისტი"],"ეკონომიური ნიშნავს ხარჯის დამზოგავს."],
+[3,"რა ხარვეზია გამოთქმაში „ზევით აიწია“?","",["ტავტოლოგია","კალკი","ატროფია","დიალექტიზმი"],"„აიწია“ უკვე ნიშნავს ზევით მოძრაობას."]]},
+{ka:["ზმნის კატეგორიები: გვარი, ქცევა, კონტაქტი, ასპექტი",`# გვარი
+|გვარი|მაგალითი
+|მოქმედებითი|მშენებელი სახლს აშენებს
+|ვნებითი|სახლი შენდება
+|საშუალი|ხე დგას, ბავშვი თამაშობს
+# ქცევა: ვისთვის სრულდება მოქმედება
+|ქცევა|მაგალითი
+|საარვისო|აშენებს (არ ჩანს, ვისთვის)
+|სათავისო|იშენებს (თავისთვის)
+|სასხვისო|უშენებს (სხვისთვის)
+# კონტაქტი: თვითონ აკეთებს თუ სხვას აკეთებინებს
+- უშუალო: წერს.
+- შუალობითი: აწერინებს (სხვას ავალებს ან ეხმარება წერაში).
+# ზმნისწინი და ასპექტი
+ზმნისწინი აჩვენებს მიმართულებას (მიდის, მოდის, ადის, ჩადის) და ასპექტს.
+- უსრული ასპექტი: წერს, აშენებდა.
+- სრული ასპექტი: დაწერს, ააშენა.
+# კილო
+თხრობითი (წერს), ბრძანებითი (დაწერე), კავშირებითი (დაწეროს).
+? დაადგინეთ „უკერავს“ ზმნის ქცევა: „დედა შვილს კაბას უკერავს“.
+! სასხვისო: მოქმედება სხვისთვის, შვილისთვის, სრულდება.`],en:["Verb categories: voice, version, causation, aspect"],
+tasks:[
+[1,"რომელი ქცევაა „იკერავს“ („ანა კაბას იკერავს“)?","",["სათავისო","სასხვისო","საარვისო","შუალობითი"],"ანა თავისთვის კერავს."],
+[1,"რომელია ვნებითი გვარის ზმნა?","",["იწერება","წერს","აწერინებს","დაწერა"],"წერილი იწერება: მოქმედება თვით საგანზე გადადის."],
+[2,"რომელია შუალობითი კონტაქტის ფორმა?","",["აკეთებინებს","აკეთებს","იკეთებს","კეთდება"],"მოქმედებას სხვას ასრულებინებს."],
+[2,"რომელი ზმნაა სრული ასპექტის?","",["ააშენა","აშენებდა","აშენებს","შენდება"],"მოქმედება დასრულებულია."],
+[3,"რომელ წინადადებაშია სასხვისო ქცევის ზმნა?","",["მამამ შვილს ველოსიპედი შეუკეთა.","მამამ ველოსიპედი შეაკეთა.","მამამ ველოსიპედი შეიკეთა.","ველოსიპედი შეკეთდა."],"„შეუკეთა“ აჩვენებს, რომ მოქმედება სხვისთვის შესრულდა."]]},
+{ka:["პროგრამის ნაწარმოებების სრული სია",`სია 2027 წლის საგამოცდო პროგრამას ეყრდნობა (naec.ge). მონიშნეთ, რა გაქვთ წაკითხული: მოკლე შინაარსი ტექსტს ვერ ჩაანაცვლებს.
+# ლიტერატურის ეტაპები
+სასულიერო მწერლობა, კლასიკური ხანა, აღორძინების ხანა, რომანტიზმი, რეალიზმი, მოდერნიზმი, პოსტმოდერნიზმი.
+# XVIII–XIX საუკუნე
+|ავტორი|რა უნდა წაიკითხოთ
+|დავით გურამიშვილი|„დავითიანი“ (თავები)
+|ალექსანდრე ჭავჭავაძე|გოგჩა
+|გრიგოლ ორბელიანი|თამარ მეფის სახე ბეთანიის ეკლესიაში, საღამო გამოსალმებისა, პასუხი შვილთა
+|ნიკოლოზ ბარათაშვილი|მერანი, ცისა ფერს, ფიქრნი მტკვრის პირას, შემოღამება მთაწმინდაზედ, ხმა იდუმალი, სულო ბოროტო, ვპოვე ტაძარი, არ უკიჟინო სატრფოო, ბედი ქართლისა
+|ილია ჭავჭავაძე|ბედნიერი ერი, პასუხის პასუხი, ჩემო კალამო, განდეგილი, აჩრდილი (VII თავი), კაცია-ადამიანი?!, მგზავრის წერილები, ოთარაანთ ქვრივი, რა გითხრათ? რით გაგახაროთ?
+|აკაკი წერეთელი|აღმართ-აღმართ, განთიადი, სულიკო, ქებათა ქება, თორნიკე ერისთავი, გამზრდელი
+|ალექსანდრე ყაზბეგი|ხევისბერი გოჩა
+|ვაჟა-ფშაველა|ჩემი ვედრება, რამ შემქმნა ადამიანად, კაი ყმა, იას უთხარით ტურფასა, ალუდა ქეთელაური, ბახტრიონი, სტუმარ-მასპინძელი, ამოდის ნათდება, კოსმოპოლიტიზმი და პატრიოტიზმი
+|დავით კლდიაშვილი|სამანიშვილის დედინაცვალი
+# XX საუკუნე
+|ავტორი|რა უნდა წაიკითხოთ
+|ნიკო ლორთქიფანიძე|შელოცვა რადიოთი
+|კონსტანტინე გამსახურდია|დიდოსტატის მარჯვენა
+|მიხეილ ჯავახიშვილი|ჯაყოს ხიზნები
+|ლეო ქიაჩელი|ჰაკი აძბა
+|პოლიკარპე კაკაბაძე|ყვარყვარე თუთაბერი (I და IV მოქმედება)
+|გალაკტიონ ტაბიძე|ქებათა ქება ნიკორწმინდას, თოვლი, მე და ღამე, მთაწმინდის მთვარე, სილაჟვარდე ანუ ვარდი სილაში, შერიგება, მშობლიური ეფემერა
+|ტიციან ტაბიძე|ლექსი მეწყერი, ანანურთან
+|პაოლო იაშვილი|პოეზია
+|გიორგი ლეონიძე|ნინოწმინდის ღამე, ყივჩაღის პაემანი
+|გურამ რჩეულიშვილი|ალავერდობა
+|ანა კალანდაძე|მკვდართა მზე ვარ
+|ჯემალ ქარჩხაძე|იგი
+|გურამ დოჩანაშვილი|კაცი, რომელსაც ლიტერატურა ძლიერ უყვარდა`],en:["The full list of works on the programme"],
+tasks:[
+[1,"ვინ არის „გამზრდელის“ ავტორი?","",["აკაკი წერეთელი","ვაჟა-ფშაველა","ილია ჭავჭავაძე","ალექსანდრე ყაზბეგი"]],
+[1,"რომელი ნაწარმოებია ილია ჭავჭავაძის?","",["აჩრდილი","მერანი","განთიადი","ბახტრიონი"]],
+[2,"ვინ დაწერა წერილი „კოსმოპოლიტიზმი და პატრიოტიზმი“?","",["ვაჟა-ფშაველამ","აკაკი წერეთელმა","ილია ჭავჭავაძემ","მიხეილ ჯავახიშვილმა"]],
+[2,"ვის ეკუთვნის ლექსი „შემოღამება მთაწმინდაზედ“?","",["ნიკოლოზ ბარათაშვილს","გალაკტიონ ტაბიძეს","გრიგოლ ორბელიანს","აკაკი წერეთელს"],"გალაკტიონს „მთაწმინდის მთვარე“ აქვს."],
+[3,"რომელ რიგშია ყველა ნაწარმოები გალაკტიონ ტაბიძის?","",["თოვლი, მე და ღამე, შერიგება","თოვლი, ანანურთან, შერიგება","მე და ღამე, პოეზია, თოვლი","მერანი, თოვლი, შერიგება"],"„ანანურთან“ ტიციან ტაბიძისაა, „პოეზია“ პაოლო იაშვილის, „მერანი“ ბარათაშვილის."]]}
 ]);
 // lessons.js
 // The lessons page (lessons.html).

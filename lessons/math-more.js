@@ -352,3 +352,254 @@ en:["How to write a full solution",`In the last problems of the exam the answer 
 write:{task:"დაწერეთ სრული ამოხსნა:\n\nორი ქალაქი ერთმანეთისგან 120 კმ-ითაა დაშორებული. მოტოციკლი ამ გზას ველოსიპედზე 6 საათით ნაკლებ დროში გადის, რადგან მისი სიჩქარე 45 კმ/სთ-ით მეტია. იპოვეთ ველოსიპედის სიჩქარე.",points:["წერია, რა არის x: ველოსიპედის სიჩქარე.","განტოლება: 120/x − 120/(x + 45) = 6.","გამარტივება: x² + 45x − 900 = 0.","ფესვები: x = 15 და x = −60. ახსნილია, რატომ არ გამოდგება −60.","შემოწმება: 120/15 = 8 სთ, 120/60 = 2 სთ, სხვაობა 6 სთ.","პასუხი ერთეულით: 15 კმ/სთ."]},
 writeEn:{task:"Write a full solution:\n\nTwo towns are 120 km apart. A motorcycle covers this distance in 6 hours less than a bicycle, because its speed is 45 km/h higher. Find the speed of the bicycle.",points:["You wrote what x is: the speed of the bicycle.","The equation: 120/x − 120/(x + 45) = 6.","Simplified: x² + 45x − 900 = 0.","The roots: x = 15 and x = −60. You explained why −60 doesn't work.","The check: 120/15 = 8 h, 120/60 = 2 h, the difference is 6 h.","The answer with its unit: 15 km/h."]}}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("math",[
+{ka:["ნაშთი და ორობითი ჩანაწერი",`# ნაშთიანი გაყოფა
+= a = b · q + r, სადაც 0 ≤ r < b
+? იპოვეთ 45-ის 7-ზე გაყოფის ნაშთი.
+! 7 · 6 = 42, 45 − 42 = 3.
+# ორობითი სისტემა
+მხოლოდ 0 და 1 გამოიყენება. ადგილები მარჯვნიდან ნიშნავს: 1, 2, 4, 8, 16, 32.
+? რას უდრის ორობითი 1101 ათობითში?
+! 8 + 4 + 0 + 1 = 13.
+? ჩაწერეთ 25 ორობითში.
+! 25 = 16 + 8 + 1, ამიტომ 11001.
+= სხვა გზა: რიცხვი თანმიმდევრულად გაყავით 2-ზე და ნაშთები ბოლოდან წაიკითხეთ.`],
+en:["Remainders and binary numbers",`# Division with a remainder
+= a = b · q + r, where 0 ≤ r < b
+? Find the remainder when 45 is divided by 7.
+! 7 · 6 = 42, 45 − 42 = 3.
+# The binary system
+It uses only 0 and 1. From the right, the places mean 1, 2, 4, 8, 16, 32.
+? What is binary 1101 in the decimal system?
+! 8 + 4 + 0 + 1 = 13.
+? Write 25 in binary.
+! 25 = 16 + 8 + 1, so 11001.
+= Another way: keep dividing by 2 and read the remainders from the last to the first.`],
+tasks:[
+[1,"რა ნაშთი რჩება 50-ის 8-ზე გაყოფისას?","What is the remainder when 50 is divided by 8?",2,"8 · 6 = 48.","8 · 6 = 48."],
+[1,"ჩაწერეთ ორობითი 1010 ათობითში.","Write binary 1010 in the decimal system.",10,"8 + 2 = 10.","8 + 2 = 10."],
+[2,"ჩაწერეთ ორობითი 10110 ათობითში.","Write binary 10110 in the decimal system.",22,"16 + 4 + 2 = 22.","16 + 4 + 2 = 22."],
+[2,"როგორ იწერება 19 ორობითში?","How is 19 written in binary?",["10011","10101","11001","1011"],"19 = 16 + 2 + 1.","19 = 16 + 2 + 1."],
+[3,"რიცხვი 9-ზე გაყოფისას განაყოფში 5-ს და ნაშთში 7-ს იძლევა. იპოვეთ რიცხვი.","A number divided by 9 gives the quotient 5 and the remainder 7. Find the number.",52,"9 · 5 + 7 = 52.","9 · 5 + 7 = 52."]]},
+{ka:["მედიანა, შუახაზი და სიმაღლე ჰიპოტენუზაზე",`# მედიანები
+სამივე მედიანა ერთ წერტილში იკვეთება და თითოეულს 2 : 1 შეფარდებით ყოფს, წვეროს მხრიდან.
+? მედიანა 12-ია. რა მანძილია წვეროდან გადაკვეთის წერტილამდე?
+! 12 · 2/3 = 8.
+# შუახაზი
+- სამკუთხედის შუახაზი მესამე გვერდის პარალელურია და მისი ნახევარია.
+- ტრაპეციის შუახაზი ფუძეების ჯამის ნახევარია.
+# თალესის თეორემა
+პარალელური წრფეები კუთხის გვერდებზე პროპორციულ მონაკვეთებს კვეთს.
+# მართკუთხა სამკუთხედი
+h ჰიპოტენუზაზე დაშვებული სიმაღლეა, x და y კათეტების გეგმილები.
+= h² = x · y, a² = c · x, b² = c · y, c · h = a · b
+? გეგმილებია 4 და 9. იპოვეთ სიმაღლე.
+! h = √36 = 6.
+# პარალელოგრამი
+= d₁² + d₂² = 2(a² + b²)`],
+en:["Medians, midlines and the height to the hypotenuse",`# Medians
+The three medians meet at one point, which divides each of them 2 : 1 from the vertex.
+? A median is 12. How far is the vertex from the meeting point?
+! 12 · 2/3 = 8.
+# Midlines
+- The midline of a triangle is parallel to the third side and half as long.
+- The midline of a trapezium is half of the sum of its bases.
+# Thales' theorem
+Parallel lines cut proportional segments on the sides of an angle.
+# Right triangle
+h is the height to the hypotenuse, x and y are the projections of the legs.
+= h² = x · y, a² = c · x, b² = c · y, c · h = a · b
+? The projections are 4 and 9. Find the height.
+! h = √36 = 6.
+# Parallelogram
+= d₁² + d₂² = 2(a² + b²)`],
+tasks:[
+[1,"სამკუთხედის გვერდია 14. იპოვეთ მისი პარალელური შუახაზი.","A side of a triangle is 14. Find the midline parallel to it.",7,"შუახაზი გვერდის ნახევარია.","The midline is half of the side."],
+[1,"ტრაპეციის ფუძეებია 6 და 10. იპოვეთ შუახაზი.","The bases of a trapezium are 6 and 10. Find the midline.",8,"(6 + 10)/2 = 8.","(6 + 10)/2 = 8."],
+[2,"მედიანა 15-ია. იპოვეთ მანძილი წვეროდან მედიანების გადაკვეთის წერტილამდე.","A median is 15. Find the distance from the vertex to the point where the medians meet.",10,"15 · 2/3 = 10.","15 · 2/3 = 10."],
+[2,"ჰიპოტენუზა 20-ია, კათეტის გეგმილი მასზე 5. იპოვეთ ეს კათეტი.","The hypotenuse is 20 and the projection of a leg on it is 5. Find this leg.",10,"a² = 20 · 5 = 100.","a² = 20 · 5 = 100."],
+[3,"პარალელოგრამის გვერდებია 7 და 9, ერთი დიაგონალი 8. იპოვეთ მეორე დიაგონალი.","The sides of a parallelogram are 7 and 9, one diagonal is 8. Find the other diagonal.",14,"2(49 + 81) − 64 = 196, √196 = 14.","2(49 + 81) − 64 = 196, √196 = 14."]]},
+{ka:["ვექტორები სივრცეში: კოლინეარული და კომპლანარული",`2027 წლის პროგრამაში ეს ცნებები ცალკეა დასახელებული.
+|ცნება|რას ნიშნავს|როგორ შევამოწმოთ
+|კოლინეარული|ერთი წრფის პარალელურია|კოორდინატები პროპორციულია
+|მართობული (ორთოგონალური)|კუთხე 90°-ია|სკალარული ნამრავლი 0-ია
+|კომპლანარული|ერთი სიბრტყის პარალელურია|ერთი ვექტორი დანარჩენი ორით გამოისახება
+- ნებისმიერი ორი ვექტორი კომპლანარულია. კითხვა მხოლოდ სამი ან მეტი ვექტორისთვის ჩნდება.
+? კოლინეარულია თუ არა (1, 2, 3) და (2, 4, 6)?
+! დიახ: მეორე პირველზე 2-ჯერ დიდია.
+? კომპლანარულია თუ არა a, b და a + b?
+! დიახ: a + b იმავე სიბრტყეშია, რომელშიც a და b.
+# სივრცეში ფორმულები იგივეა
+= |a| = √(x² + y² + z²), a · b = x₁x₂ + y₁y₂ + z₁z₂
+? იპოვეთ (2, 3, 6) ვექტორის სიგრძე.
+! √(4 + 9 + 36) = 7.`],
+en:["Vectors in space: collinear and coplanar",`The 2027 programme names these ideas separately.
+|Idea|Meaning|How to check
+|collinear|parallel to one line|the coordinates are proportional
+|perpendicular (orthogonal)|the angle is 90°|the dot product is 0
+|coplanar|parallel to one plane|one vector is made from the other two
+- Any two vectors are coplanar. The question matters only for three or more.
+? Are (1, 2, 3) and (2, 4, 6) collinear?
+! Yes: the second is 2 times the first.
+? Are a, b and a + b coplanar?
+! Yes: a + b lies in the same plane as a and b.
+# The formulas are the same in space
+= |a| = √(x² + y² + z²), a · b = x₁x₂ + y₁y₂ + z₁z₂
+? Find the length of (2, 3, 6).
+! √(4 + 9 + 36) = 7.`],
+tasks:[
+[1,"იპოვეთ (1, 2, 2) ვექტორის სიგრძე.","Find the length of the vector (1, 2, 2).",3,"√(1 + 4 + 4) = 3.","√(1 + 4 + 4) = 3."],
+[1,"(2, 3) და (6, k) კოლინეარულია. იპოვეთ k.","(2, 3) and (6, k) are collinear. Find k.",9,"6 : 2 = 3, k = 3 · 3 = 9.","6 : 2 = 3, k = 3 · 3 = 9."],
+[2,"(1, 2, 3) და (4, k, −2) მართობულია. იპოვეთ k.","(1, 2, 3) and (4, k, −2) are perpendicular. Find k.",1,"4 + 2k − 6 = 0, k = 1.","4 + 2k − 6 = 0, k = 1."],
+[2,"რომელი სამეულია ყოველთვის კომპლანარული?","Which three vectors are always coplanar?",{k:["a, b და a − b","კუბის ერთი წვეროდან გამოსული სამი წიბო","ნებისმიერი სამი ვექტორი","სამი ურთიერთმართობული ვექტორი"],e:["a, b and a − b","three edges of a cube from one vertex","any three vectors","three vectors perpendicular to each other"]},"a − b იმავე სიბრტყეშია, რომელშიც a და b.","a − b lies in the same plane as a and b."],
+[3,"იპოვეთ კუთხე (1, 0) და (1, 1) ვექტორებს შორის გრადუსებში.","Find the angle between (1, 0) and (1, 1) in degrees.",45,"cos α = 1/√2.","cos α = 1/√2.","°"]]},
+{ka:["სამი მართობის თეორემა, შლილი და ბრუნვის სხეულები",`# სამი მართობის თეორემა
+PA სიბრტყის მართობია, AH კი სიბრტყეში მდებარე წრფის მართობი. მაშინ PH-იც ამ წრფის მართობია.
+? PA = 12, AH = 5. იპოვეთ მანძილი P-დან წრფემდე.
+! PH = √(144 + 25) = 13.
+# ეილერის ფორმულა
+= წვეროები − წიბოები + წახნაგები = 2
+კუბი: 8 − 12 + 6 = 2. ფორმულა ამოზნექილი მრავალწახნაგასთვის სრულდება.
+# შლილი
+|სხეული|გვერდითი ზედაპირის შლილი
+|ცილინდრი|მართკუთხედი 2πr × h
+|კონუსი|სექტორი, რომლის რადიუსია l
+|კუბი (მთლიანი)|6 კვადრატი
+# ბრუნვის სხეულები
+- მართკუთხედი გვერდის გარშემო: ცილინდრი.
+- მართკუთხა სამკუთხედი კათეტის გარშემო: კონუსი.
+? სამკუთხედი კათეტებით 3 და 4 ბრუნავს 4-ის ტოლი კათეტის გარშემო.
+! კონუსი: r = 3, h = 4, V = π · 9 · 4 / 3 = 12π.`],
+en:["Three perpendiculars, nets and solids of revolution",`# The theorem of three perpendiculars
+PA is perpendicular to a plane, and AH is perpendicular to a line in that plane. Then PH is also perpendicular to the line.
+? PA = 12, AH = 5. Find the distance from P to the line.
+! PH = √(144 + 25) = 13.
+# Euler's formula
+= vertices − edges + faces = 2
+Cube: 8 − 12 + 6 = 2. The formula works for convex polyhedra.
+# Nets
+|Solid|Net of the lateral surface
+|cylinder|a rectangle 2πr × h
+|cone|a sector with radius l
+|cube (whole)|6 squares
+# Solids of revolution
+- A rectangle around its side: a cylinder.
+- A right triangle around a leg: a cone.
+? A triangle with legs 3 and 4 turns around the leg 4.
+! A cone: r = 3, h = 4, V = π · 9 · 4 / 3 = 12π.`],
+tasks:[
+[1,"რა ფიგურაა ცილინდრის გვერდითი ზედაპირის შლილი?","What shape is the net of the lateral surface of a cylinder?",{k:["მართკუთხედი","წრე","სექტორი","სამკუთხედი"],e:["a rectangle","a circle","a sector","a triangle"]}],
+[1,"ამოზნექილ მრავალწახნაგას 6 წვერო და 10 წიბო აქვს. რამდენი წახნაგი აქვს?","A convex polyhedron has 6 vertices and 10 edges. How many faces does it have?",6,"6 − 10 + F = 2, F = 6.","6 − 10 + F = 2, F = 6."],
+[2,"PA = 8 სიბრტყის მართობია, A-დან სიბრტყის წრფემდე მანძილი 6-ია. იპოვეთ მანძილი P-დან ამ წრფემდე.","PA = 8 is perpendicular to a plane, and A is 6 away from a line in the plane. Find the distance from P to the line.",10,"√(64 + 36) = 10.","√(64 + 36) = 10."],
+[2,"მართკუთხედი 2 × 5 ბრუნავს 5-ის ტოლი გვერდის გარშემო. მოცულობა kπ-ია. იპოვეთ k.","A 2 × 5 rectangle turns around the side 5. The volume is kπ. Find k.",20,"ცილინდრი: π · 4 · 5 = 20π.","A cylinder: π · 4 · 5 = 20π."],
+[3,"სამკუთხედი კათეტებით 6 და 8 ბრუნავს 8-ის ტოლი კათეტის გარშემო. გვერდითი ზედაპირი kπ-ია. იპოვეთ k.","A right triangle with legs 6 and 8 turns around the leg 8. The lateral surface is kπ. Find k.",60,"l = 10, πrl = 60π.","l = 10, πrl = 60π."]]},
+{ka:["გეომეტრიული გარდაქმნები",`|გარდაქმნა|წერტილი (x, y) გადადის
+|სიმეტრია სათავის მიმართ|(−x, −y)
+|სიმეტრია x ღერძის მიმართ|(x, −y)
+|სიმეტრია y ღერძის მიმართ|(−x, y)
+|პარალელური გადატანა (a, b)|(x + a, y + b)
+|ჰომოთეტია სათავიდან, კოეფიციენტი k|(kx, ky)
+|მობრუნება 90°-ით, საათის ისრის საწინააღმდეგოდ|(−y, x)
+- სიმეტრია, გადატანა და მობრუნება ზომებს არ ცვლის.
+- ჰომოთეტია სიგრძეებს |k|-ჯერ ცვლის, ფართობს k²-ჯერ. კუთხეები რჩება.
+? იპოვეთ A(3, −2) წერტილის სიმეტრიული წერტილი x ღერძის მიმართ.
+! x იგივეა, y ნიშანს იცვლის: (3, 2).
+# სიმეტრიის ღერძები
+კვადრატს 4 აქვს, მართკუთხედს 2, ტოლგვერდა სამკუთხედს 3, წრეს უსასრულოდ ბევრი. პარალელოგრამს ზოგადად ღერძი არ აქვს, მაგრამ სიმეტრიის ცენტრი აქვს.`],
+en:["Geometric transformations",`|Transformation|The point (x, y) goes to
+|symmetry about the origin|(−x, −y)
+|reflection in the x-axis|(x, −y)
+|reflection in the y-axis|(−x, y)
+|translation (a, b)|(x + a, y + b)
+|homothety from the origin with factor k|(kx, ky)
+|rotation by 90° anticlockwise|(−y, x)
+- Symmetry, translation and rotation don't change sizes.
+- A homothety changes lengths |k| times and the area k² times. Angles stay the same.
+? Reflect A(3, −2) in the x-axis.
+! x stays, y changes its sign: (3, 2).
+# Axes of symmetry
+A square has 4, a rectangle 2, an equilateral triangle 3, a circle infinitely many. A parallelogram in general has no axis, but it has a centre of symmetry.`],
+tasks:[
+[1,"რომელ წერტილში გადადის (4, −1) სათავის მიმართ სიმეტრიისას?","Where does (4, −1) go under symmetry about the origin?",["(−4, 1)","(4, 1)","(−4, −1)","(−1, 4)"],"ორივე კოორდინატი ნიშანს იცვლის.","Both coordinates change sign."],
+[1,"სიმეტრიის რამდენი ღერძი აქვს კვადრატს?","How many axes of symmetry does a square have?",4,"ორი დიაგონალი და ორი შუამართობი.","Two diagonals and two lines through the midpoints of the sides."],
+[2,"(2, 5) წერტილი (−3, 1) ვექტორით გადაიტანეს. რას უდრის ახალი x?","The point (2, 5) is moved by the vector (−3, 1). What is the new x?",-1,"2 − 3 = −1.","2 − 3 = −1."],
+[2,"ფიგურის ფართობია 5. ჰომოთეტიის კოეფიციენტია 3. იპოვეთ ახალი ფართობი.","The area of a figure is 5. The factor of a homothety is 3. Find the new area.",45,"5 · 3² = 45.","5 · 3² = 45."],
+[3,"რომელ წერტილში გადადის (3, 1) სათავის გარშემო საათის ისრის საწინააღმდეგოდ 90°-ით მობრუნებისას?","Where does (3, 1) go when it is rotated by 90° anticlockwise about the origin?",["(−1, 3)","(1, −3)","(−3, −1)","(1, 3)"],"(x, y) გადადის (−y, x)-ში.","(x, y) goes to (−y, x)."]]},
+{ka:["სტატისტიკა და ალბათობა: რაც პროგრამას ემატება",`# მონაცემები
+|სიდიდე|რას ნიშნავს
+|მედიანა|დალაგებული რიგის შუა რიცხვი
+|მოდა|ყველაზე ხშირი რიცხვი
+|გაბნევის დიაპაზონი|უდიდესი − უმცირესი
+|საშუალო კვადრატული გადახრა|√(გადახრების კვადრატების საშუალო)
+? იპოვეთ 1, 3, 5, 7 რიცხვების საშუალო კვადრატული გადახრა.
+! საშუალო 4. გადახრები −3, −1, 1, 3. კვადრატების საშუალო (9 + 1 + 1 + 9)/4 = 5. პასუხი √5.
+= თუ რიცხვების რაოდენობა ლუწია, მედიანა ორი შუა რიცხვის საშუალოა.
+# ალბათობის წესები
+= P(A ან B) = P(A) + P(B) − P(A და B)
+- არათავსებადი: P(A და B) = 0. დამოუკიდებელი: P(A და B) = P(A) · P(B).
+# გეომეტრიული ალბათობა
+= P = საჭირო ნაწილის სიგრძე ან ფართობი / მთლიანი
+? 10 სმ მონაკვეთზე შემთხვევით წერტილს ირჩევენ. რა არის ალბათობა, რომ ის შუაწერტილიდან 2 სმ-ზე ახლოს იქნება?
+! საჭირო ნაწილი 4 სმ-ია: 4/10 = 0.4.`],
+en:["Statistics and probability: the rest of the programme",`# Data
+|Quantity|Meaning
+|median|the middle number of the ordered list
+|mode|the most frequent number
+|range|the greatest − the least
+|standard deviation|√(mean of the squared deviations)
+? Find the standard deviation of 1, 3, 5, 7.
+! The mean is 4. The deviations are −3, −1, 1, 3. The mean of the squares is (9 + 1 + 1 + 9)/4 = 5. Answer: √5.
+= If there is an even number of values, the median is the mean of the two middle ones.
+# Rules of probability
+= P(A or B) = P(A) + P(B) − P(A and B)
+- Mutually exclusive: P(A and B) = 0. Independent: P(A and B) = P(A) · P(B).
+# Geometric probability
+= P = length or area of the needed part / the whole
+? A random point is chosen on a 10 cm segment. What is the probability that it is closer than 2 cm to the midpoint?
+! The needed part is 4 cm: 4/10 = 0.4.`],
+tasks:[
+[1,"იპოვეთ მედიანა: 3, 7, 1, 9, 5.","Find the median of 3, 7, 1, 9, 5.",5,"დალაგებული: 1, 3, 5, 7, 9.","In order: 1, 3, 5, 7, 9."],
+[1,"იპოვეთ გაბნევის დიაპაზონი: 4, 11, 6, 2.","Find the range of 4, 11, 6, 2.",9,"11 − 2 = 9.","11 − 2 = 9."],
+[2,"P(A) = 0.5, P(B) = 0.4, P(A და B) = 0.2. იპოვეთ P(A ან B).","P(A) = 0.5, P(B) = 0.4, P(A and B) = 0.2. Find P(A or B).",0.7,"0.5 + 0.4 − 0.2 = 0.7.","0.5 + 0.4 − 0.2 = 0.7."],
+[2,"კვადრატში, რომლის გვერდია 4, შემთხვევით წერტილს ირჩევენ. რა არის ალბათობა, რომ ის შიგნით მდებარე 2-ის ტოლი გვერდის კვადრატში მოხვდება?","A random point is chosen in a square with side 4. What is the probability that it falls in a smaller square with side 2 inside it?",0.25,"4/16 = 0.25.","4/16 = 0.25."],
+[3,"იპოვეთ საშუალო კვადრატული გადახრა: 2, 4, 4, 4, 5, 5, 7, 9.","Find the standard deviation of 2, 4, 4, 4, 5, 5, 7, 9.",2,"საშუალო 5, გადახრების კვადრატების ჯამი 32, 32/8 = 4, √4 = 2.","The mean is 5, the sum of squared deviations is 32, 32/8 = 4, √4 = 2."]]},
+{ka:["კუბების ფორმულები, ლოგარითმის ფუძის შეცვლა და დაყვანა",`# კუბები
+= a³ + b³ = (a + b)(a² − ab + b²)
+= a³ − b³ = (a − b)(a² + ab + b²)
+= (a ± b)³ = a³ ± 3a²b + 3ab² ± b³
+? a + b = 5, ab = 6. იპოვეთ a³ + b³.
+! (a + b)³ − 3ab(a + b) = 125 − 90 = 35.
+# ფუძის შეცვლა
+= logₐ b = logₙ b / logₙ a
+? log₄ 8
+! log₂ 8 / log₂ 4 = 3/2.
+# დაყვანის ფორმულები
+- 180°-სა და 360°-თან ფუნქციის სახელი რჩება: sin(180° + α) = −sin α.
+- 90°-სა და 270°-თან სახელი იცვლება: sin(90° + α) = cos α, cos(90° + α) = −sin α.
+= ნიშანი იმ მეოთხედით დაადგინეთ, რომელშიც საწყისი კუთხე დევს.
+? cos 240°
+! cos(180° + 60°) = −cos 60° = −0.5.`],
+en:["Cubes, change of base and reduction formulas",`# Cubes
+= a³ + b³ = (a + b)(a² − ab + b²)
+= a³ − b³ = (a − b)(a² + ab + b²)
+= (a ± b)³ = a³ ± 3a²b + 3ab² ± b³
+? a + b = 5, ab = 6. Find a³ + b³.
+! (a + b)³ − 3ab(a + b) = 125 − 90 = 35.
+# Change of base
+= logₐ b = logₙ b / logₙ a
+? log₄ 8
+! log₂ 8 / log₂ 4 = 3/2.
+# Reduction formulas
+- With 180° and 360° the name of the function stays: sin(180° + α) = −sin α.
+- With 90° and 270° the name changes: sin(90° + α) = cos α, cos(90° + α) = −sin α.
+= Find the sign from the quadrant of the original angle.
+? cos 240°
+! cos(180° + 60°) = −cos 60° = −0.5.`],
+tasks:[
+[1,"გამოთვალეთ sin 150°.","Calculate sin 150°.",0.5,"sin(180° − 30°) = sin 30°.","sin(180° − 30°) = sin 30°."],
+[1,"დაშალეთ მამრავლებად: x³ − 8.","Factor x³ − 8.",["(x − 2)(x² + 2x + 4)","(x − 2)(x² − 2x + 4)","(x − 2)³","(x + 2)(x² − 2x + 4)"],"a³ − b³, სადაც b = 2.","a³ − b³ with b = 2."],
+[2,"გამოთვალეთ log₈ 16.","Calculate log₈ 16.",4/3,"log₂ 16 / log₂ 8 = 4/3.","log₂ 16 / log₂ 8 = 4/3."],
+[2,"გამოთვალეთ log₂ 3 · log₃ 8.","Calculate log₂ 3 · log₃ 8.",3,"ფუძის შეცვლით ეს log₂ 8 = 3-ია.","By changing the base this is log₂ 8 = 3."],
+[3,"a + b = 4, ab = 1. იპოვეთ a³ + b³.","a + b = 4, ab = 1. Find a³ + b³.",52,"64 − 3 · 1 · 4 = 52.","64 − 3 · 1 · 4 = 52."]]}
+]);

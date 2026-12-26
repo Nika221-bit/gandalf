@@ -271,3 +271,184 @@ tasks:[
 [3,"რამდენი ნახშირბადის ატომია 2,3-დიმეთილპენტანის მოლეკულაში?","How many carbon atoms are in a molecule of 2,3-dimethylpentane?",7,"პენტანი 5, ორი მეთილი 2: სულ 7.","Pentane has 5, two methyl groups have 2: 7 in total."],
 [3,"დაასახელეთ CH₃–C(CH₃)₂–CH₃.","Name CH₃–C(CH₃)₂–CH₃.",{k:["2,2-დიმეთილპროპანი","2-მეთილბუტანი","პენტანი","2-მეთილპროპანი"],e:["2,2-dimethylpropane","2-methylbutane","pentane","2-methylpropane"]},"გრძელი ჯაჭვი 3 ატომიანია, მეორე ატომზე ორი მეთილია.","The longest chain has 3 atoms, and the second one has two methyl groups."]]}
 ]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("chemistry",[
+{ka:["რეაქცია და ენერგია: სითბური ეფექტი, დენის ქიმიური წყარო",`|რეაქცია|რა ხდება|მაგალითი
+|ეგზოთერმული|სითბო გამოიყოფა (+Q)|წვა, ნეიტრალიზაცია
+|ენდოთერმული|სითბო შთაინთქმება (−Q)|CaCO₃-ის დაშლა
+# გამოთვლა
+სითბო მოლების პროპორციულია.
+? CH₄ + 2O₂ → CO₂ + 2H₂O + 890 კჯ. რამდენი სითბო გამოიყოფა 8 გ მეთანის წვისას?
+! n = 8/16 = 0.5 მოლი. 890 · 0.5 = 445 კჯ.
+# შექცევადი რეაქცია
+ორივე მიმართულებით მიდის: N₂ + 3H₂ ⇄ 2NH₃ + Q. გათბობა წონასწორობას ენდოთერმული რეაქციისკენ წევს, აქ მარცხნივ.
+# გალვანური ელემენტი
+ჟანგვა-აღდგენის ენერგია ელექტრულ ენერგიად იქცევა.
+- თუთია-სპილენძის ელემენტში აქტიური ლითონი Zn იჟანგება და ელექტრონებს გასცემს.
+- ელექტრონები მავთულით სპილენძისკენ მიდის, სადაც Cu²⁺ აღდგება.
+= ელექტროლიზი პირიქითაა: დენი იწვევს რეაქციას.`],
+en:["Reactions and energy: heat effect and chemical cells",`|Reaction|What happens|Example
+|exothermic|heat is given out (+Q)|burning, neutralisation
+|endothermic|heat is taken in (−Q)|breaking down CaCO₃
+# Calculation
+Heat is proportional to the number of moles.
+? CH₄ + 2O₂ → CO₂ + 2H₂O + 890 kJ. How much heat forms when 8 g of methane burns?
+! n = 8/16 = 0.5 mol. 890 · 0.5 = 445 kJ.
+# Reversible reactions
+They go both ways: N₂ + 3H₂ ⇄ 2NH₃ + Q. Heating moves the equilibrium towards the endothermic reaction, here to the left.
+# Galvanic cell
+The energy of a redox reaction becomes electrical energy.
+- In a zinc-copper cell the more active metal, Zn, is oxidised and gives electrons.
+- The electrons go through the wire to the copper, where Cu²⁺ is reduced.
+= Electrolysis is the opposite: a current causes the reaction.`],
+tasks:[
+[1,"რომელი პროცესია ენდოთერმული?","Which process is endothermic?",{k:["CaCO₃-ის დაშლა გაცხელებით","მეთანის წვა","მჟავისა და ტუტის ნეიტრალიზაცია","მაგნიუმის წვა"],e:["breaking down CaCO₃ by heating","burning methane","neutralisation of an acid and an alkali","burning magnesium"]}],
+[1,"2H₂ + O₂ → 2H₂O + 572 კჯ. რამდენი კილოჯოული გამოიყოფა 1 მოლი H₂-ის წვისას?","2H₂ + O₂ → 2H₂O + 572 kJ. How many kilojoules form when 1 mol of H₂ burns?",286,"572/2 = 286.","572/2 = 286.","kJ"],
+[2,"C + O₂ → CO₂ + 394 კჯ. რამდენი კილოჯოული გამოიყოფა 6 გ ნახშირბადის წვისას?","C + O₂ → CO₂ + 394 kJ. How many kilojoules form when 6 g of carbon burns?",197,"6/12 = 0.5 მოლი, 394 · 0.5 = 197.","6/12 = 0.5 mol, 394 · 0.5 = 197.","kJ"],
+[2,"თუთია-სპილენძის გალვანურ ელემენტში რომელი ლითონი იჟანგება?","Which metal is oxidised in a zinc-copper cell?",{k:["თუთია","სპილენძი","ორივე","არც ერთი"],e:["zinc","copper","both","neither"]},"თუთია უფრო აქტიურია.","Zinc is more active."],
+[3,"2SO₂ + O₂ ⇄ 2SO₃ + Q. საით გადაიხრება წონასწორობა გათბობისას?","2SO₂ + O₂ ⇄ 2SO₃ + Q. Which way does the equilibrium move on heating?",{k:["მარცხნივ, SO₂-ისკენ","მარჯვნივ, SO₃-ისკენ","არ გადაიხრება","ჯერ მარჯვნივ, მერე შეჩერდება"],e:["left, towards SO₂","right, towards SO₃","it doesn't move","first right, then it stops"]},"გათბობა ენდოთერმულ მიმართულებას უწყობს ხელს.","Heating favours the endothermic direction."]]},
+{ka:["ლუისის ფორმულები და კრისტალური მესერი",`# ლუისის ფორმულა
+თითო ხაზი ელექტრონების საერთო წყვილია. დანარჩენი გარე ელექტრონები თავისუფალ წყვილებად იწერება.
+|მოლეკულა|საერთო წყვილები|თავისუფალი წყვილები ცენტრალურ ატომზე
+|CH₄|4|0
+|NH₃|3|1
+|H₂O|2|2
+N₂-ში ორ ატომს შორის 3 საერთო წყვილია, ანუ სამმაგი ბმა.
+= ატომების უმრავლესობა გარე შრეზე 8 ელექტრონისკენ ისწრაფვის, წყალბადი 2-ისკენ.
+# კრისტალური მესერი
+|მესერი|ნაწილაკები|მაგალითი|თვისება
+|იონური|იონები|NaCl|ძნელდნობადი, ნალღობი დენს ატარებს
+|ატომური|ატომები|ალმასი, SiO₂|ძალიან მაგარი, ძალიან ძნელდნობადი
+|მოლეკულური|მოლეკულები|ყინული, მშრალი ყინული CO₂|ადვილდნობადი
+|ლითონური|იონები და თავისუფალი ელექტრონები|Cu, Fe|ჭედადი, დენს ატარებს
+მოლეკულურ მესერში მოლეკულებს სუსტი ძალები აკავებს. წყალბადური ბმა ამ ძალებს შორის ძლიერია.`],
+en:["Lewis formulas and crystal structures",`# Lewis formula
+Each line is a shared pair of electrons. The other outer electrons are written as lone pairs.
+|Molecule|Shared pairs|Lone pairs on the central atom
+|CH₄|4|0
+|NH₃|3|1
+|H₂O|2|2
+In N₂ there are 3 shared pairs between the atoms, a triple bond.
+= Most atoms tend to have 8 electrons in the outer shell, hydrogen 2.
+# Crystal structures
+|Structure|Particles|Example|Property
+|ionic|ions|NaCl|high melting point, conducts when molten
+|atomic|atoms|diamond, SiO₂|very hard, very high melting point
+|molecular|molecules|ice, dry ice CO₂|low melting point
+|metallic|ions and free electrons|Cu, Fe|can be hammered, conducts electricity
+In a molecular crystal weak forces hold the molecules. The hydrogen bond is strong among these forces.`],
+tasks:[
+[1,"რამდენი თავისუფალი ელექტრონული წყვილი აქვს ჟანგბადს H₂O-ში?","How many lone pairs does oxygen have in H₂O?",2,"6 გარე ელექტრონიდან 2 ბმებშია, 4 ორ წყვილს ქმნის.","Of 6 outer electrons, 2 are in bonds and 4 make two pairs."],
+[1,"რომელს აქვს ატომური კრისტალური მესერი?","Which has an atomic crystal structure?",{k:["ალმასს","ყინულს","სუფრის მარილს","რკინას"],e:["diamond","ice","table salt","iron"]}],
+[2,"რამდენი საერთო ელექტრონული წყვილია N₂-ის მოლეკულაში?","How many shared electron pairs are in a molecule of N₂?",3,"სამმაგი ბმა.","A triple bond."],
+[2,"ნივთიერება მყარ მდგომარეობაში დენს არ ატარებს, ნალღობში კი ატარებს. რომელი მესერი აქვს?","A solid doesn't conduct electricity, but it does when molten. Which structure does it have?",{k:["იონური","მოლეკულური","ატომური","ლითონური"],e:["ionic","molecular","atomic","metallic"]},"ნალღობში იონები თავისუფლად მოძრაობს.","In the melt the ions can move."],
+[3,"რატომ დნება ყინული ადვილად, თუმცა O–H ბმა მტკიცეა?","Why does ice melt easily although the O–H bond is strong?",{k:["დნობისას მოლეკულებს შორის სუსტი ძალები ირღვევა","დნობისას O–H ბმა წყდება","ყინულს იონური მესერი აქვს","ყინულში თავისუფალი ელექტრონებია"],e:["melting breaks the weak forces between molecules","melting breaks the O–H bond","ice has an ionic structure","ice has free electrons"]}]]},
+{ka:["ჰიბრიდიზაცია და იზომერიის სახეები",`# ნახშირბადის ჰიბრიდიზაცია
+|სახე|ბმები|კუთხე|მაგალითი
+|sp³|მხოლოდ ერთმაგი|109.5°|მეთანი
+|sp²|ერთი ორმაგი|120°|ეთილენი, ბენზოლი
+|sp|სამმაგი|180°|აცეტილენი
+# იზომერიის სახეები
+- ჩონჩხის: ჯაჭვის ფორმა განსხვავდება (ბუტანი და 2-მეთილპროპანი).
+- მდებარეობის: ორმაგი ბმის ან ჯგუფის ადგილი (ბუტენ-1 და ბუტენ-2).
+- ცის-ტრანს: ჯგუფები ორმაგი ბმის ერთ ან სხვადასხვა მხარესაა.
+- კლასთაშორისი: ერთი ფორმულა, სხვადასხვა კლასი.
+|ფორმულა|იზომერული კლასები
+|CₙH₂ₙ|ალკენი და ციკლოალკანი
+|CₙH₂ₙ₋₂|ალკინი და ალკადიენი
+|CₙH₂ₙ₊₂O|სპირტი და ეთერი
+= ცის-ტრანს იზომერია მხოლოდ მაშინაა, როცა ორმაგი ბმის ორივე ნახშირბადთან ორი განსხვავებული ჯგუფია.
+? აქვს თუ არა ცის-ტრანს იზომერები ბუტენ-1-ს (CH₂=CH–CH₂–CH₃)?
+! არა: პირველ ნახშირბადთან ორი ერთნაირი H ატომია.`],
+en:["Hybridisation and types of isomers",`# Hybridisation of carbon
+|Type|Bonds|Angle|Example
+|sp³|only single|109.5°|methane
+|sp²|one double|120°|ethylene, benzene
+|sp|triple|180°|acetylene
+# Types of isomers
+- Chain: the shape of the chain differs (butane and 2-methylpropane).
+- Position: the place of the double bond or group (but-1-ene and but-2-ene).
+- Cis-trans: the groups are on the same side or on opposite sides of the double bond.
+- Between classes: one formula, different classes.
+|Formula|Isomeric classes
+|CₙH₂ₙ|alkene and cycloalkane
+|CₙH₂ₙ₋₂|alkyne and alkadiene
+|CₙH₂ₙ₊₂O|alcohol and ether
+= Cis-trans isomers exist only if each carbon of the double bond has two different groups.
+? Does but-1-ene (CH₂=CH–CH₂–CH₃) have cis-trans isomers?
+! No: the first carbon has two equal H atoms.`],
+tasks:[
+[1,"როგორი ჰიბრიდიზაცია აქვს ნახშირბადს აცეტილენში?","What is the hybridisation of carbon in acetylene?",["sp","sp²","sp³","sp³d"],"სამმაგი ბმა, კუთხე 180°.","A triple bond, the angle is 180°."],
+[1,"რომელ კლასს აქვს იგივე ზოგადი ფორმულა, რაც ალკენებს?","Which class has the same general formula as alkenes?",{k:["ციკლოალკანებს","ალკინებს","ალკანებს","არენებს"],e:["cycloalkanes","alkynes","alkanes","arenes"]},"CₙH₂ₙ.","CₙH₂ₙ."],
+[2,"რომელს აქვს ცის-ტრანს იზომერები?","Which one has cis-trans isomers?",{k:["ბუტენ-2-ს","ბუტენ-1-ს","პროპენს","ეთილენს"],e:["but-2-ene","but-1-ene","propene","ethylene"]},"ორმაგი ბმის ორივე ნახშირბადთან H და CH₃ დგას.","Each carbon of the double bond has H and CH₃."],
+[2,"რამდენი წყალბადის ატომია ციკლოპროპანის მოლეკულაში?","How many hydrogen atoms are in a molecule of cyclopropane?",6,"C₃H₆.","C₃H₆."],
+[3,"რომელია ეთანოლის C₂H₅OH იზომერი?","Which is an isomer of ethanol C₂H₅OH?",["CH₃–O–CH₃","CH₃CHO","CH₃OH","CH₃COOH"],"ორივე C₂H₆O-ა: სპირტი და ეთერი.","Both are C₂H₆O: an alcohol and an ether."]]},
+{ka:["მრავალატომიანი სპირტები, ფენოლი და ანილინი",`|ნაერთი|აგებულება|დაიმახსოვრეთ
+|ეთილენგლიკოლი|2 ჯგუფი –OH|ანტიფრიზი, შხამიანია
+|გლიცერინი|3 ჯგუფი –OH|კოსმეტიკა, ცხიმების ნაწილი
+|ფენოლი C₆H₅OH|–OH ბენზოლის რგოლთან|სუსტი მჟავა, შხამიანია
+|ანილინი C₆H₅NH₂|–NH₂ ბენზოლის რგოლთან|სუსტი ფუძე, საღებავების წარმოება
+# როგორ ამოვიცნოთ
+- მრავალატომიანი სპირტი: ახლად დალექილ Cu(OH)₂-თან მუქი ლურჯი ხსნარი.
+- ფენოლი და ანილინი: ბრომიან წყალთან თეთრი ნალექი.
+# ატომთა ურთიერთგავლენა
+- ბენზოლის რგოლი ფენოლში –OH-ის წყალბადს უფრო მოძრავს ხდის. ფენოლი NaOH-თან რეაგირებს, ეთანოლი კი პრაქტიკულად არა.
+- ანილინი ამიაკზე სუსტი ფუძეა, რადგან რგოლი აზოტის ელექტრონულ წყვილს თავისკენ ეწევა.
+= C₆H₅OH + NaOH → C₆H₅ONa + H₂O
+ანილინს ნიტრობენზოლის აღდგენით იღებენ.`],
+en:["Polyhydric alcohols, phenol and aniline",`|Compound|Structure|Remember
+|ethylene glycol|2 –OH groups|antifreeze, poisonous
+|glycerol|3 –OH groups|cosmetics, a part of fats
+|phenol C₆H₅OH|–OH on a benzene ring|weak acid, poisonous
+|aniline C₆H₅NH₂|–NH₂ on a benzene ring|weak base, used to make dyes
+# How to recognise them
+- A polyhydric alcohol: a deep blue solution with fresh Cu(OH)₂.
+- Phenol and aniline: a white solid with bromine water.
+# How atoms affect each other
+- In phenol the benzene ring makes the hydrogen of –OH more mobile. Phenol reacts with NaOH, ethanol practically doesn't.
+- Aniline is a weaker base than ammonia, because the ring pulls the electron pair of nitrogen.
+= C₆H₅OH + NaOH → C₆H₅ONa + H₂O
+Aniline is made by reducing nitrobenzene.`],
+tasks:[
+[1,"რამდენი –OH ჯგუფი აქვს ეთილენგლიკოლს?","How many –OH groups does ethylene glycol have?",2],
+[1,"რომელი ნივთიერება იძლევა ბრომიან წყალთან თეთრ ნალექს?","Which substance gives a white solid with bromine water?",{k:["ფენოლი","ეთანოლი","გლიცერინი","მეთანი"],e:["phenol","ethanol","glycerol","methane"]}],
+[2,"რომელი რეაგირებს NaOH-ის ხსნართან?","Which one reacts with a solution of NaOH?",{k:["ფენოლი","ეთანოლი","ეთილენი","ბენზოლი"],e:["phenol","ethanol","ethylene","benzene"]},"ფენოლს სუსტი მჟავური თვისება აქვს.","Phenol is a weak acid."],
+[2,"რით ამოვიცნობთ გლიცერინს?","How do we recognise glycerol?",{k:["Cu(OH)₂-ით: მუქი ლურჯი ხსნარი","იოდით: ლურჯი ფერი","AgNO₃-ით: თეთრი ნალექი","კირიანი წყლით: ამღვრევა"],e:["with Cu(OH)₂: a deep blue solution","with iodine: a blue colour","with AgNO₃: a white solid","with limewater: it turns cloudy"]}],
+[3,"დაალაგეთ ფუძე თვისების ზრდის მიხედვით: ანილინი, ამიაკი, მეთილამინი.","Put in order of growing base strength: aniline, ammonia, methylamine.",{k:["ანილინი, ამიაკი, მეთილამინი","ამიაკი, ანილინი, მეთილამინი","მეთილამინი, ამიაკი, ანილინი","ანილინი, მეთილამინი, ამიაკი"],e:["aniline, ammonia, methylamine","ammonia, aniline, methylamine","methylamine, ammonia, aniline","aniline, methylamine, ammonia"]},"მეთილის ჯგუფი აზოტს ელექტრონებს აწვდის, ბენზოლის რგოლი კი ართმევს.","The methyl group gives electrons to nitrogen, the benzene ring takes them."]]},
+{ka:["პოლიმერები და ცხიმები",`# ძირითადი ცნებები
+- მონომერი: საწყისი მცირე მოლეკულა. პოლიმერი: გრძელი ჯაჭვი.
+- პოლიმერიზაციის ხარისხი n: ჯაჭვში განმეორებული ნაწილების რაოდენობა.
+= n = M(პოლიმერი) / M(მონომერული ერთეული)
+? პოლიეთილენის M = 28 000. იპოვეთ n.
+! ეთილენის M = 28, n = 1000.
+|რეაქცია|რა გამოიყოფა|მაგალითი
+|პოლიმერიზაცია|არაფერი|პოლიეთილენი, პოლიპროპილენი, კაუჩუკი
+|პოლიკონდენსაცია|მცირე მოლეკულა, ხშირად წყალი|ცილა ამინომჟავებისგან
+აცეტატურ ბოჭკოს ცელულოზისგან იღებენ.
+# ცხიმები
+ცხიმი გლიცერინისა და უმაღლესი კარბონმჟავების ესტერია.
+- თხევადი ცხიმი (ზეთი) უჯერ მჟავებს შეიცავს, მყარი ძირითადად ნაჯერს.
+- ჰიდროგენიზაცია: თხევადი ცხიმი + H₂ → მყარი ცხიმი (მარგარინის წარმოება).
+- ტუტე ჰიდროლიზი: ცხიმი + NaOH → გლიცერინი + საპონი.`],
+en:["Polymers and fats",`# Basic ideas
+- Monomer: the small starting molecule. Polymer: a long chain.
+- Degree of polymerisation n: the number of repeating units in the chain.
+= n = M(polymer) / M(monomer unit)
+? Polyethylene has M = 28 000. Find n.
+! For ethylene M = 28, n = 1000.
+|Reaction|What is released|Example
+|polymerisation|nothing|polyethylene, polypropylene, rubber
+|polycondensation|a small molecule, often water|protein from amino acids
+Acetate fibre is made from cellulose.
+# Fats
+A fat is an ester of glycerol and higher carboxylic acids.
+- Liquid fats (oils) contain unsaturated acids, solid fats mainly saturated ones.
+- Hydrogenation: liquid fat + H₂ → solid fat (making margarine).
+- Hydrolysis with alkali: fat + NaOH → glycerol + soap.`],
+tasks:[
+[1,"რომელი ნივთიერებაა პოლიეთილენის მონომერი?","Which substance is the monomer of polyethylene?",{k:["ეთილენი","ეთანი","ეთანოლი","პროპილენი"],e:["ethylene","ethane","ethanol","propylene"]}],
+[1,"რა გამოიყოფა ჩვეულებრივ პოლიკონდენსაციისას?","What is usually released in polycondensation?",{k:["წყალი","წყალბადი","ჟანგბადი","არაფერი"],e:["water","hydrogen","oxygen","nothing"]}],
+[2,"პოლიპროპილენის M = 84 000, მონომერული ერთეულის M = 42. იპოვეთ n.","Polypropylene has M = 84 000, its monomer unit has M = 42. Find n.",2000,"84 000/42 = 2000.","84 000/42 = 2000."],
+[2,"როგორ იქცევა თხევადი ცხიმი მყარად?","How does a liquid fat become solid?",{k:["წყალბადის მიერთებით","წყლის დამატებით","ჟანგბადში წვით","ტუტესთან დუღილით"],e:["by adding hydrogen","by adding water","by burning in oxygen","by boiling with alkali"]},"უჯერი ბმები წყალბადს იერთებს.","The unsaturated bonds take hydrogen."],
+[3,"რომელი მიიღება პოლიკონდენსაციით?","Which one is made by polycondensation?",{k:["ცილა","პოლიეთილენი","პოლიპროპილენი","კაუჩუკი"],e:["protein","polyethylene","polypropylene","rubber"]},"ამინომჟავები პეპტიდურ ბმას წყლის გამოყოფით ქმნის.","Amino acids form peptide bonds and release water."]]}
+]);

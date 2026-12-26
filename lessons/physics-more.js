@@ -194,7 +194,7 @@ tasks:[
 [1,"2 ომი და 4 ომი მიმდევრობითაა, ძაბვა 12 ვ. რა ძაბვაა 4 ომზე?","2 Ω and 4 Ω are in series, the voltage is 12 V. What is the voltage on the 4 Ω resistor?",8,"I = 12/6 = 2 ა, U = 2 · 4 = 8 ვ.","I = 12/6 = 2 A, U = 2 · 4 = 8 V.","V"],
 [2,"12 ომი და 6 ომი პარალელურადაა, მათთან მიმდევრობით 5 ომი. იპოვეთ საერთო წინაღობა.","12 Ω and 6 Ω are in parallel, and 5 Ω is in series with them. Find the total resistance.",9,"12 · 6/18 = 4, 4 + 5 = 9 ომი.","12 · 6/18 = 4, 4 + 5 = 9 Ω.","Ω"],
 [2,"ელემენტის ემძ 12 ვ-ია, შიდა წინაღობა 0.5 ომი. იპოვეთ მოკლე ჩართვის დენი.","The EMF of a cell is 12 V, its internal resistance is 0.5 Ω. Find the short-circuit current.",24,"12/0.5 = 24 ა.","12/0.5 = 24 A.","A"],
-[2,"2 და 3 მკფ კონდენსატორები პარალელურადაა შეერთებული. იპოვეთ საერთო ტევადობა.","Capacitors of 2 and 3 µF are in parallel. Find the total capacitance.",5,"კონდენსატორებისთვის პარალელურად ვკრებთ: 2 + 3 = 5 მკფ.","For capacitors in parallel we add: 2 + 3 = 5 µF.","µF"],
+[2,"10 ვ ძაბვაზე 20 ომი წინაღობაა ჩართული. იპოვეთ სიმძლავრე.","A 20 Ω resistor is connected to 10 V. Find the power.",5,"U²/R = 100/20 = 5 ვტ.","U²/R = 100/20 = 5 W.","W"],
 [3,"ორი ერთნაირი წინაღობა მიმდევრობითი შეერთებიდან პარალელურზე გადართეს, ძაბვა იგივე დარჩა. რამდენჯერ გაიზარდა საერთო სიმძლავრე?","Two equal resistors were switched from series to parallel at the same voltage. How many times did the total power grow?",4,"2R-დან R/2-მდე წინაღობა 4-ჯერ შემცირდა, P = U²/R კი 4-ჯერ გაიზარდა.","The resistance fell 4 times, from 2R to R/2, so P = U²/R grew 4 times."]]},
 
 {ka:["ფიზიკის ამოცანის სრული ამოხსნა",`გამოცდის რთულ ამოცანებს ამოხსნა სჭირდება, არა მარტო პასუხი.
@@ -221,4 +221,101 @@ en:["A full solution of a physics problem",`The hard problems of the exam need a
 = Solving in letters means fewer mistakes, and the examiner can easily see your idea.`],
 write:{task:"დაწერეთ სრული ამოხსნა:\n\n2 კგ ყუთს ჰორიზონტალურ იატაკზე 14 ნ ჰორიზონტალური ძალით ექაჩებიან. ხახუნის კოეფიციენტია 0.3, ყუთი უძრაობიდან იძვრის. რა მანძილს გაივლის ის 3 წამში? g = 10 მ/წმ².",points:["ჩამოწერილია მოცემულობა: m, F, μ, t, v₀ = 0.","ნახაზზე ოთხი ძალაა: სიმძიმე, რეაქცია, წევა და ხახუნი.","ხახუნი: μmg = 0.3 · 2 · 10 = 6 ნ.","ნიუტონის II კანონი: a = (14 − 6)/2 = 4 მ/წმ².","მანძილი: s = at²/2 = 4 · 9/2 = 18 მ.","პასუხს ერთეული აქვს: 18 მ."]},
 writeEn:{task:"Write a full solution:\n\nA 2 kg box is pulled along a horizontal floor with a horizontal force of 14 N. The coefficient of friction is 0.3, the box starts from rest. How far does it move in 3 seconds? g = 10 m/s².",points:["The given values are listed: m, F, μ, t, v₀ = 0.","The drawing has four forces: gravity, reaction, pull and friction.","Friction: μmg = 0.3 · 2 · 10 = 6 N.","Newton's second law: a = (14 − 6)/2 = 4 m/s².","Distance: s = at²/2 = 4 · 9/2 = 18 m.","The answer has a unit: 18 m."]}}
+]);
+// Topics of the 2027 exam programme (naec.ge) that the lessons above did not cover.
+moreLessons("physics",[
+{ka:["მარტივი მექანიზმები და მ.ქ.კ.",`= მექანიკის ოქროს წესი: რამდენჯერაც ძალაში ვიგებთ, იმდენჯერ ვაგებთ მანძილში
+|მექანიზმი|რას გვაძლევს (ხახუნის გარეშე)
+|უძრავი ჭოჭონაქი|ძალის მიმართულებას ცვლის, ძალაში არ ვიგებთ
+|მოძრავი ჭოჭონაქი|ძალაში 2-ჯერ ვიგებთ, თოკს 2-ჯერ მეტად ვწევთ
+|დახრილი სიბრტყე|F = mg · h / l
+|ბერკეტი|F₁l₁ = F₂l₂
+# მარგი ქმედების კოეფიციენტი
+= η = სასარგებლო მუშაობა / სრული მუშაობა · 100%
+ხახუნის გამო მ.ქ.კ. ყოველთვის 100%-ზე ნაკლებია.
+? 200 ნ ტვირთი 2 მ-ზე ასწიეს, დახარჯეს 500 ჯ. იპოვეთ მ.ქ.კ.
+! სასარგებლო: 200 · 2 = 400 ჯ. 400/500 = 80%.`],
+en:["Simple machines and efficiency",`= The golden rule of mechanics: as many times as we gain in force, we lose in distance
+|Machine|What it gives (without friction)
+|fixed pulley|changes the direction of the force, no gain in force
+|movable pulley|2 times less force, 2 times more rope to pull
+|inclined plane|F = mg · h / l
+|lever|F₁l₁ = F₂l₂
+# Efficiency
+= η = useful work / total work · 100%
+Because of friction, the efficiency is always below 100%.
+? A load of 200 N was lifted 2 m, and 500 J was spent. Find the efficiency.
+! Useful work: 200 · 2 = 400 J. 400/500 = 80%.`],
+tasks:[
+[1,"რა ძალა სჭირდება 300 ნ ტვირთის აწევას ერთი მოძრავი ჭოჭონაქით ხახუნის გარეშე?","What force lifts a load of 300 N with one movable pulley without friction?",150,"300/2 = 150 ნ.","300/2 = 150 N.","N"],
+[1,"რას გვაძლევს უძრავი ჭოჭონაქი?","What does a fixed pulley give?",{k:["ცვლის ძალის მიმართულებას","ძალაში 2-ჯერ მოგებას","მუშაობაში მოგებას","მ.ქ.კ.-ს 100%-ზე მეტს"],e:["a change in the direction of the force","2 times less force","a gain in work","an efficiency above 100%"]}],
+[2,"სასარგებლო მუშაობაა 60 ჯ, სრული 80 ჯ. იპოვეთ მ.ქ.კ.","The useful work is 60 J, the total work is 80 J. Find the efficiency.",75,"60/80 = 75%.","60/80 = 75%.","%"],
+[2,"500 ნ ტვირთი 5 მ სიგრძისა და 1 მ სიმაღლის დახრილ სიბრტყეზე ააქვთ ხახუნის გარეშე. რა ძალაა საჭირო?","A load of 500 N is pulled up an inclined plane 5 m long and 1 m high without friction. What force is needed?",100,"500 · 1/5 = 100 ნ.","500 · 1/5 = 100 N.","N"],
+[3,"მოძრავი ჭოჭონაქით ტვირთი 3 მ-ზე ასწიეს. რამდენ მეტრ თოკს გამოსწევდნენ?","A load was lifted 3 m with a movable pulley. How many metres of rope were pulled?",6,"მანძილში 2-ჯერ ვაგებთ.","We lose 2 times in distance.","m"]]},
+{ka:["დნობა და დუღილი: გრაფიკის წაკითხვა",`# გათბობის გრაფიკი
+- დახრილი მონაკვეთი: ნივთიერება თბება, Q = cmΔT.
+- ჰორიზონტალური მონაკვეთი: დნება ან დუღს. ტემპერატურა არ იცვლება, სითბო კი გარდაქმნაზე იხარჯება.
+= დნობისას ტემპერატურა მუდმივია, მაგრამ შინაგანი ენერგია იზრდება.
+? 1 კგ ყინული 0 °C-ზეა. რა სითბო სჭირდება 10 °C წყლად გადაქცევას? λ = 330 კჯ/კგ, c = 4.2 კჯ/(კგ·°C).
+! დნობა: 330 კჯ. გათბობა: 4.2 · 10 = 42 კჯ. ჯამი: 372 კჯ.
+# დუღილი და წნევა
+წნევის ზრდისას დუღილის ტემპერატურა იზრდება. ამიტომ წნევიან ქვაბში საკვები სწრაფად იხარშება, მაღალ მთაში კი ნელა.
+# მოლეკულების მოძრაობა
+- დიფუზია: ნივთიერებების თავისთავადი შერევა. გათბობისას უფრო სწრაფია.
+- ბროუნის მოძრაობა: მცირე ნაწილაკის უწესრიგო მოძრაობა, რადგან მას მოლეკულები ეჯახება.
+= T = t + 273. აბსოლუტური ნული −273 °C-ია.`],
+en:["Melting and boiling: reading the graph",`# A heating graph
+- A sloping part: the substance gets warmer, Q = cmΔT.
+- A horizontal part: it melts or boils. The temperature doesn't change, the heat goes into the change of state.
+= During melting the temperature is constant, but the internal energy grows.
+? 1 kg of ice is at 0 °C. How much heat turns it into water at 10 °C? λ = 330 kJ/kg, c = 4.2 kJ/(kg·°C).
+! Melting: 330 kJ. Heating: 4.2 · 10 = 42 kJ. Total: 372 kJ.
+# Boiling and pressure
+When the pressure grows, the boiling point grows. So food cooks fast in a pressure cooker and slowly on a high mountain.
+# Motion of molecules
+- Diffusion: substances mix by themselves. It is faster when they are warm.
+- Brownian motion: a small particle moves randomly, because molecules hit it.
+= T = t + 273. Absolute zero is −273 °C.`],
+tasks:[
+[1,"რას ნიშნავს ჰორიზონტალური მონაკვეთი მყარი სხეულის გათბობის გრაფიკზე?","What does a horizontal part mean on the heating graph of a solid?",{k:["სხეული დნება","სხეული ცივდება","გამათბობელი გამორთეს","სხეული სწრაფად თბება"],e:["it is melting","it is cooling","the heater is off","it is warming fast"]},"დნობისას ტემპერატურა მუდმივია.","The temperature is constant during melting."],
+[1,"როგორ იცვლება დუღილის ტემპერატურა წნევის ზრდისას?","How does the boiling point change when the pressure grows?",{k:["იზრდება","მცირდება","არ იცვლება","ნულის ტოლი ხდება"],e:["it grows","it falls","it doesn't change","it becomes zero"]}],
+[2,"რამდენი კილოჯოულია საჭირო 2 კგ ყინულის დასადნობად 0 °C-ზე? λ = 330 კჯ/კგ.","How many kilojoules melt 2 kg of ice at 0 °C? λ = 330 kJ/kg.",660,"330 · 2 = 660 კჯ.","330 · 2 = 660 kJ.","kJ"],
+[2,"რამდენი კელვინია 27 °C?","How many kelvins is 27 °C?",300,"27 + 273 = 300.","27 + 273 = 300.","K"],
+[3,"1 კგ ყინული 0 °C-დან 20 °C წყლად აქციეს. რამდენი კილოჯოული დაიხარჯა? λ = 330 კჯ/კგ, c = 4.2 კჯ/(კგ·°C).","1 kg of ice at 0 °C was turned into water at 20 °C. How many kilojoules were used? λ = 330 kJ/kg, c = 4.2 kJ/(kg·°C).",414,"330 + 4.2 · 20 = 414 კჯ.","330 + 4.2 · 20 = 414 kJ.","kJ"]]},
+{ka:["ელექტრული ველი: ძალწირები და პოტენციალი",`# ძალწირები
+- დადებითი მუხტიდან გამოდის და უარყოფითზე მთავრდება.
+- სადაც ძალწირები ხშირია, ველი ძლიერია.
+- ძალწირები ერთმანეთს არ კვეთს.
+# სუპერპოზიციის პრინციპი
+რამდენიმე მუხტის ველები ვექტორულად იკრიბება.
+? ერთ წერტილში ორი მართობული ველია, 3 ნ/კ და 4 ნ/კ.
+! E = √(9 + 16) = 5 ნ/კ.
+# პოტენციალი
+= A = q(φ₁ − φ₂) = qU, ერთგვაროვან ველში U = Ed
+? 2 კ მუხტი 5 ვ პოტენციალთა სხვაობას გადის. იპოვეთ მუშაობა.
+! A = 2 · 5 = 10 ჯ.
+# დიელექტრიკი
+= დიელექტრიკული შეღწევადობა ε გვიჩვენებს, რამდენჯერ სუსტდება ველი ნივთიერებაში
+მუხტებს შორის ძალა ε-ჯერ მცირდება, კონდენსატორის ტევადობა კი ε-ჯერ იზრდება.`],
+en:["The electric field: field lines and potential",`# Field lines
+- They start at positive charges and end at negative ones.
+- Where the lines are close together, the field is strong.
+- Field lines never cross.
+# The principle of superposition
+The fields of several charges add up as vectors.
+? Two perpendicular fields act at one point, 3 N/C and 4 N/C.
+! E = √(9 + 16) = 5 N/C.
+# Potential
+= A = q(φ₁ − φ₂) = qU, in a uniform field U = Ed
+? A charge of 2 C passes a potential difference of 5 V. Find the work.
+! A = 2 · 5 = 10 J.
+# Dielectric
+= The permittivity ε shows how many times weaker the field is inside a substance
+The force between charges falls ε times, and the capacitance of a capacitor grows ε times.`],
+tasks:[
+[1,"საიდან საით არის მიმართული ელექტრული ველის ძალწირები?","Which way do electric field lines go?",{k:["დადებითი მუხტიდან უარყოფითისკენ","უარყოფითი მუხტიდან დადებითისკენ","ყოველთვის წრეზე","ქვევით, დედამიწისკენ"],e:["from positive to negative charges","from negative to positive charges","always in circles","down, towards the Earth"]}],
+[1,"3 კ მუხტი 4 ვ პოტენციალთა სხვაობას გადის. იპოვეთ ველის მუშაობა.","A charge of 3 C passes a potential difference of 4 V. Find the work of the field.",12,"A = qU = 12 ჯ.","A = qU = 12 J.","J"],
+[2,"ერთგვაროვან ველში U = 100 ვ, d = 0.02 მ. იპოვეთ დაძაბულობა.","In a uniform field U = 100 V, d = 0.02 m. Find the field strength.",5000,"E = U/d = 5000 ვ/მ, იგივე ნ/კ.","E = U/d = 5000 V/m, the same as N/C.","N/C"],
+[2,"მუხტები ჰაერიდან ნივთიერებაში გადაიტანეს, ε = 4. რამდენჯერ შემცირდა ძალა?","Charges were moved from air into a substance with ε = 4. How many times did the force fall?",4,"ძალა ε-ჯერ მცირდება.","The force falls ε times."],
+[3,"წერტილში ორი მართობული ველია: 6 ნ/კ და 8 ნ/კ. იპოვეთ ჯამური დაძაბულობა.","Two perpendicular fields act at a point: 6 N/C and 8 N/C. Find the total field strength.",10,"√(36 + 64) = 10.","√(36 + 64) = 10.","N/C"]]}
 ]);
