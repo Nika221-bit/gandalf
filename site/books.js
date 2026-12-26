@@ -188,7 +188,7 @@ gtsereteli:["გიორგი წერეთელი","Giorgi Tsereteli","18
 kazbegi:["ალექსანდრე ყაზბეგი","Alexander Kazbegi","1848–1893","c19",{prose:`ხევისბერი გოჩა > ხევის ბერი გოჩა
 ელისო
 ელგუჯა
-მოძღვარი
+მოძღვარი @ HASH43e8469a1c8ea190852d1e
 მამის მკვლელი`,other:`ნამწყემსარის მოგონებანი`}],
 davitashvili:["იოსებ დავითაშვილი","Ioseb Davitashvili","1850–1887","c19",{},"იოსებ დავითაშვილის ლექსები"],
 gabashvili:["ეკატერინე გაბაშვილი","Ekaterine Gabashvili","1851–1938","c19",{prose:`მაგდანას ლურჯა
@@ -201,7 +201,7 @@ gabashvili:["ეკატერინე გაბაშვილი","Ekaterine
 გამარჯვებული ნიკო
 მშიერაძის ოჯახი
 სურათი
-ბაიარახტარი
+ბაირახტარი > ბაიარახტარი
 ხატაური ჩემია!
 როგორ მიეგება სვიმონიკა ახალწელიწადს
 „სამშობლო ხევსურისამ“ რა ჰქმნა > ''სამშობლო ხევსურისამ'' რა ჰქმნა`}],
@@ -466,14 +466,14 @@ function lineEnds(s){
   }
   return out;
 }
-const TAIL=/^(წყაროები?|წყარო:.*|რესურსები ინტერნეტში|შენიშვნები|იხილეთ აგრეთვე|სქოლიო)$/, NOTE=/^პირვანდელი (ესკიზი|ვარიანტი) მოთხრობისა/;
+const TAIL=/^(წყაროები?|წყარო:.*|რესურსები ინტერნეტში|შენიშვნები|იხილეთ აგრეთვე|სქოლიო)$/, NOTE=/^(პირვანდელი (ესკიზი|ვარიანტი) მოთხრობისა|ეს ლექსი ვაჟამ თავის ცოლს)/;
 function blocks(root,verse){
   const doc=root.ownerDocument;
   root.querySelectorAll("table.poetry").forEach(t=>{const d=doc.createElement("div");d.append(...[...t.querySelectorAll("td")].flatMap(c=>[...c.childNodes]));t.replaceWith(d)});
   // The header box, menus, pictures and the notes of editors are left out: only the work itself stays.
   root.querySelectorAll('table,style,script,figure,img,.thumb,.mw-editsection,.reference,.references,.mw-references-wrap,.noprint,.toc,#toc,math,.mwe-math-element,a.new[title^="თარგი:"]').forEach(e=>e.remove());
   const out=[];let line="", bold=true, lines=[];
-  const endLine=()=>{const t=line.replace(/[\s\u00a0]+/g," ").trim();lines.push([t,!!t&&bold]);line="";bold=true};
+  const endLine=()=>{const t=line.replace(/[\u200b\u00ad\u2060]/g,"").replace(/[\s\u00a0]+/g," ").trim();lines.push([t,!!t&&bold&&!/\d{4}/.test(t)]);line="";bold=true};
   const endBlock=()=>{
     endLine();
     if(lines.every(l=>!l[0])){if(lines.length>1&&out.length&&out.at(-1)[0]!=="gap")out.push(["gap",""]);lines=[];return}
@@ -507,6 +507,7 @@ function blocks(root,verse){
     }
   };
   walk(root,false);endBlock();
+  while(out.length&&out.at(-1)[0]==="h")out.pop(); // a page number left at the end
   const end=out.findIndex(([k,t],i)=>i>2&&TAIL.test(t));
   const all=(end<0?out:out.slice(0,end)).filter(([,t])=>!NOTE.test(t));
   if(!verse)return all.filter(b=>b[0]!=="gap");
@@ -625,9 +626,17 @@ async function read(page){
   let parts;
   try{parts=await text(page,w.verse)}catch(e){if(mine===turn)trouble(render,wiki(page));return}
   if(mine!==turn)return;
+  const plain=t=>t.replace(/[^ა-ჰ]/g,"");
+  if(parts.length>1&&plain(parts[0][1])===plain(w.name))parts.shift(); // the title is above already
   if(!parts.length)return trouble(render,wiki(page));
+  // Long verses are cut into pieces that look like one, so that the site can remember the place more exactly.
+  parts=parts.flatMap(([k,t])=>{
+    const rows=t.split("\n");if(k!=="v"||rows.length<14)return [[k,t]];
+    const out=[];for(let i=0;i<rows.length;i+=8)out.push([i+8<rows.length?"part":"v",rows.slice(i,i+8).join("\n")]);
+    return out;
+  });
   const heads=parts.map(([k,t],i)=>k==="h"?[i,t]:0).filter(Boolean);
-  app.querySelector(".wait").outerHTML=`<article class="book" lang="ka">${parts.map(([k,t],i)=>k==="h"?`<h2 id="b${i}">${esc(t)}</h2>`:k==="v"?`<p class="verse" id="b${i}">${esc(t)}</p>`:`<p id="b${i}">${esc(t)}</p>`).join("")}</article>
+  app.querySelector(".wait").outerHTML=`<article class="book" lang="ka">${parts.map(([k,t],i)=>k==="h"?`<h2 id="b${i}">${esc(t)}</h2>`:k!=="p"?`<p class="verse${k==="part"?" part":""}" id="b${i}">${esc(t)}</p>`:`<p id="b${i}">${esc(t)}</p>`).join("")}</article>
   <div class="pager end"><button type="button" class="btn" id="done"></button></div>
   <p class="soft">${say("ტექსტი:","Text:")} <a href="${wiki(page)}" target="_blank" rel="noopener">${say("ქართული ვიკიწყარო","Georgian Wikisource")}</a>. ${say("ნაწარმოების საავტორო ვადა გასულია.","The copyright term of this work is over.")}</p>`;
   const book=app.querySelector(".book"), kids=book.children, m=marks[page];

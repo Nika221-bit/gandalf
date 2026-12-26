@@ -104,9 +104,17 @@ async function read(page){
   let parts;
   try{parts=await text(page,w.verse)}catch(e){if(mine===turn)trouble(render,wiki(page));return}
   if(mine!==turn)return;
+  const plain=t=>t.replace(/[^ა-ჰ]/g,"");
+  if(parts.length>1&&plain(parts[0][1])===plain(w.name))parts.shift(); // the title is above already
   if(!parts.length)return trouble(render,wiki(page));
+  // Long verses are cut into pieces that look like one, so that the site can remember the place more exactly.
+  parts=parts.flatMap(([k,t])=>{
+    const rows=t.split("\n");if(k!=="v"||rows.length<14)return [[k,t]];
+    const out=[];for(let i=0;i<rows.length;i+=8)out.push([i+8<rows.length?"part":"v",rows.slice(i,i+8).join("\n")]);
+    return out;
+  });
   const heads=parts.map(([k,t],i)=>k==="h"?[i,t]:0).filter(Boolean);
-  app.querySelector(".wait").outerHTML=`<article class="book" lang="ka">${parts.map(([k,t],i)=>k==="h"?`<h2 id="b${i}">${esc(t)}</h2>`:k==="v"?`<p class="verse" id="b${i}">${esc(t)}</p>`:`<p id="b${i}">${esc(t)}</p>`).join("")}</article>
+  app.querySelector(".wait").outerHTML=`<article class="book" lang="ka">${parts.map(([k,t],i)=>k==="h"?`<h2 id="b${i}">${esc(t)}</h2>`:k!=="p"?`<p class="verse${k==="part"?" part":""}" id="b${i}">${esc(t)}</p>`:`<p id="b${i}">${esc(t)}</p>`).join("")}</article>
   <div class="pager end"><button type="button" class="btn" id="done"></button></div>
   <p class="soft">${say("ტექსტი:","Text:")} <a href="${wiki(page)}" target="_blank" rel="noopener">${say("ქართული ვიკიწყარო","Georgian Wikisource")}</a>. ${say("ნაწარმოების საავტორო ვადა გასულია.","The copyright term of this work is over.")}</p>`;
   const book=app.querySelector(".book"), kids=book.children, m=marks[page];

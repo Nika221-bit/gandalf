@@ -1,6 +1,6 @@
 // Offline support. build.js writes this file to sw.js and fills in the list of files and its mark.
 // Pages come from the internet when there is one, so changes show at once. The big files have a mark in their address and never change.
-const CACHE="gandalf-6d5f09a91a", FILES=["/index.html","/tests.html","/lessons.html","/books.html","/app.html","/icons/icon.svg","/styles.css?v=b71c5a82d7","/site/base.js?v=7be6c4e0ca","/site/practice.js?v=235bcf503d","/site/exam.js?v=33a11b9077","/site/tests.js?v=d798667e32","/site/lessons.js?v=378ac79e9b","/site/books.js?v=401f283f9b","/site/app.js?v=e6b8a4e3c6"];
+const CACHE="gandalf-e768a84fee", FILES=["/index.html","/tests.html","/lessons.html","/books.html","/app.html","/icons/icon.svg","/styles.css?v=570d499f44","/site/base.js?v=7be6c4e0ca","/site/practice.js?v=22a9b284b4","/site/exam.js?v=33a11b9077","/site/tests.js?v=d798667e32","/site/lessons.js?v=378ac79e9b","/site/books.js?v=c1a30d942d","/site/app.js?v=e6b8a4e3c6"];
 const OUTSIDE=["https://cdn.jsdelivr.net","https://fonts.googleapis.com","https://fonts.gstatic.com"];
 addEventListener("install",e=>{skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
 addEventListener("activate",e=>e.waitUntil(caches.keys().then(all=>Promise.all(all.filter(k=>k.startsWith("gandalf-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>clients.claim())));

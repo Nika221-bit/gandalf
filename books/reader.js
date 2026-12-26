@@ -39,14 +39,14 @@ function lineEnds(s){
   }
   return out;
 }
-const TAIL=/^(წყაროები?|წყარო:.*|რესურსები ინტერნეტში|შენიშვნები|იხილეთ აგრეთვე|სქოლიო)$/, NOTE=/^პირვანდელი (ესკიზი|ვარიანტი) მოთხრობისა/;
+const TAIL=/^(წყაროები?|წყარო:.*|რესურსები ინტერნეტში|შენიშვნები|იხილეთ აგრეთვე|სქოლიო)$/, NOTE=/^(პირვანდელი (ესკიზი|ვარიანტი) მოთხრობისა|ეს ლექსი ვაჟამ თავის ცოლს)/;
 function blocks(root,verse){
   const doc=root.ownerDocument;
   root.querySelectorAll("table.poetry").forEach(t=>{const d=doc.createElement("div");d.append(...[...t.querySelectorAll("td")].flatMap(c=>[...c.childNodes]));t.replaceWith(d)});
   // The header box, menus, pictures and the notes of editors are left out: only the work itself stays.
   root.querySelectorAll('table,style,script,figure,img,.thumb,.mw-editsection,.reference,.references,.mw-references-wrap,.noprint,.toc,#toc,math,.mwe-math-element,a.new[title^="თარგი:"]').forEach(e=>e.remove());
   const out=[];let line="", bold=true, lines=[];
-  const endLine=()=>{const t=line.replace(/[\s\u00a0]+/g," ").trim();lines.push([t,!!t&&bold]);line="";bold=true};
+  const endLine=()=>{const t=line.replace(/[\u200b\u00ad\u2060]/g,"").replace(/[\s\u00a0]+/g," ").trim();lines.push([t,!!t&&bold&&!/\d{4}/.test(t)]);line="";bold=true};
   const endBlock=()=>{
     endLine();
     if(lines.every(l=>!l[0])){if(lines.length>1&&out.length&&out.at(-1)[0]!=="gap")out.push(["gap",""]);lines=[];return}
@@ -80,6 +80,7 @@ function blocks(root,verse){
     }
   };
   walk(root,false);endBlock();
+  while(out.length&&out.at(-1)[0]==="h")out.pop(); // a page number left at the end
   const end=out.findIndex(([k,t],i)=>i>2&&TAIL.test(t));
   const all=(end<0?out:out.slice(0,end)).filter(([,t])=>!NOTE.test(t));
   if(!verse)return all.filter(b=>b[0]!=="gap");

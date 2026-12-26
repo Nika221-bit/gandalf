@@ -1,10 +1,10 @@
 // Accounts and leaderboard (Supabase). app.js defines the shared helpers used here.
 const Account=(()=>{
 const S={
-en:{list:"Problems",lessons:"Lessons",tests:"Tests",login:"Log in",register:"Register",logout:"Log out",board:"Leaderboard",email:"Email",password:"Password (at least 8 characters)",name:"Username (3–20 Latin letters, digits or _)",
+en:{list:"Problems",lessons:"Lessons",tests:"Tests",books:"Books",login:"Log in",register:"Register",logout:"Log out",board:"Leaderboard",email:"Email",password:"Password (at least 8 characters)",name:"Username (3–20 Latin letters, digits or _)",
 have:"I have an account",none:"Create a new account",off:"Accounts are not connected yet. Add your Supabase values to config.js.",down:"Could not reach the server. Check your internet connection and try again.",
 taken:"That username may already be taken. Try another.",bad:"Wrong email or password.",mail:"Check your email to confirm the account, then log in.",hi:"You are logged in as",player:"Player",pts:"Points",solved:"Solved",empty:"No scores yet. Solve a question to take first place.",note:"Explanation questions are self-checked, so they give no points.",add:"Add a picture",change:"Change picture",remove:"Remove picture",pic:"Everyone can see your picture next to your comments and on the leaderboard.",badPic:"This file did not open. Choose a JPG or PNG picture.",noPic:"The picture was not saved. Check your internet connection and try again."},
-ka:{list:"ამოცანები",lessons:"გაკვეთილები",tests:"ტესტები",login:"შესვლა",register:"რეგისტრაცია",logout:"გასვლა",board:"რეიტინგი",email:"ელფოსტა",password:"პაროლი (მინიმუმ 8 სიმბოლო)",name:"მომხმარებლის სახელი (3–20 ლათინური ასო, ციფრი ან _)",
+ka:{list:"ამოცანები",lessons:"გაკვეთილები",tests:"ტესტები",books:"წიგნები",login:"შესვლა",register:"რეგისტრაცია",logout:"გასვლა",board:"რეიტინგი",email:"ელფოსტა",password:"პაროლი (მინიმუმ 8 სიმბოლო)",name:"მომხმარებლის სახელი (3–20 ლათინური ასო, ციფრი ან _)",
 have:"უკვე მაქვს ანგარიში",none:"ახალი ანგარიშის შექმნა",off:"ანგარიშები ჯერ არ არის დაკავშირებული. ჩაწერეთ Supabase-ის მონაცემები config.js ფაილში.",down:"სერვერთან დაკავშირება ვერ მოხერხდა. შეამოწმეთ ინტერნეტი და სცადეთ თავიდან.",
 taken:"ეს სახელი შესაძლოა დაკავებულია. სცადეთ სხვა.",bad:"ელფოსტა ან პაროლი არასწორია.",mail:"დაადასტურეთ ანგარიში ელფოსტიდან და შემდეგ შედით.",hi:"შესული ხართ როგორც",player:"მოთამაშე",pts:"ქულა",solved:"ამოხსნილი",empty:"ქულები ჯერ არ არის. ამოხსენით ამოცანა და დაიკავეთ პირველი ადგილი.",note:"ახსნის ტიპის ამოცანებს თავად ამოწმებთ, ამიტომ ქულას არ იძლევა.",add:"სურათის დამატება",change:"სურათის შეცვლა",remove:"სურათის წაშლა",pic:"თქვენს სურათს ყველა ხედავს კომენტარებსა და რეიტინგში.",badPic:"ფაილი ვერ გაიხსნა. აირჩიეთ JPG ან PNG სურათი.",noPic:"სურათი ვერ შეინახა. შეამოწმეთ ინტერნეტი და სცადეთ თავიდან."}};
 const w=k=>S[lang][k];
@@ -29,7 +29,7 @@ async function removePicture(id){
 function bar(){
   const link=(to,label,cls="")=>`<a href="#${to}"${cls?` class="${cls}"`:""}${location.hash==="#"+to||(to==="problems"&&current())?' aria-current="page"':""}>${label}</a>`;
   document.getElementById("score").textContent=`${points()} ${t("pts")}`;
-  document.getElementById("account").innerHTML=link("problems",w("list"))+`<a href="lessons.html">${w("lessons")}</a><a href="tests.html">${w("tests")}</a>`+link("leaderboard",w("board"))+`<span>${points()} ${t("pts")}</span>`+
+  document.getElementById("account").innerHTML=link("problems",w("list"))+`<a href="lessons.html">${w("lessons")}</a><a href="tests.html">${w("tests")}</a><a href="books.html">${w("books")}</a>`+link("leaderboard",w("board"))+`<span>${points()} ${t("pts")}</span>`+
     (user?link("login",face(name(),picture())+`<span class="who">${esc(name())}</span>`):link("login",w("login"))+link("register",w("register"),"join"));
 }
 async function setUser(next){
