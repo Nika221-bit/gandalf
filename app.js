@@ -60,7 +60,7 @@ function drawSheet(fresh){
   const cur=current();
   const sheet=document.getElementById("sheet");
   sheet.classList.toggle("panel",!!cur);sheet.classList.toggle("away",Account.isPage());
-  sheet.innerHTML=`${sheetTop(t("sheet"),t("close"))}<div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}, ${points()} ${t("pts")}</div>`+
+  sheet.innerHTML=`${sheetTop(t("sheet"),t("close"))}<div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}</div>`+
   SUBJECTS.map(sub=>{
     // Only the subject in use shows a bubble per question; the others show a bar.
     const all=PROBLEMS.filter(p=>p.subject===sub), done=all.filter(p=>status(p)==="solved").length, open=sub===(cur?cur.subject:filters.subject);

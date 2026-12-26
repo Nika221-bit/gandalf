@@ -3994,10 +3994,10 @@ const CONFIG = {
 // Accounts and leaderboard (Supabase). app.js defines the shared helpers used here.
 const Account=(()=>{
 const S={
-en:{list:"Problems",lessons:"Lessons",tests:"Tests",books:"Books",login:"Log in",register:"Register",logout:"Log out",board:"Leaderboard",email:"Email",password:"Password (at least 8 characters)",name:"Username (3–20 Latin letters, digits or _)",
+en:{list:"Problems",lessons:"Lessons",tests:"Tests",books:"Books",login:"Log in",register:"Register",logout:"Log out",profile:"Profile",place:"Place",guest:"Points you collect without an account stay in this browser and do not count on the leaderboard.",board:"Leaderboard",email:"Email",password:"Password (at least 8 characters)",name:"Username (3–20 Latin letters, digits or _)",
 have:"I have an account",none:"Create a new account",off:"Accounts are not connected yet. Add your Supabase values to config.js.",down:"Could not reach the server. Check your internet connection and try again.",
 taken:"That username may already be taken. Try another.",bad:"Wrong email or password.",mail:"Check your email to confirm the account, then log in.",hi:"You are logged in as",player:"Player",pts:"Points",solved:"Solved",empty:"No scores yet. Solve a question to take first place.",note:"Explanation questions are self-checked, so they give no points.",add:"Add a picture",change:"Change picture",remove:"Remove picture",pic:"Everyone can see your picture next to your comments and on the leaderboard.",badPic:"This file did not open. Choose a JPG or PNG picture.",noPic:"The picture was not saved. Check your internet connection and try again."},
-ka:{list:"ამოცანები",lessons:"გაკვეთილები",tests:"ტესტები",books:"წიგნები",login:"შესვლა",register:"რეგისტრაცია",logout:"გასვლა",board:"რეიტინგი",email:"ელფოსტა",password:"პაროლი (მინიმუმ 8 სიმბოლო)",name:"მომხმარებლის სახელი (3–20 ლათინური ასო, ციფრი ან _)",
+ka:{list:"ამოცანები",lessons:"გაკვეთილები",tests:"ტესტები",books:"წიგნები",login:"შესვლა",register:"რეგისტრაცია",logout:"გასვლა",profile:"პროფილი",place:"ადგილი",guest:"ანგარიშის გარეშე დაგროვილი ქულები ამ ბრაუზერში რჩება და რეიტინგში არ ითვლება.",board:"რეიტინგი",email:"ელფოსტა",password:"პაროლი (მინიმუმ 8 სიმბოლო)",name:"მომხმარებლის სახელი (3–20 ლათინური ასო, ციფრი ან _)",
 have:"უკვე მაქვს ანგარიში",none:"ახალი ანგარიშის შექმნა",off:"ანგარიშები ჯერ არ არის დაკავშირებული. ჩაწერეთ Supabase-ის მონაცემები config.js ფაილში.",down:"სერვერთან დაკავშირება ვერ მოხერხდა. შეამოწმეთ ინტერნეტი და სცადეთ თავიდან.",
 taken:"ეს სახელი შესაძლოა დაკავებულია. სცადეთ სხვა.",bad:"ელფოსტა ან პაროლი არასწორია.",mail:"დაადასტურეთ ანგარიში ელფოსტიდან და შემდეგ შედით.",hi:"შესული ხართ როგორც",player:"მოთამაშე",pts:"ქულა",solved:"ამოხსნილი",empty:"ქულები ჯერ არ არის. ამოხსენით ამოცანა და დაიკავეთ პირველი ადგილი.",note:"ახსნის ტიპის ამოცანებს თავად ამოწმებთ, ამიტომ ქულას არ იძლევა.",add:"სურათის დამატება",change:"სურათის შეცვლა",remove:"სურათის წაშლა",pic:"თქვენს სურათს ყველა ხედავს კომენტარებსა და რეიტინგში.",badPic:"ფაილი ვერ გაიხსნა. აირჩიეთ JPG ან PNG სურათი.",noPic:"სურათი ვერ შეინახა. შეამოწმეთ ინტერნეტი და სცადეთ თავიდან."}};
 const w=k=>S[lang][k];
@@ -4021,9 +4021,8 @@ async function removePicture(id){
 
 function bar(){
   const link=(to,label,cls="")=>`<a href="#${to}"${cls?` class="${cls}"`:""}${location.hash==="#"+to||(to==="problems"&&current())?' aria-current="page"':""}>${label}</a>`;
-  document.getElementById("score").textContent=`${points()} ${t("pts")}`;
-  document.getElementById("account").innerHTML=link("problems",w("list"))+`<a href="lessons.html">${w("lessons")}</a><a href="tests.html">${w("tests")}</a><a href="books.html">${w("books")}</a>`+link("leaderboard",w("board"))+`<span>${points()} ${t("pts")}</span>`+
-    (user?link("login",face(name(),picture())+`<span class="who">${esc(name())}</span>`):link("login",w("login"))+link("register",w("register"),"join"));
+  document.getElementById("account").innerHTML=link("problems",w("list"))+`<a href="lessons.html">${w("lessons")}</a><a href="tests.html">${w("tests")}</a><a href="books.html">${w("books")}</a>`+
+    (user?link("login",face(name(),picture())+`<span class="who">${esc(name())}</span>`):link("login",w("profile"))+link("register",w("register"),"join"));
 }
 async function setUser(next){
   if((next?.id)===(user?.id))return;
@@ -4042,12 +4041,16 @@ async function setUser(next){
   }
   render();
 }
+// The points, and the place among the players when there is one.
+const stats=()=>`<dl class="stats"><div><dt>${w("pts")}</dt><dd>${points()}</dd></div><div><dt>${w("solved")}</dt><dd>${PROBLEMS.filter(p=>p.type!=="essay"&&status(p)==="solved").length}</dd></div><div id="place" hidden><dt>${w("place")}</dt><dd></dd></div></dl>`;
+const ranking=()=>`<section class="ranking"><h2>${w("board")}</h2><p class="soft">${w("note")}</p><div id="board">${db?"…":`<p>${w("off")}</p>`}</div></section>`;
 function form(){
   if(user){
-    app.innerHTML=`<div class="card">${face(name(),picture(),"big")}<div><h1>${esc(name())}</h1><p class="soft">${w("hi")} ${esc(user.email)}</p><p class="statement">${points()} ${t("pts")}</p></div></div>
+    app.innerHTML=`<div class="card">${face(name(),picture(),"big")}<div><h1>${esc(name())}</h1><p class="soft">${w("hi")} ${esc(user.email)}</p></div></div>
+    ${stats()}
     ${me.off?"":`<p class="acts"><label class="btn" id="pick">${w(me.avatar?"change":"add")}<input type="file" class="hide" accept="image/jpeg,image/png,image/webp"></label>${me.avatar?`<button type="button" class="link" id="nopic">${w("remove")}</button>`:""}</p>
     <p class="soft">${w("pic")}</p><p class="soft" id="picmsg" role="status"></p>`}
-    <button type="button" class="btn" id="out">${w("logout")}</button>${me.admin?'<section id="mod"></section>':""}`;
+    <button type="button" class="btn" id="out">${w("logout")}</button>${ranking()}${me.admin?'<section id="mod"></section>':""}`;
     const say=k=>{const m=document.getElementById("picmsg");if(m)m.textContent=k?w(k):""}, pick=document.querySelector("#pick input");
     const done=v=>{me.avatar=v;bar();if(location.hash==="#login")form()};
     if(pick)pick.onchange=async()=>{
@@ -4064,10 +4067,11 @@ function form(){
     if(no)no.onclick=async()=>{no.disabled=true;const {error}=await removePicture(user.id);if(error){no.disabled=false;say("noPic")}else done(null)};
     if(me.admin)Comments.moderate(document.getElementById("mod"));
     document.getElementById("out").onclick=async()=>{await db.auth.signOut();location.hash="problems"};
+    board();
     return;
   }
   const reg=location.hash==="#register", mode=reg?"register":"login";
-  app.innerHTML=`<h1>${w(mode)}</h1>${db?"":`<p class="bad">${w("off")}</p>`}
+  app.innerHTML=`${reg?`<h1>${w(mode)}</h1>`:`<h1>${w("profile")}</h1>${stats()}<p class="soft">${w("guest")}</p><h2>${w(mode)}</h2>`}${db?"":`<p class="bad">${w("off")}</p>`}
   <form id="auth">
    ${reg?`<label>${w("name")}<input name="username" required pattern="[A-Za-z0-9_]{3,20}" autocomplete="username"></label>`:""}
    <label>${w("email")}<input name="email" type="email" required autocomplete="email"></label>
@@ -4075,7 +4079,8 @@ function form(){
    <button class="btn"${db?"":" disabled"}>${w(mode)}</button>
   </form>
   <p class="result" id="msg" role="status"></p>
-  <a id="swap" href="#${reg?"login":"register"}">${w(reg?"have":"none")}</a>`;
+  <a id="swap" href="#${reg?"login":"register"}">${w(reg?"have":"none")}</a>${reg?"":ranking()}`;
+  if(!reg)board();
   document.getElementById("auth").onsubmit=async e=>{
     e.preventDefault();
     if(!db)return;
@@ -4093,11 +4098,11 @@ function form(){
   };
 }
 async function board(){
-  app.innerHTML=`<h1>${w("board")}</h1><p class="soft">${w("note")}</p><div id="board">${db?"…":`<p>${w("off")}</p>`}</div>`;
   if(!db)return;
-  const {data,error}=await db.rpc("leaderboard");
-  const box=document.getElementById("board");
-  if(!box)return;
+  const box=document.getElementById("board"), {data,error}=await db.rpc("leaderboard");
+  if(!box.isConnected)return;
+  const at=error||!user?-1:data.findIndex(r=>r.username===user.user_metadata?.username), place=document.getElementById("place");
+  if(at>=0){place.hidden=false;place.querySelector("dd").textContent=at+1}
   box.innerHTML=error?`<p class="bad">${w("down")}</p>`:!data.length?`<p>${w("empty")}</p>`:
     `<table><thead><tr><th>#</th><th>${w("player")}</th><th>${w("solved")}</th><th>${w("pts")}</th></tr></thead><tbody>${data.map((r,i)=>`<tr${r.username===user?.user_metadata?.username?' class="me"':""}><td>${i+1}</td><td><span class="player">${face(r.username,r.picture)}${esc(r.username)}</span></td><td>${r.solved}</td><td>${r.points}</td></tr>`).join("")}</tbody></table>`;
 }
@@ -4108,10 +4113,11 @@ return{
   call:async(fn,args)=>{try{return await db.rpc(fn,args)}catch(error){return{error}}},
   // Remembers the problem from which somebody went to log in.
   from(url){if(["#login","#register"].includes(location.hash)){const id=url.split("#")[1];if(PROBLEMS.some(p=>p.id===id))back=id}else back=null},
-  isPage:()=>["#login","#register","#leaderboard"].includes(location.hash),
+  isPage:()=>["#login","#register"].includes(location.hash),
   get loggedIn(){return !!user},
   // Returns true when this address belongs to an account page.
-  page(){if(location.hash==="#login"||location.hash==="#register"){form();return true}if(location.hash==="#leaderboard"){board();return true}return false},
+  page(){if(location.hash==="#leaderboard")history.replaceState(null,"","#login"); // the old address of the leaderboard
+    if(location.hash==="#login"||location.hash==="#register"){form();return true}return false},
   async check(id,answer){
     const {data,error}=await db.rpc("submit_answer",{p_id:id,p_answer:String(answer)});
     if(error)throw new Error(w("down"));
@@ -4262,7 +4268,7 @@ function drawSheet(fresh){
   const cur=current();
   const sheet=document.getElementById("sheet");
   sheet.classList.toggle("panel",!!cur);sheet.classList.toggle("away",Account.isPage());
-  sheet.innerHTML=`${sheetTop(t("sheet"),t("close"))}<div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}, ${points()} ${t("pts")}</div>`+
+  sheet.innerHTML=`${sheetTop(t("sheet"),t("close"))}<div class="soft">${PROBLEMS.filter(p=>status(p)==="solved").length} / ${PROBLEMS.length} ${t("of")}</div>`+
   SUBJECTS.map(sub=>{
     // Only the subject in use shows a bubble per question; the others show a bar.
     const all=PROBLEMS.filter(p=>p.subject===sub), done=all.filter(p=>status(p)==="solved").length, open=sub===(cur?cur.subject:filters.subject);
