@@ -10,8 +10,9 @@ const FILES={
   exam:["questions/georgian","questions/exam","questions/exam-en","school"],
   tests:["tests"],
   app:["common","download"],
-  lessons:["lessons/add",...lessons.map(s=>"lessons/"+s),...five.map(s=>`lessons/${s}-en`),"lessons/more",...lessons.map(s=>`lessons/${s}-more`),"lessons"]};
-const PAGES={index:["base","SUPABASE","practice"],tests:["base","exam","tests"],lessons:["base","exam","lessons"],app:["app"]};
+  lessons:["lessons/add",...lessons.map(s=>"lessons/"+s),...five.map(s=>`lessons/${s}-en`),"lessons/more",...lessons.map(s=>`lessons/${s}-more`),"lessons"],
+  books:["common","books/list","books/reader","books"]};
+const PAGES={index:["base","SUPABASE","practice"],tests:["base","exam","tests"],lessons:["base","exam","lessons"],books:["books"],app:["app"]};
 const SUPABASE='<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>';
 // The mark after "?v=" changes with the content, so browsers can keep a file until it really changes (see vercel.json).
 const mark=text=>crypto.createHash("sha256").update(text).digest("hex").slice(0,10);

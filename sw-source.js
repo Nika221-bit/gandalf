@@ -4,8 +4,8 @@ const CACHE="gandalf-MARK", FILES=[/*FILES*/];
 const OUTSIDE=["https://cdn.jsdelivr.net","https://fonts.googleapis.com","https://fonts.gstatic.com"];
 addEventListener("install",e=>{skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)))});
 addEventListener("activate",e=>e.waitUntil(caches.keys().then(all=>Promise.all(all.filter(k=>k.startsWith("gandalf-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>clients.claim())));
-async function fresh(request,name){ // internet first, the copy if that fails
-  const cache=await caches.open(CACHE);
+async function fresh(request,name,box=CACHE){ // internet first, the copy if that fails
+  const cache=await caches.open(box);
   try{const r=await fetch(request);if(r.ok||r.type==="opaque")cache.put(name,r.clone());return r}
   catch(err){const r=await cache.match(name);if(r)return r;throw err}
 }
@@ -17,6 +17,7 @@ addEventListener("fetch",e=>{
     if(u.pathname.startsWith("/site/")||u.pathname==="/styles.css"||u.pathname.startsWith("/icons/"))e.respondWith(caches.match(r).then(hit=>hit||fetch(r)));
     return;
   }
-  if(u.origin==="https://fonts.gstatic.com")e.respondWith(caches.match(r).then(hit=>hit||fresh(r,r)));
+  if(u.origin==="https://ka.wikisource.org")e.respondWith(fresh(r,r,"books")); // an opened book can be read again without internet, also after an update of the site
+  else if(u.origin==="https://fonts.gstatic.com")e.respondWith(caches.match(r).then(hit=>hit||fresh(r,r)));
   else if(OUTSIDE.includes(u.origin))e.respondWith(fresh(r,r));
 });
