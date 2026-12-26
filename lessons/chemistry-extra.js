@@ -519,7 +519,7 @@ Cl₂ + 2NaOH → NaCl + NaClO + H₂O: chlorine goes from 0 both to −1 and to
 |განზავებული|ZnSO₄ + H₂|არ რეაგირებს
 |კონცენტრირებული|ZnSO₄, წყალბადის ნაცვლად გოგირდის ნაერთი|CuSO₄ + SO₂ + H₂O
 Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O. აქ დამჟანგველი გოგირდია და არა H⁺.
-= გოგირდი ნავთში და კანზე უსაფრთხოა, SO₂ და H₂S კი საშიშია ჩასუნთქვისას.`,
+= მყარი გოგირდი თითქმის უვნებელია, SO₂ და H₂S კი საშიშია ჩასუნთქვისას.`,
 `# Hydrogen halides
 |Acid|Strength
 |HF|weak, eats glass

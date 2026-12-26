@@ -8328,7 +8328,7 @@ Cl₂ + 2NaOH → NaCl + NaClO + H₂O: chlorine goes from 0 both to −1 and to
 |განზავებული|ZnSO₄ + H₂|არ რეაგირებს
 |კონცენტრირებული|ZnSO₄, წყალბადის ნაცვლად გოგირდის ნაერთი|CuSO₄ + SO₂ + H₂O
 Cu + 2H₂SO₄ → CuSO₄ + SO₂ + 2H₂O. აქ დამჟანგველი გოგირდია და არა H⁺.
-= გოგირდი ნავთში და კანზე უსაფრთხოა, SO₂ და H₂S კი საშიშია ჩასუნთქვისას.`,
+= მყარი გოგირდი თითქმის უვნებელია, SO₂ და H₂S კი საშიშია ჩასუნთქვისას.`,
 `# Hydrogen halides
 |Acid|Strength
 |HF|weak, eats glass
@@ -8762,6 +8762,2216 @@ A soap ion has two ends: one likes water, the other likes fat. The fatty ends go
 ? Three amino acids joined together. How many molecules of water were released?
 ! 2: there is always one bond less than monomers.
 = Oil decolourises bromine water, because it has unsaturated acids; a solid fat hardly does.`]
+});
+// lessons/history-extra.js
+longerLessons("history",{
+1:[`# აღმოსავლეთი უფრო ახლოს
+პირველი სახელმწიფოები დიდ მდინარეებთან გაჩნდა: ნილოსი, ტიგროსი და ევფრატი, ინდი, ხუანხე. სარწყავი არხების აშენებას ერთობლივი შრომა და მართვა სჭირდებოდა, ამან კი სახელმწიფოს შექმნას შეუწყო ხელი.
+- ხამურაბის კანონები (ძვ. წ. XVIII საუკუნე) ერთ-ერთი უძველესი წერილობითი კანონებია. ცნობილი პრინციპია „თვალი თვალისა წილ“, მაგრამ სასჯელი ადამიანის სოციალურ მდგომარეობაზეც იყო დამოკიდებული.
+- ეგვიპტური იეროგლიფები 1822 წელს ჟან-ფრანსუა შამპოლიონმა გაშიფრა როზეტის ქვის დახმარებით.
+- ფინიკიელებმა ანბანი შექმნეს. მისგან წარმოიშვა ბერძნული, ბერძნულიდან კი ლათინური.
+# ათენი და სპარტა
+|ათენი|სპარტა
+|დემოკრატია, სახალხო კრება|ორი მეფე და უხუცესთა საბჭო
+|ვაჭრობა, ხელოვნება, ფილოსოფია|სამხედრო აღზრდა 7 წლიდან
+|ძლიერი ფლოტი|ძლიერი ქვეითი ჯარი
+ათენის დემოკრატიაში ქალები, მონები და უცხოელები არ მონაწილეობდნენ. კლისთენემ ძვ. წ. 508 წელს რეფორმები გაატარა, პერიკლეს დროს კი ათენი აყვავდა. პელოპონესის ომში (ძვ. წ. 431–404) სპარტამ გაიმარჯვა.
+# ელინიზმი
+ალექსანდრეს შემდეგ მისი იმპერია სარდლებმა გაინაწილეს. ბერძნული და აღმოსავლური კულტურა შეერია ერთმანეთს. ცენტრი იყო ალექსანდრია თავისი ბიბლიოთეკით.
+# რომის სამი პერიოდი
+- სამეფო: ძვ. წ. 753–509.
+- რესპუბლიკა: ძვ. წ. 509–27. ორი კონსული ერთი წლით, სენატი, სახალხო კრება.
+- იმპერია: ძვ. წ. 27-დან. დასავლეთი 476 წელს დაეცა, აღმოსავლეთი (ბიზანტია) 1453 წლამდე არსებობდა.
+? რატომ დასუსტდა რომის რესპუბლიკა?
+! დაპყრობებმა სიმდიდრე ცოტას ხელში მოაქცია, წვრილი გლეხები გაღარიბდნენ. ჯარი სარდლის ერთგული გახდა და არა სენატის, ამიტომ სამოქალაქო ომები დაიწყო.
+= ძველი წელთაღრიცხვით რიცხვი რაც მეტია, მით ადრეა: 776 უფრო ადრეა, ვიდრე 490.`,
+`# A closer look at the East
+The first states appeared near great rivers: the Nile, the Tigris and Euphrates, the Indus, the Yellow River. Building irrigation canals needed common work and leadership, and this helped states to form.
+- The laws of Hammurabi (18th century BC) are among the oldest written laws. A famous principle is “an eye for an eye”, but the punishment also depended on a person's social position.
+- Jean-François Champollion read the Egyptian hieroglyphs in 1822 with the help of the Rosetta Stone.
+- The Phoenicians created an alphabet. The Greek alphabet came from it, and the Latin one from the Greek.
+# Athens and Sparta
+|Athens|Sparta
+|democracy, the people's assembly|two kings and a council of elders
+|trade, art, philosophy|military training from the age of 7
+|a strong fleet|a strong infantry
+Women, slaves and foreigners did not take part in Athenian democracy. Cleisthenes carried out reforms in 508 BC, and Athens flourished in the time of Pericles. Sparta won the Peloponnesian War (431–404 BC).
+# Hellenism
+After Alexander his generals divided the empire. Greek and Eastern culture mixed. One centre was Alexandria with its library.
+# Three periods of Rome
+- The kingdom: 753–509 BC.
+- The republic: 509–27 BC. Two consuls for one year, the senate, the people's assembly.
+- The empire: from 27 BC. The West fell in 476, the East (Byzantium) lasted until 1453.
+? Why did the Roman Republic become weak?
+! Conquests put wealth into the hands of a few, and small farmers became poor. The army became loyal to its general, not to the senate, so civil wars began.
+= In years BC, the larger the number, the earlier the event: 776 is earlier than 490.`],
+2:[`# ფეოდალიზმი
+მეფე მიწას აძლევდა დიდ ფეოდალს, ის კი ჯარით ემსახურებოდა. მიწის მიმცემს სენიორი ერქვა, მიმღებს ვასალი, მიწას კი ფეოდი. გლეხი ფეოდალის მიწაზე მუშაობდა და გადასახადს იხდიდა.
+|წოდება|საქმე
+|სამღვდელოება|„ვინც ლოცულობს“
+|რაინდები|„ვინც იბრძვის“
+|გლეხები|„ვინც მუშაობს“
+# ქალაქები და უნივერსიტეტები
+XI საუკუნიდან ვაჭრობა გაცოცხლდა და ქალაქები გაიზარდა. ხელოსნები საამქროებში ერთიანდებოდნენ. გაჩნდა უნივერსიტეტები: ბოლონია, პარიზი, ოქსფორდი.
+# შავი ჭირი
+1347–1351 წლებში ეპიდემიამ ევროპის მოსახლეობის დაახლოებით მესამედი იმსხვერპლა. მუშახელი გაძვირდა და ბევრგან ბატონყმობა შესუსტდა.
+# ბიზანტია
+იუსტინიანე I-მა რომის სამართალი ერთ კრებულში მოაქცია („კორპუს იურის კივილის“). ბიზანტიამ შეინახა ბერძნული ცოდნა და გაავრცელა მართლმადიდებლობა.
+# დიდი ქარტია
+1215 წელს ინგლისის მეფე ჯონი იძულებული გახდა, ეღიარებინა, რომ მეფეც კანონს ემორჩილება და თავისუფალ ადამიანს უსამართლოდ ვერ დააპატიმრებენ. 1265 წელს პარლამენტის წინამორბედი კრება შეიკრიბა.
+# ისლამი
+მუჰამედი 622 წელს მექიდან მედინაში გადავიდა. ისლამის ხუთი საყრდენია: რწმენის აღიარება, ლოცვა, მოწყალება, მარხვა და მექაში მოლოცვა. სუნიტებად და შიიტებად გაყოფა მუჰამედის მემკვიდრის საკითხმა გამოიწვია.
+? რატომ არის 1453 წელი მნიშვნელოვანი?
+! ბიზანტია დაეცა, ოსმალეთი აღმოსავლეთის გზების ბატონ-პატრონი გახდა. ევროპელებმა ახალი საზღვაო გზების ძებნა დაიწყეს, ბერძენი სწავლულები კი იტალიაში გადავიდნენ და რენესანსს შეუწყვეს ხელი.`,
+`# Feudalism
+A king gave land to a great lord, and the lord served him with soldiers. The one who gave land was the lord, the one who received it was the vassal, and the land was a fief. Peasants worked on the lord's land and paid taxes.
+|Estate|Its task
+|clergy|“those who pray”
+|knights|“those who fight”
+|peasants|“those who work”
+# Towns and universities
+From the 11th century trade came back to life and towns grew. Craftsmen joined together in guilds. Universities appeared: Bologna, Paris, Oxford.
+# The Black Death
+In 1347–1351 the epidemic killed about a third of the people of Europe. Workers became more expensive, and in many places serfdom became weaker.
+# Byzantium
+Justinian I put Roman law into one collection (“Corpus Juris Civilis”). Byzantium kept Greek knowledge and spread Orthodox Christianity.
+# Magna Carta
+In 1215 King John of England had to accept that the king too is under the law, and that a free man cannot be imprisoned unlawfully. In 1265 an assembly met that was a forerunner of parliament.
+# Islam
+In 622 Muhammad moved from Mecca to Medina. The five pillars of Islam are the declaration of faith, prayer, charity, fasting and the pilgrimage to Mecca. The split into Sunni and Shia came from the question of who should follow Muhammad.
+? Why is the year 1453 important?
+! Byzantium fell, and the Ottomans controlled the roads to the East. Europeans began to look for new sea routes, and Greek scholars moved to Italy and helped the Renaissance.`],
+3:[`# რენესანსი
+XIV–XVI საუკუნეებში იტალიაში ინტერესი გაჩნდა ანტიკური კულტურისა და ადამიანის მიმართ. ამ ხედვას ჰუმანიზმი ჰქვია.
+|ვინ|რა
+|ლეონარდო და ვინჩი|„ჯოკონდა“, „საიდუმლო სერობა“
+|მიქელანჯელო|„დავითი“, სიქსტის კაპელის ჭერი
+|რაფაელი|„ათენის სკოლა“
+|გუტენბერგი|საბეჭდი დაზგა, დაახლოებით 1450
+წიგნის ბეჭდვამ იდეები სწრაფად გაავრცელა და რეფორმაციასაც დაეხმარა.
+# აღმოჩენების შედეგები
+- ამერიკიდან ევროპაში მოვიდა კარტოფილი, სიმინდი, პომიდორი; ევროპიდან ამერიკაში ცხენი და ხორბალი.
+- ევროპულმა დაავადებებმა ადგილობრივი მოსახლეობის უდიდესი ნაწილი იმსხვერპლა.
+- დაიწყო აფრიკელი მონებით ვაჭრობა ატლანტის ოკეანეზე.
+# რა უნდოდა ლუთერს
+ლუთერი ინდულგენციების გაყიდვას აკრიტიკებდა. მისი აზრით, ადამიანს რწმენა იხსნის და ბიბლია ყველასთვის გასაგებ ენაზე უნდა იყოს. კალვინიზმი შვეიცარიიდან გავრცელდა. კათოლიკურმა ეკლესიამ ტრიდენტის კრებით (1545–1563) უპასუხა.
+# ინგლისის რევოლუცია
+მეფე ჩარლზ I პარლამენტის გარეშე მართავდა. სამოქალაქო ომი 1642 წელს დაიწყო. 1688–1689 წლების „დიდებული რევოლუციის“ შემდეგ „უფლებათა ბილმა“ მეფის ძალაუფლება შეზღუდა.
+# საფრანგეთის რევოლუციის ეტაპები
+|წელი|მოვლენა
+|1789|ბასტილია, ადამიანისა და მოქალაქის უფლებათა დეკლარაცია
+|1792|რესპუბლიკა
+|1793|ლუი XVI-ის სიკვდილით დასჯა, იაკობინელთა ტერორი
+|1794|რობესპიერის დამხობა
+|1799|ნაპოლეონის გადატრიალება
+? რა იყო რევოლუციის მიზეზები საფრანგეთში?
+! ცარიელი ხაზინა, მძიმე გადასახადები მესამე წოდებაზე, ცუდი მოსავალი და განმანათლებლობის იდეები.`,
+`# The Renaissance
+In the 14th–16th centuries people in Italy became interested in ancient culture and in the human being. This view is called humanism.
+|Who|What
+|Leonardo da Vinci|“Mona Lisa”, “The Last Supper”
+|Michelangelo|“David”, the ceiling of the Sistine Chapel
+|Raphael|“The School of Athens”
+|Gutenberg|the printing press, about 1450
+Printing spread ideas quickly and helped the Reformation too.
+# Results of the discoveries
+- Potatoes, maize and tomatoes came from America to Europe; horses and wheat went from Europe to America.
+- European diseases killed most of the native people.
+- The trade in African slaves across the Atlantic began.
+# What Luther wanted
+Luther criticised the sale of indulgences. He thought that faith saves a person and that everyone should have the Bible in a language they understand. Calvinism spread from Switzerland. The Catholic Church answered with the Council of Trent (1545–1563).
+# The English Revolution
+King Charles I ruled without parliament. The civil war began in 1642. After the “Glorious Revolution” of 1688–1689 the Bill of Rights limited the power of the king.
+# Stages of the French Revolution
+|Year|Event
+|1789|the Bastille, the Declaration of the Rights of Man and of the Citizen
+|1792|the republic
+|1793|execution of Louis XVI, the Jacobin terror
+|1794|the fall of Robespierre
+|1799|Napoleon's coup
+? What were the causes of the revolution in France?
+! An empty treasury, heavy taxes on the third estate, bad harvests and the ideas of the Enlightenment.`],
+4:[`# რა შეცვალა ნაპოლეონმა
+- 1804 წლის სამოქალაქო კოდექსმა ყველა მამაკაცი კანონის წინაშე გაათანაბრა, დაიცვა საკუთრება და ბევრი ქვეყნის კანონებს დაედო საფუძვლად.
+- 1812 წელს რუსეთში მისი ჯარის უდიდესი ნაწილი დაიღუპა: უკანდახევა, სიცივე, შიმშილი.
+- ვენის კონგრესმა ძველი დინასტიები აღადგინა და ძალთა წონასწორობა დაამყარა. მთავარი ფიგურა ავსტრიის მინისტრი მეტერნიხი იყო.
+# ინდუსტრიული რევოლუცია
+XVIII საუკუნის ბოლოს ინგლისში დაიწყო. ჯეიმს უოტმა ორთქლის მანქანა გააუმჯობესა, გაჩნდა ქარხნები და რკინიგზა.
+|შედეგი|მაგალითი
+|ქალაქების ზრდა|მანჩესტერი, ლონდონი
+|ახალი კლასები|მუშები და მეწარმეები
+|მძიმე შრომა|ბავშვების მუშაობა, 12–14 საათიანი დღე
+|ახალი იდეები|ლიბერალიზმი, სოციალიზმი, პროფკავშირები
+# 1848: „ხალხთა გაზაფხული“
+რევოლუციები მოხდა საფრანგეთში, გერმანიის ქვეყნებში, ავსტრიასა და იტალიაში. ითხოვდნენ კონსტიტუციას და ეროვნულ ერთობას. უმეტესობა დამარცხდა, მაგრამ იდეები დარჩა.
+# ბისმარკის სამი ომი
+1864 დანიასთან, 1866 ავსტრიასთან, 1870–1871 საფრანგეთთან. იმპერია ვერსალში გამოცხადდა. საფრანგეთმა ელზასი და ლოთარინგია დაკარგა, რაც შემდეგ პირველი მსოფლიო ომის ერთ-ერთი მიზეზი გახდა.
+# კოლონიალიზმი
+1884–1885 წლების ბერლინის კონფერენციაზე ევროპელებმა აფრიკის დანაწილების წესები შეათანხმეს. ინდოეთი 1858 წლიდან ბრიტანეთის გვირგვინის მფლობელობაში იყო. იაპონიამ მეიძის რეფორმებით (1868-დან) სწრაფი მოდერნიზაცია მოახდინა.
+? რით განსხვავდება იტალიისა და გერმანიის გაერთიანება?
+! იტალიაში დიდი როლი ითამაშა სახალხო მოძრაობამ და გარიბალდიმ, გერმანიაში კი ყველაფერს ზემოდან, პრუსიის ჯარითა და დიპლომატიით, ბისმარკი მართავდა.`,
+`# What Napoleon changed
+- The Civil Code of 1804 made all men equal before the law, protected property and became the basis for the laws of many countries.
+- In 1812 most of his army died in Russia: the retreat, the cold, hunger.
+- The Congress of Vienna brought back the old dynasties and made a balance of power. The main figure was the Austrian minister Metternich.
+# The Industrial Revolution
+It began in England at the end of the 18th century. James Watt improved the steam engine, and factories and railways appeared.
+|Result|Example
+|towns grew|Manchester, London
+|new classes|workers and factory owners
+|hard labour|child labour, a day of 12–14 hours
+|new ideas|liberalism, socialism, trade unions
+# 1848: the “Spring of Nations”
+Revolutions broke out in France, the German states, Austria and Italy. People demanded a constitution and national unity. Most were defeated, but the ideas stayed.
+# Bismarck's three wars
+1864 with Denmark, 1866 with Austria, 1870–1871 with France. The empire was declared in Versailles. France lost Alsace and Lorraine, which later became one of the causes of the First World War.
+# Colonialism
+At the Berlin Conference of 1884–1885 Europeans agreed on the rules for dividing Africa. From 1858 India was under the British Crown. Japan modernised quickly with the Meiji reforms (from 1868).
+? How was the unification of Italy different from that of Germany?
+! In Italy a popular movement and Garibaldi played a large part, while in Germany Bismarck led everything from above, with the Prussian army and diplomacy.`],
+5:[`# პირველი ომი: როგორ გადაიზარდა მკვლელობა მსოფლიო ომში
+ავსტრია-უნგრეთმა სერბეთს ულტიმატუმი წაუყენა. რუსეთი სერბეთს დაუდგა გვერდით, გერმანია ავსტრიას, საფრანგეთი რუსეთს. კავშირებმა ადგილობრივი კონფლიქტი რამდენიმე კვირაში ევროპულ ომად აქცია.
+- დასავლეთის ფრონტზე სანგრების ომი იყო: მცირე წინსვლა, უზარმაზარი დანაკარგი.
+- ახალი იარაღი: ტყვიამფრქვევი, შხამიანი აირი, ტანკი, თვითმფრინავი, წყალქვეშა ნავი.
+- ოთხი იმპერია დაიშალა: რუსეთის, გერმანიის, ავსტრია-უნგრეთისა და ოსმალეთის.
+# ვერსალის ხელშეკრულება
+გერმანიამ აღიარა პასუხისმგებლობა ომზე, დაკარგა ტერიტორიები და კოლონიები, შეუმცირეს ჯარი, დააკისრეს რეპარაციები. გერმანელების წყენა ნაცისტებმა გამოიყენეს.
+# ჰიტლერის გზა ომამდე
+|წელი|ნაბიჯი
+|1935|ჯარის აღდგენა, ნიურნბერგის რასობრივი კანონები
+|1936|რაინის ზონა
+|1938|ავსტრიის შეერთება, სუდეტი
+|1939|ჩეხოსლოვაკიის ოკუპაცია, 1 სექტემბერს პოლონეთი
+დათმობის პოლიტიკას დამშვიდების პოლიტიკა ჰქვია. მან ომი ვერ შეაჩერა.
+# ჰოლოკოსტი
+ნაცისტებმა დაახლოებით 6 მილიონი ებრაელი მოკლეს. მსხვერპლი იყვნენ აგრეთვე ბოშები, პოლონელები, შეზღუდული შესაძლებლობის მქონე ადამიანები და სხვები. ყველაზე დიდი ბანაკი ოსვენციმი (აუშვიცი) იყო.
+# ომის დასასრული
+6 და 9 აგვისტოს 1945 წელს აშშ-მა ატომური ბომბები ჰიროსიმასა და ნაგასაკის ჩამოაგდო. იაპონიამ კაპიტულაციას 2 სექტემბერს მოაწერა ხელი. საქართველოდან ფრონტზე დაახლოებით 700 000 ადამიანი წავიდა და ძალიან ბევრი ვერ დაბრუნდა.
+? რატომ უწოდებენ სტალინგრადს გარდამტეხს?
+! მის შემდეგ გერმანული ჯარი აღმოსავლეთში ძირითადად უკან იხევდა და ინიციატივა საბჭოთა ჯარს გადავიდა.`,
+`# The First World War: how a murder became a world war
+Austria-Hungary gave Serbia an ultimatum. Russia stood by Serbia, Germany by Austria, and France by Russia. In a few weeks the alliances turned a local conflict into a European war.
+- On the Western Front it was a war of trenches: small advances, huge losses.
+- New weapons: the machine gun, poison gas, the tank, the aeroplane, the submarine.
+- Four empires fell apart: the Russian, German, Austro-Hungarian and Ottoman.
+# The Treaty of Versailles
+Germany accepted responsibility for the war, lost territories and colonies, had to cut its army and pay reparations. The Nazis used the anger of the Germans.
+# Hitler's way to war
+|Year|Step
+|1935|the army is rebuilt, the Nuremberg race laws
+|1936|the Rhineland
+|1938|Austria is annexed, the Sudetenland
+|1939|occupation of Czechoslovakia, Poland on 1 September
+The policy of giving way is called appeasement. It could not stop the war.
+# The Holocaust
+The Nazis murdered about 6 million Jews. Roma, Poles, people with disabilities and others were victims too. The largest camp was Auschwitz.
+# The end of the war
+On 6 and 9 August 1945 the USA dropped atomic bombs on Hiroshima and Nagasaki. Japan signed the surrender on 2 September. About 700 000 people went to the front from Georgia, and very many did not come back.
+? Why is Stalingrad called a turning point?
+! After it the German army in the east was mostly retreating, and the initiative passed to the Soviet army.`],
+6:[`# რა იყო „ცივი ომი“
+აშშ და სსრკ პირდაპირ არ ებრძოდნენ, მაგრამ მეტოქეობდნენ იდეოლოგიაში, შეიარაღებაში, კოსმოსსა და სხვა ქვეყნების ომებში. ჩერჩილმა 1946 წელს „რკინის ფარდა“ ახსენა, რომელმაც ევროპა ორად გაყო.
+|დასავლეთი|აღმოსავლეთი
+|აშშ, ნატო|სსრკ, ვარშავის ხელშეკრულება
+|საბაზრო ეკონომიკა, მრავალპარტიულობა|სახელმწიფო ეკონომიკა, ერთი პარტია
+|მარშალის გეგმა (1948)|ეკონომიკური ურთიერთდახმარების საბჭო (1949)
+# კუბის კრიზისი
+სსრკ-მ კუბაზე რაკეტები განათავსა. 13 დღის განმავლობაში ბირთვული ომი ახლოს იყო. კენედი და ხრუშჩოვი შეთანხმდნენ: სსრკ-მ რაკეტები გაიტანა, აშშ-მა კი კუბაზე თავდასხმაზე უარი თქვა და თურქეთიდან თავისი რაკეტებიც გაიტანა.
+# სსრკ-ის ლიდერები
+|ლიდერი|წლები|რით არის ცნობილი
+|სტალინი|1920-იანების ბოლოდან 1953-მდე|ინდუსტრიალიზაცია, რეპრესიები
+|ხრუშჩოვი|1953–1964|სტალინის კრიტიკა 1956 წელს, „დათბობა“
+|ბრეჟნევი|1964–1982|„უძრაობა“
+|გორბაჩოვი|1985–1991|პერესტროიკა და გლასნოსტი
+# რატომ დაიშალა სსრკ
+- ეკონომიკა ჩამორჩებოდა, შეიარაღება ძალიან ძვირი იყო, ავღანეთის ომმა ქვეყანა დაასუსტა.
+- გლასნოსტმა საშუალება მისცა ხალხს, ხმამაღლა ელაპარაკა.
+- რესპუბლიკებში ეროვნული მოძრაობები გაძლიერდა: ბალტიისპირეთი, საქართველო.
+- 1991 წლის აგვისტოში გადატრიალების მცდელობა ჩაიშალა, დეკემბერში კი კავშირმა არსებობა შეწყვიტა.
+? რით განსხვავდება გლასნოსტი და პერესტროიკა?
+! გლასნოსტი საჯაროობა და სიტყვის მეტი თავისუფლებაა, პერესტროიკა კი ეკონომიკისა და მართვის გარდაქმნა.
+# სამოქალაქო უფლებები აშშ-ში
+1955 წელს როზა პარკსმა ავტობუსში ადგილი არ დათმო, რასაც მონტგომერის ბოიკოტი მოჰყვა. 1964 წლის კანონმა დისკრიმინაცია აკრძალა.`,
+`# What the Cold War was
+The USA and the USSR did not fight each other directly, but they competed in ideology, weapons, space and the wars of other countries. In 1946 Churchill spoke of an “Iron Curtain” that divided Europe in two.
+|West|East
+|USA, NATO|USSR, the Warsaw Pact
+|market economy, many parties|state economy, one party
+|Marshall Plan (1948)|Council for Mutual Economic Assistance (1949)
+# The Cuban crisis
+The USSR placed missiles in Cuba. For 13 days a nuclear war was close. Kennedy and Khrushchev agreed: the USSR took its missiles away, and the USA promised not to attack Cuba and also removed its missiles from Turkey.
+# Leaders of the USSR
+|Leader|Years|Known for
+|Stalin|from the late 1920s to 1953|industrialisation, repressions
+|Khrushchev|1953–1964|criticism of Stalin in 1956, the “Thaw”
+|Brezhnev|1964–1982|“stagnation”
+|Gorbachev|1985–1991|perestroika and glasnost
+# Why the USSR fell apart
+- The economy was behind, weapons cost too much, and the war in Afghanistan weakened the country.
+- Glasnost let people speak aloud.
+- National movements grew in the republics: the Baltic states, Georgia.
+- In August 1991 an attempted coup failed, and in December the Union stopped existing.
+? What is the difference between glasnost and perestroika?
+! Glasnost is openness and more freedom of speech, perestroika is the rebuilding of the economy and of government.
+# Civil rights in the USA
+In 1955 Rosa Parks refused to give up her seat on a bus, and the Montgomery boycott followed. The law of 1964 banned discrimination.`],
+7:[`# კოლხეთი და იბერია
+|კოლხეთი (ეგრისი)|ქართლი (იბერია)
+|დასავლეთი, ზღვა და ბერძნული ქალაქები: ფასისი, დიოსკურია|აღმოსავლეთი, ცენტრი მცხეთა და არმაზი
+|„კოლხური თეთრი“, ვერცხლის ფული|საერისთავოები, რომლებსაც ერისთავები მართავდნენ
+„ქართლის ცხოვრება“ ფარნავაზს ქართული მწიგნობრობის შექმნასაც მიაწერს, თუმცა უძველესი დღემდე მოღწეული წარწერები V საუკუნისაა: ბოლნისის სიონი და იერუსალიმის მახლობლად ბირ ელ-კუტი.
+# ვახტანგ გორგასალი
+- სპარსეთის წინააღმდეგ იბრძოდა.
+- ქართლის ეკლესიის სათავეში კათოლიკოსი დადგა, ამით ეკლესია უფრო დამოუკიდებელი გახდა.
+- გადმოცემით, თბილისი დააარსა; დედაქალაქი იქ მისმა ძემ, დაჩიმ, გადაიტანა.
+# ერთიანობის გზა
+VIII–X საუკუნეებში რამდენიმე ქართული სამეფო-სამთავრო არსებობდა: აფხაზეთის სამეფო, ტაო-კლარჯეთი, კახეთი, ჰერეთი. დავით III კურაპალატმა (დავით დიდმა) გაიშვილა ბაგრატი, რომელმაც მემკვიდრეობით სხვადასხვა ტახტი მიიღო და ქვეყანა გააერთიანა.
+# დიდგორი
+1121 წლის 12 აგვისტოს დავითის ჯარმა თურქ-სელჩუკთა კოალიცია დაამარცხა. ერთი წლის შემდეგ თბილისი, რომელიც დაახლოებით 400 წელი მუსლიმების ხელში იყო, დედაქალაქი გახდა.
+# თამარის ეპოქის კულტურა
+ვარძია, ოქროს და მინანქრის ხელოვნება (ბექა და ბეშქენ ოპიზრები), „ვეფხისტყაოსანი“, „თამარიანი“, „ისტორიანი და აზმანი შარავანდედთანი“.
+# დაშლა
+თემურლენგმა საქართველოს რამდენჯერმე შემოუტია (1386–1403). ალექსანდრე I-მა ქვეყანა აღადგინა, მაგრამ XV საუკუნის ბოლოს ერთიანი სამეფო დაიშალა: ქართლი, კახეთი, იმერეთი და სამცხე-საათაბაგო.
+? რატომ დაიშალა ერთიანი სამეფო?
+! გარეშე მტრების შემოსევებმა ეკონომიკა დაანგრია, 1453 წლის შემდეგ ევროპასთან კავშირი გაწყდა, დიდგვაროვნები კი მეფეს აღარ ემორჩილებოდნენ.`,
+`# Colchis and Iberia
+|Colchis (Egrisi)|Kartli (Iberia)
+|the west, the sea and Greek towns: Phasis, Dioscurias|the east, the centre was Mtskheta and Armazi
+|“Colchian white”, silver money|provinces ruled by eristavis
+“The Georgian Chronicles” also say that Pharnavaz created Georgian writing, but the oldest surviving inscriptions are from the 5th century: Bolnisi Sioni and Bir el Qutt near Jerusalem.
+# Vakhtang Gorgasali
+- He fought against Persia.
+- A catholicos became the head of the Church of Kartli, so the Church became more independent.
+- By tradition he founded Tbilisi; his son Dachi moved the capital there.
+# The way to unity
+In the 8th–10th centuries there were several Georgian states: the Kingdom of Abkhazia, Tao-Klarjeti, Kakheti, Hereti. David III Kurapalates (David the Great) adopted Bagrat, who inherited different thrones and united the country.
+# Didgori
+On 12 August 1121 David's army defeated a coalition of the Seljuk Turks. A year later Tbilisi, which had been in Muslim hands for about 400 years, became the capital.
+# Culture in Tamar's time
+Vardzia, the art of gold and enamel (Beka and Beshken Opizari), “The Knight in the Panther's Skin”, “Tamariani”, “The Histories and Eulogies of the Sovereigns”.
+# The break-up
+Tamerlane invaded Georgia several times (1386–1403). Alexander I rebuilt the country, but at the end of the 15th century the united kingdom broke up: Kartli, Kakheti, Imereti and Samtskhe-Saatabago.
+? Why did the united kingdom break up?
+! Invasions destroyed the economy, after 1453 the link with Europe was cut, and the great nobles no longer obeyed the king.`],
+8:[`# გიორგი სააკაძე
+ქართლის მოურავი ჯერ მეფეს ემსახურებოდა, მერე ირანში გაიქცა და შაჰ-აბასის ჯარს ახლდა. 1625 წელს მარტყოფთან სპარსელების წინააღმდეგ აჯანყებას უხელმძღვანელა. იმავე წელს მარაბდის ბრძოლა წაგებით დასრულდა, მაგრამ შაჰმა კახეთის საბოლოო განადგურების გეგმა ვერ განახორციელა.
+# კახეთის ტრაგედია
+1614–1617 წლებში შაჰ-აბასმა კახეთი რამდენჯერმე ააოხრა. ათიათასობით ადამიანი ირანში გადაასახლა. მათი შთამომავლები დღესაც ცხოვრობენ ფერეიდანში. 1659 წელს კახელებმა აჯანყება მოაწყვეს ბიძინა ჩოლოყაშვილის, შალვა და ელიზბარ ერისთავების მეთაურობით.
+# გეორგიევსკის ტრაქტატი
+|საქართველო|რუსეთი
+|აღიარებს რუსეთის მფარველობას|იცავს სამეფოს მტრისგან
+|არ აწარმოებს დამოუკიდებელ საგარეო პოლიტიკას|არ ერევა საშინაო საქმეებში
+|ეკლესია უახლოვდება რუსეთისას|ტოვებს ბაგრატიონთა დინასტიას ტახტზე
+1801 წლის მანიფესტი ამ პირობების დარღვევა იყო.
+# სოლომონ I და სოლომონ II
+სოლომონ I-მა 1757 წელს ხრესილის ბრძოლაში ოსმალები დაამარცხა. სოლომონ II, იმერეთის უკანასკნელი მეფე, რუსეთს შეებრძოლა და ტრაპიზონში გარდაიცვალა 1815 წელს.
+# რა მოიტანა რუსეთის მმართველობამ
+- დაკარგვა: სამეფოები გაუქმდა, 1811 წელს ეკლესიის ავტოკეფალია, მართვა და სკოლა რუსულ ენაზე გადავიდა.
+- ცვლილება: შემოსევები შეწყდა, სხვადასხვა კუთხე ერთ სახელმწიფოში მოექცა, გაჩნდა თეატრი, პრესა, რკინიგზა (ფოთი–თბილისი, 1872).
+- 1878 წელს, ბერლინის კონგრესის შემდეგ, აჭარა ოსმალეთიდან რუსეთის იმპერიაში გადავიდა.
+? რატომ არის მნიშვნელოვანი 1832 წლის შეთქმულება, თუ ის ჩაიშალა?
+! მან აჩვენა, რომ დამოუკიდებლობის იდეა ცოცხალი იყო. დამარცხების შემდეგ კი საზოგადოებამ სხვა გზა მოძებნა: განათლება და კულტურა.`,
+`# Giorgi Saakadze
+The mouravi of Kartli first served the king, then fled to Iran and came with the army of Shah Abbas. In 1625 he led the uprising against the Persians at Martkopi. In the same year the Battle of Marabda was lost, but the shah could not carry out his plan to destroy Kakheti completely.
+# The tragedy of Kakheti
+In 1614–1617 Shah Abbas devastated Kakheti several times. He moved tens of thousands of people to Iran. Their descendants still live in Fereydan. In 1659 the people of Kakheti rose up, led by Bidzina Cholokashvili and by Shalva and Elizbar Eristavi.
+# The Treaty of Georgievsk
+|Georgia|Russia
+|accepts Russia's protection|defends the kingdom from enemies
+|has no independent foreign policy|does not interfere in internal affairs
+|the Church moves closer to the Russian one|leaves the Bagrationi dynasty on the throne
+The manifesto of 1801 broke these conditions.
+# Solomon I and Solomon II
+Solomon I defeated the Ottomans in the Battle of Khresili in 1757. Solomon II, the last king of Imereti, fought against Russia and died in Trebizond in 1815.
+# What Russian rule brought
+- Losses: the kingdoms were abolished, the Church lost its autocephaly in 1811, government and schools changed to Russian.
+- Changes: invasions stopped, different regions were in one state, and theatre, the press and a railway (Poti–Tbilisi, 1872) appeared.
+- In 1878, after the Congress of Berlin, Adjara passed from the Ottomans to the Russian Empire.
+? Why is the conspiracy of 1832 important if it failed?
+! It showed that the idea of independence was alive. After the defeat society looked for another way: education and culture.`],
+9:[`# 1918 წლის სამი დღე
+- 22 აპრილი: ამიერკავკასიის დემოკრატიული ფედერაციული რესპუბლიკა.
+- 26 მაისი: საქართველოს დამოუკიდებლობა.
+- 28 მაისი: დამოუკიდებლობა გამოაცხადეს აზერბაიჯანმა და სომხეთმა.
+# საბჭოთა პერიოდი უფრო დეტალურად
+|პერიოდი|რა ხდებოდა
+|1920-იანი|წინააღმდეგობა და რეპრესია, 1924 წლის აჯანყება
+|1930-იანი|კოლექტივიზაცია, „დიდი ტერორი“ 1937–1938
+|1941–1945|მეორე მსოფლიო ომი
+|1950–60-იანი|სტალინის კრიტიკა, ქალაქების ზრდა
+|1970-იანი|დისიდენტები: ზვიად გამსახურდია, მერაბ კოსტავა
+|1980-იანი|ეროვნული მოძრაობა, ილია ჭავჭავაძის საზოგადოება
+# 1978 წლის 14 აპრილი
+ახალი კონსტიტუციის პროექტიდან ქართული ენის სახელმწიფო სტატუსი ამოიღეს. ათასობით ადამიანი, განსაკუთრებით სტუდენტები, თბილისის ქუჩებში გამოვიდა და ხელისუფლებამ სტატუსი დატოვა. ეს დღე ქართული ენის დღეა.
+# 1989 წლის 9 აპრილი
+საბჭოთა ჯარმა მშვიდობიანი აქცია რუსთაველის გამზირზე დაარბია. დაიღუპა 21 ადამიანი, უმეტესობა ქალი. ამის შემდეგ დამოუკიდებლობის მოთხოვნა საერთო-სახალხო გახდა.
+# 1991 წლის რეფერენდუმი
+31 მარტს მოსახლეობის უდიდესმა უმრავლესობამ დამოუკიდებლობას დაუჭირა მხარი. 9 აპრილს უზენაესმა საბჭომ აღდგენის აქტი მიიღო.
+# 1990-იანები
+- 1991 წლის ბოლოს და 1992 წლის დასაწყისში თბილისში შეიარაღებული დაპირისპირება, პრეზიდენტის დამხობა.
+- ომები ცხინვალის რეგიონში (1991–1992) და აფხაზეთში (1992–1993), ასობით ათასი დევნილი.
+- 1995: ახალი კონსტიტუცია, პრეზიდენტი ედუარდ შევარდნაძე, ეროვნული ვალუტა ლარი.
+- 1999: საქართველო ევროპის საბჭოს წევრი გახდა.
+? რა კავშირია 1918 და 1991 წლებს შორის?
+! 1991 წლის აქტი 1918 წლის დამოუკიდებლობის აქტს ეყრდნობოდა: ეს იყო აღდგენა და არა ახალი სახელმწიფოს შექმნა.`,
+`# Three days in 1918
+- 22 April: the Transcaucasian Democratic Federative Republic.
+- 26 May: the independence of Georgia.
+- 28 May: Azerbaijan and Armenia declare independence.
+# The Soviet period in more detail
+|Period|What happened
+|1920s|resistance and repression, the uprising of 1924
+|1930s|collectivisation, the “Great Terror” of 1937–1938
+|1941–1945|the Second World War
+|1950s–60s|criticism of Stalin, towns grow
+|1970s|dissidents: Zviad Gamsakhurdia, Merab Kostava
+|1980s|the national movement, the Ilia Chavchavadze Society
+# 14 April 1978
+The state status of the Georgian language was taken out of the draft of a new constitution. Thousands of people, especially students, came out into the streets of Tbilisi, and the authorities kept the status. This day is the Day of the Georgian Language.
+# 9 April 1989
+The Soviet army broke up a peaceful demonstration on Rustaveli Avenue. 21 people died, most of them women. After this the demand for independence became the demand of the whole people.
+# The referendum of 1991
+On 31 March the great majority of the population voted for independence. On 9 April the Supreme Council adopted the act of restoration.
+# The 1990s
+- At the end of 1991 and the start of 1992 there was armed conflict in Tbilisi, and the president was overthrown.
+- Wars in the Tskhinvali region (1991–1992) and in Abkhazia (1992–1993), hundreds of thousands of displaced people.
+- 1995: a new constitution, President Eduard Shevardnadze, the national currency, the lari.
+- 1999: Georgia became a member of the Council of Europe.
+? What is the link between 1918 and 1991?
+! The act of 1991 rested on the act of independence of 1918: it was a restoration, not the creation of a new state.`],
+10:[`# ნიმუშის გარჩევა
+დავუბრუნდეთ სავარჯიშო ტექსტს და ხუთ კითხვას ვუპასუხოთ:
+|კითხვა|პასუხი
+|ვინ?|თვითმხილველი, მაშინ 10 წლის ბავშვი
+|როდის?|1910 წელს, მოვლენიდან 27 წლის შემდეგ
+|ფაქტი|პირველი მატარებელი 1883 წელს მოვიდა, სოფელი შეიკრიბა
+|აზრი|„რკინიგზამ ჩვენს კუთხეს მხოლოდ სიკეთე მოუტანა“
+|რა ჩანს ირიბად|მამა სევდიანი იყო: ურმით გადაზიდვა სამუშაოს კარგავდა
+ბოლო სტრიქონი ყველაზე ძლიერ პასუხს იძლევა: ავტორის დასკვნა მის საკუთარ მონაყოლს ეწინააღმდეგება.
+# ორი წყაროს შედარება
+- რაში ემთხვევა ისინი ერთმანეთს? ეს უფრო სანდოა.
+- რაში განსხვავდება და რატომ? შეიძლება ავტორები სხვადასხვა მხარეს იყვნენ.
+- რომელი ახლოს იყო მოვლენასთან?
+# წყაროს სახეები
+|სახე|მაგალითი|რა უნდა შევამოწმოთ
+|ოფიციალური დოკუმენტი|ხელშეკრულება, მანიფესტი|შესრულდა თუ არა დაპირება
+|პირადი|წერილი, დღიური|ავტორის განწყობა
+|ვიზუალური|პლაკატი, კარიკატურა|ვის და რატომ დასცინის
+|ნივთიერი|მონეტა, ტაძარი|დათარიღება
+# კარიკატურა და პლაკატი
+ჯერ აღწერეთ, რას ხედავთ, მერე სიმბოლოები ამოიცანით (დათვი ხშირად რუსეთია, არწივი გერმანია ან აშშ), ბოლოს დაწერეთ მთავარი აზრი. პლაკატი ყოველთვის რაღაცის დაჯერებას ცდილობს: ეს პროპაგანდაა.
+? რატომ არ ნიშნავს მიკერძოებული წყარო უსარგებლოს?
+! ის ზუსტად გვიჩვენებს, რას ფიქრობდა ან რისი დაჯერება უნდოდა ერთ მხარეს.
+= პასუხში ტექსტიდან მოკლე ციტატა ჩართეთ და მერე ახსენით. ციტატა ახსნის გარეშე ქულას იშვიათად იძლევა.`,
+`# Taking the example apart
+Let us go back to the practice text and answer the five questions:
+|Question|Answer
+|Who?|a witness, then a child of 10
+|When?|in 1910, 27 years after the event
+|Fact|the first train came in 1883, the village gathered
+|Opinion|“the railway brought nothing but good to our region”
+|What we see indirectly|the father was sad: ox-cart transport was losing its work
+The last line gives the strongest answer: the author's conclusion goes against his own story.
+# Comparing two sources
+- Where do they agree? This is more reliable.
+- Where do they differ, and why? Perhaps the authors were on different sides.
+- Which one was closer to the event?
+# Kinds of sources
+|Kind|Example|What to check
+|official document|a treaty, a manifesto|whether the promise was kept
+|personal|a letter, a diary|the author's feelings
+|visual|a poster, a cartoon|whom it laughs at and why
+|object|a coin, a church|the date
+# Cartoons and posters
+First describe what you see, then recognise the symbols (a bear is often Russia, an eagle is Germany or the USA), and at the end write the main idea. A poster always tries to make people believe something: this is propaganda.
+? Why is a one-sided source not useless?
+! It shows exactly what one side thought or wanted others to believe.
+= Put a short quotation from the text into your answer and then explain it. A quotation without an explanation rarely earns a point.`],
+11:[`# როგორ ამოვიცნოთ პერიოდი რუკიდან
+|რას ვხედავთ|რა დროა
+|ურარტუ, დიაოხი|ძვ. წ. IX–VIII საუკუნეები
+|კოლხეთი და იბერია, რომის იმპერია|I–III საუკუნეები
+|თბილისის საამირო, აფხაზეთის სამეფო, ტაო-კლარჯეთი|VIII–X საუკუნეები
+|ერთიანი საქართველო შავი ზღვიდან კასპიისკენ|XII საუკუნე და XIII-ის დასაწყისი
+|ქართლი, კახეთი, იმერეთი, სამცხე|XVI–XVIII საუკუნეები
+|თბილისისა და ქუთაისის გუბერნიები|XIX საუკუნე
+|საქართველოს სსრ|1921–1991
+# საქართველოს ისტორიული მხარეები
+|მხარე|სად არის|მთავარი ადგილი
+|სვანეთი|ჩრდილო-დასავლეთის მთები|უშგული, კოშკები
+|სამეგრელო|დასავლეთის დაბლობი|ნოქალაქევი (არქეოპოლისი)
+|აჭარა|სამხრეთ-დასავლეთი, ზღვა|გონიო-აფსაროსი
+|აფხაზეთი|ჩრდილო-დასავლეთი, ზღვა|ბიჭვინთა, ბედია
+|სამცხე-ჯავახეთი|სამხრეთი|ახალციხე, ხერთვისი
+|ხევსურეთი და თუშეთი|ჩრდილო-აღმოსავლეთის მთები|შატილი, ომალო
+# გზები, რომლებმაც ისტორია განსაზღვრა
+- აბრეშუმის გზის ერთი ტოტი საქართველოზე გადიოდა: ვაჭრობა და შემოსევაც ამ გზით მოდიოდა.
+- დარიალის ხეობა ჩრდილოეთის კარი იყო. 1799 წლიდან აქ რუსული ჯარები მოძრაობდნენ, მოგვიანებით კი სამხედრო გზა გაიყვანეს.
+- სურამის ქედი აღმოსავლეთ და დასავლეთ საქართველოს ყოფს.
+? რუკაზე ისრები სამხრეთიდან თბილისისკენ მიდის, თარიღი წერია 1795. რომელი ლაშქრობაა?
+! აღა-მაჰმად-ხანის შემოსევა, კრწანისის ბრძოლა.
+? რატომ იდგა მცხეთა კარგ ადგილას?
+! ორი მდინარის შესართავი ბუნებრივი დაცვა იყო და სავაჭრო გზებიც იქ იკვეთებოდა.
+= რუკაზე პასუხის დაწერამდე იპოვეთ მინიმუმ ორი ნაცნობი წერტილი: ერთი ზღვა და ერთი მდინარე ან ქალაქი.`,
+`# How to recognise the period on a map
+|What we see|What time it is
+|Urartu, Diaokhi|9th–8th centuries BC
+|Colchis and Iberia, the Roman Empire|1st–3rd centuries
+|the Emirate of Tbilisi, the Kingdom of Abkhazia, Tao-Klarjeti|8th–10th centuries
+|a united Georgia from the Black Sea towards the Caspian|12th and the early 13th century
+|Kartli, Kakheti, Imereti, Samtskhe|16th–18th centuries
+|the governorates of Tbilisi and Kutaisi|19th century
+|the Georgian SSR|1921–1991
+# Historical regions of Georgia
+|Region|Where it is|Main place
+|Svaneti|mountains of the north-west|Ushguli, the towers
+|Samegrelo|the western lowland|Nokalakevi (Archaeopolis)
+|Adjara|the south-west, the sea|Gonio-Apsaros
+|Abkhazia|the north-west, the sea|Bichvinta, Bedia
+|Samtskhe-Javakheti|the south|Akhaltsikhe, Khertvisi
+|Khevsureti and Tusheti|mountains of the north-east|Shatili, Omalo
+# Roads that shaped history
+- One branch of the Silk Road went through Georgia: both trade and invasions came this way.
+- The Darial gorge was the gate to the north. Russian troops used it from 1799, and later a military road was built.
+- The Surami range divides eastern and western Georgia.
+? On a map arrows go from the south to Tbilisi, and the date is 1795. Which campaign is it?
+! The invasion of Agha Mohammad Khan, the Battle of Krtsanisi.
+? Why was Mtskheta in a good place?
+! The meeting point of two rivers was a natural defence, and trade roads crossed there too.
+= Before you write an answer, find at least two points you know on the map: one sea and one river or town.`],
+12:[`# კიდევ სამი მმართველი
+|მმართველი|პრობლემა|რა გააკეთა
+|ბაგრატ III|დაყოფილი ქვეყანა|პირველი ერთიანი საქართველოს მეფე, ბაგრატის ტაძარი ქუთაისში
+|გიორგი III|აჯანყებული დიდგვაროვნები|ორბელთა აჯანყების დამარცხება (1177), თამარი თანამმართველად (1178)
+|ალექსანდრე I|თემურლენგის შემდეგ დანგრეული ქვეყანა|სპეციალური გადასახადით ტაძრებისა და ციხეების აღდგენა
+# დავით აღმაშენებლის ჯარი
+ყივჩაღების დაახლოებით 40 000 ოჯახი ჩამოასახლა. ჯარი სამი ნაწილისგან შედგებოდა: მეფის გვარდია (მონა-სპა), ფეოდალთა ლაშქარი და ყივჩაღები. მკაცრი დისციპლინა იყო: ჯარში გინება და უწესო ქცევა აკრძალული იყო.
+# რატომ არის რუის-ურბნისის კრება პოლიტიკური მოვლენა
+1103 წელს (ზოგი წყაროთი 1105) კრებამ უღირსი მღვდელმთავრები გადააყენა, რომლებიც თანამდებობას გვარიშვილობით იკავებდნენ. მათი ადგილი მეფის ერთგულმა, განათლებულმა ხალხმა დაიკავა. მეფის მთავარი დამხმარე გიორგი ჭყონდიდელი იყო.
+# ყუთლუ-არსლანის „კარავი“
+მისი ჯგუფი ითხოვდა ორგანოს, სადაც დიდგვაროვნები და შეძლებული მოხელეები თავად გადაწყვეტდნენ საქმეებს, მეფე კი მხოლოდ შეასრულებდა. თამარმა უარი თქვა, მაგრამ დარბაზის თანხმობა მნიშვნელოვანი გახდა. ამ მოთხოვნას ხშირად ადარებენ ინგლისის დიდ ქარტიას (1215).
+# ერეკლე II-ის არჩევანი
+- „მორიგე ჯარი“: ყველა ვალდებული იყო, წელიწადში ერთი თვე ემსახურა.
+- ლეკთა თარეშისგან საზღვრების დაცვა.
+- ევროპის ქვეყნებისთვის დახმარების თხოვნა, მერე კი რუსეთთან ტრაქტატი.
+? რატომ ვერ გამოიღო ერეკლეს რეფორმებმა სრული შედეგი?
+! ქვეყანა მუდმივ საფრთხეში იყო, ფული ცოტა ჰქონდა, დიდგვაროვნები და უფლისწულები კი საკუთარ სამფლობელოებზე ზრუნავდნენ.
+= რეფორმაზე პასუხში ყოველთვის ერთი კონკრეტული დეტალი ჩართეთ: წელი, სახელი ან დაწესებულება.`,
+`# Three more rulers
+|Ruler|Problem|What was done
+|Bagrat III|a divided country|the first king of united Georgia, the Bagrati Cathedral in Kutaisi
+|George III|rebellious nobles|defeat of the Orbeli revolt (1177), Tamar as co-ruler (1178)
+|Alexander I|a country ruined after Tamerlane|churches and fortresses rebuilt with a special tax
+# David the Builder's army
+He settled about 40 000 families of Kipchaks. The army had three parts: the king's guard (mona-spa), the troops of the nobles and the Kipchaks. Discipline was strict: swearing and bad behaviour were forbidden in the army.
+# Why the council of Ruis-Urbnisi was political
+In 1103 (1105 in some sources) the council removed unworthy bishops who held office because of their family. Educated people loyal to the king took their places. The king's main helper was George of Chqondidi.
+# Qutlu-Arslan's “karavi”
+His group demanded a body where nobles and rich officials would decide matters themselves, and the monarch would only carry them out. Tamar refused, but the agreement of the royal council became important. This demand is often compared with Magna Carta in England (1215).
+# The choice of Erekle II
+- The “morige” army: everyone had to serve one month a year.
+- Protecting the borders from raids from Dagestan.
+- Asking the countries of Europe for help, and then the treaty with Russia.
+? Why did Erekle's reforms not give a full result?
+! The country was in constant danger, it had little money, and the nobles and princes cared about their own lands.
+= In an answer about a reform always add one concrete detail: a year, a name or an institution.`],
+13:[`# თაობათა დავა: „მამები“ და „შვილები“
+1861 წელს ილიამ „ცისკარში“ გამოაქვეყნა წერილი, რომელშიც მოძველებული ენა და უშინაარსო თარგმანი გააკრიტიკა. ძველმა თაობამ უპასუხა, გრიგოლ ორბელიანმა კი ლექსით. ილიამ „პასუხის პასუხი“ დაწერა. დავა მხოლოდ ენას არ ეხებოდა: საკითხი იყო, ვინ და როგორ უნდა ემსახუროს ქვეყანას.
+# სამი დასი
+|დასი|ვინ|მთავარი აზრი
+|პირველი|ილია, აკაკი|ეროვნული ერთობა, ენა, განათლება
+|მეორე|ნიკო ნიკოლაძე, გიორგი წერეთელი, სერგეი მესხი|ეკონომიკა, რკინიგზა, ქალაქის თვითმმართველობა
+|მესამე|ნოე ჟორდანია და სხვები (1890-იანები)|მარქსიზმი, მუშათა საკითხი
+# წერა-კითხვის საზოგადოება
+- ხსნიდა სკოლებსა და სამკითხველოებს, ბეჭდავდა სახელმძღვანელოებს.
+- აგროვებდა ხელნაწერებსა და სიძველეებს.
+- დამფუძნებლებს შორის იყვნენ დიმიტრი ყიფიანი, ილია, იაკობ გოგებაშვილი.
+გოგებაშვილის „დედა ენამ“ ათობით თაობას ასწავლა კითხვა.
+# თეატრი და ქალები
+1879 წელს თბილისში მუდმივი ქართული დასი აღდგა. ეკატერინე გაბაშვილი, ანასტასია თუმანიშვილი-წერეთლისა და სხვები ქალთა განათლებისთვის იბრძოდნენ და საბავშვო ჟურნალს „ჯეჯილს“ (1890) გამოსცემდნენ.
+# დიმიტრი ყიფიანი
+1886 წელს სემინარიის რექტორის მკვლელობის შემდეგ რუსმა ეგზარქოსმა, ამბობდნენ, ქართველები დაწყევლა. ყიფიანმა მას საქართველოს დატოვება მოსთხოვა, ამიტომ გადაასახლეს და 1887 წელს სტავროპოლში მოკლეს.
+? როგორ უკავშირდება „დედა ენა“ დამოუკიდებლობას?
+! ერი, რომელიც საკუთარ ენაზე კითხულობს, ადვილად არ ითქვიფება. 1918 წლის თაობა სწორედ ამ სკოლასა და პრესაზე გაიზარდა.`,
+`# The dispute of generations: “fathers” and “sons”
+In 1861 Ilia published an article in “Tsiskari” that criticised old-fashioned language and an empty translation. The older generation answered, Grigol Orbeliani with a poem. Ilia wrote “An Answer to the Answer”. The dispute was not only about language: the question was who should serve the country and how.
+# Three groups
+|Group|Who|Main idea
+|first|Ilia, Akaki|national unity, language, education
+|second|Niko Nikoladze, Giorgi Tsereteli, Sergei Meskhi|economy, the railway, city self-government
+|third|Noe Zhordania and others (1890s)|Marxism, the workers' question
+# The Society for the Spreading of Literacy
+- It opened schools and reading rooms and printed textbooks.
+- It collected manuscripts and antiquities.
+- Among the founders were Dimitri Qipiani, Ilia and Iakob Gogebashvili.
+Gogebashvili's “Deda Ena” taught many generations to read.
+# Theatre and women
+In 1879 a permanent Georgian theatre company was restored in Tbilisi. Ekaterine Gabashvili, Anastasia Tumanishvili-Tsereteli and others fought for the education of women and published the children's magazine “Jejili” (1890).
+# Dimitri Qipiani
+In 1886, after the murder of the rector of the seminary, the Russian exarch was said to have cursed the Georgians. Qipiani demanded that he leave Georgia, so he was exiled and was murdered in Stavropol in 1887.
+? How is “Deda Ena” connected with independence?
+! A nation that reads in its own language does not easily dissolve. The generation of 1918 grew up with this school and this press.`],
+14:[`# მთავარი ადამიანები
+|ვინ|როლი
+|ნოე რამიშვილი|პირველი მთავრობის თავმჯდომარე 1918 წელს
+|ნოე ჟორდანია|მთავრობის თავმჯდომარე 1918–1921
+|კარლო ჩხეიძე|დამფუძნებელი კრების თავმჯდომარე
+|აკაკი ჩხენკელი|საგარეო საქმეთა მინისტრი
+|გიორგი კვინიტაძე, გიორგი მაზნიაშვილი|გენერლები
+სოციალ-დემოკრატებმა 1919 წლის არჩევნებში 130 ადგილიდან 109 მიიღეს.
+# რატომ იყო კონსტიტუცია თანამედროვე
+- ქალებსა და მამაკაცებს თანასწორი უფლებები ჰქონდათ.
+- სიკვდილით დასჯა გაუქმდა.
+- სახელმწიფო და ეკლესია გამიჯნული იყო.
+- დაცული იყო სიტყვისა და კრების თავისუფლება, მუშებს კი 8-საათიანი სამუშაო დღე.
+- პრეზიდენტის თანამდებობა არ არსებობდა, მთავრობა პარლამენტის წინაშე აგებდა პასუხს.
+# სირთულეები
+- ეკონომიკური კრიზისი, სურსათის ნაკლებობა, ფასების ზრდა.
+- საზღვრები: 1918 წლის დეკემბრის ომი სომხეთთან; ბრძოლები დენიკინის ჯართან სოჭის მხარეში; დაძაბულობა ოსურ სოფლებში ბოლშევიკების მონაწილეობით.
+- 1920 წლის მაისში ბოლშევიკებმა თბილისში გადატრიალება სცადეს და დამარცხდნენ.
+# 1921 წლის ომი დღეების მიხედვით
+|თარიღი|მოვლენა
+|11–12 თებერვალი|ბოლშევიკური „აჯანყება“ ლორეში, ომის საბაბი
+|16 თებერვალი|წითელი არმია საზღვარს კვეთს
+|25 თებერვალი|თბილისის დაცემა
+|17–18 მარტი|მთავრობა ბათუმს ტოვებს, გენერალი მაზნიაშვილი ბათუმს თურქებისგან იცავს
+? რატომ ვერ დაეხმარა დასავლეთი?
+! ევროპა ომისგან დაღლილი იყო, ბრიტანეთი კი სწორედ მაშინ რუსეთთან სავაჭრო ხელშეკრულებას აფორმებდა (1921 წლის მარტი).
+# მემკვიდრეობა
+1991 წლის დამოუკიდებლობა ამ რესპუბლიკას ეყრდნობა. 26 მაისი დღესაც მთავარი სახელმწიფო დღესასწაულია.`,
+`# The main people
+|Who|Role
+|Noe Ramishvili|head of the first government in 1918
+|Noe Zhordania|head of the government 1918–1921
+|Karlo Chkheidze|chairman of the Constituent Assembly
+|Akaki Chkhenkeli|minister of foreign affairs
+|Giorgi Kvinitadze, Giorgi Mazniashvili|generals
+In the elections of 1919 the Social Democrats got 109 of the 130 seats.
+# Why the constitution was modern
+- Women and men had equal rights.
+- The death penalty was abolished.
+- Church and state were separate.
+- Freedom of speech and assembly was protected, and workers had an 8-hour day.
+- There was no president, and the government answered to parliament.
+# Difficulties
+- Economic crisis, lack of food, rising prices.
+- Borders: the war with Armenia in December 1918; fighting with Denikin's army near Sochi; tension in Ossetian villages with Bolshevik involvement.
+- In May 1920 the Bolsheviks tried to seize power in Tbilisi and failed.
+# The war of 1921 by days
+|Date|Event
+|11–12 February|a Bolshevik “uprising” in Lori, the pretext for war
+|16 February|the Red Army crosses the border
+|25 February|the fall of Tbilisi
+|17–18 March|the government leaves Batumi, General Mazniashvili defends Batumi from the Turks
+? Why did the West not help?
+! Europe was tired of war, and at that very time Britain was making a trade agreement with Russia (March 1921).
+# The legacy
+The independence of 1991 rests on this republic. 26 May is still the main state holiday.`],
+15:[`# სუსტი და ძლიერი პასუხი
+კითხვა: რატომ იყო დავით აღმაშენებლის რეფორმები წარმატებული?
+|სუსტი|ძლიერი
+|„დავითი კარგი და ძლიერი მეფე იყო. მან ბევრი რამ გააკეთა და ყველას უყვარდა“.|„რეფორმები წარმატებული იყო, რადგან მეფემ ჯერ საშინაო წინააღმდეგობა დაძლია და მხოლოდ მერე შეუტია სელჩუკებს. რუის-ურბნისის კრებამ ეკლესია მის მხარეს დააყენა, ყივჩაღების ჯარმა კი დიდგვაროვნებზე დამოკიდებულება შეამცირა. შედეგი იყო დიდგორი და თბილისის აღება“.
+სუსტ პასუხში არც ერთი ფაქტი არ არის, ძლიერში კი ყოველ აზრს მტკიცებულება აქვს.
+# სრული ნიმუში
+? იყო თუ არა ვერსალის ხელშეკრულება მეორე მსოფლიო ომის მთავარი მიზეზი?
+! ჩემი აზრით, ის მნიშვნელოვანი, მაგრამ არა ერთადერთი მიზეზი იყო. ერთი მხრივ, მძიმე პირობებმა გერმანიაში წყენა გააჩინა, რომელიც ჰიტლერმა გამოიყენა. მეორე მხრივ, ნაცისტებმა დიდი ძალა მხოლოდ 1929 წლის ეკონომიკური კრიზისის შემდეგ მოიკრიბეს, ბრიტანეთმა და საფრანგეთმა კი მიუნხენში ჰიტლერს დაუთმეს. ამიტომ ომი რამდენიმე მიზეზის ერთობამ გამოიწვია.
+# როგორ მუშაობს „მაგრამ“
+კარგი ანალიზი საპირისპირო აზრსაც ხედავს: „მართალია..., თუმცა...“. ეს თქვენს პოზიციას არ ასუსტებს, პირიქით, აჩვენებს, რომ საკითხი სრულად გესმით.
+# კავშირის სახეები
+- მიზეზი: რატომ მოხდა?
+- მნიშვნელობა: რა შეიცვალა და რამდენ ხანს?
+- შედარება: რაშია მსგავსება და განსხვავება?
+- ცვლილება და უწყვეტობა: რა დარჩა ისეთივე?
+= ჯერ 2 წუთი დაუთმეთ გეგმას: პოზიცია, ორი ფაქტი, დასკვნა. ეს დრო წერისას დაგიბრუნდებათ.`,
+`# A weak and a strong answer
+The question: why were the reforms of David the Builder successful?
+|Weak|Strong
+|“David was a good and strong king. He did many things and everyone loved him.”|“The reforms were successful because the king first overcame resistance at home and only then attacked the Seljuks. The council of Ruis-Urbnisi put the Church on his side, and the Kipchak army made him less dependent on the nobles. The result was Didgori and the taking of Tbilisi.”
+There is not one fact in the weak answer, while in the strong one every idea has evidence.
+# A full model
+? Was the Treaty of Versailles the main cause of the Second World War?
+! In my opinion it was an important cause, but not the only one. On the one hand, the hard conditions made Germans angry, and Hitler used this. On the other hand, the Nazis became strong only after the economic crisis of 1929, and Britain and France gave way to Hitler in Munich. So the war was caused by several reasons together.
+# How “but” works
+A good analysis also sees the opposite view: “It is true that..., however...”. This does not weaken your position. It shows that you understand the question fully.
+# Kinds of connections
+- Cause: why did it happen?
+- Importance: what changed, and for how long?
+- Comparison: what is similar and what is different?
+- Change and continuity: what stayed the same?
+= First give 2 minutes to a plan: position, two facts, conclusion. You will get this time back when you write.`],
+16:[`# რატომ დაიძრნენ ხალხები
+- ჰუნების შემოტევამ სხვა ტომები დასავლეთისკენ მიაწვა, როგორც დომინოში.
+- ჰავა აცივდა, მოსახლეობა გაიზარდა და ახალი მიწა იყო საჭირო.
+- რომის მდიდარი პროვინციები სუსტად იყო დაცული.
+378 წელს ადრიანოპოლთან ვესტგოთებმა იმპერატორი ვალენტი დაამარცხეს. 451 წელს კატალაუნის ველზე რომაელებმა და ვესტგოთებმა ერთად შეაჩერეს ატილა.
+|ტომი|სად დასახლდა
+|ვესტგოთები|ესპანეთი
+|ოსტგოთები|იტალია, მეფე თეოდორიხი
+|ვანდალები|ჩრდილოეთი აფრიკა
+|ფრანკები|გალია
+|ანგლები და საქსები|ბრიტანეთი
+|ლანგობარდები|იტალია 568 წლიდან (ლომბარდია)
+# შვიდი მსოფლიო კრების აზრი
+კრებები იმისთვის იკრიბებოდა, რომ ქრისტიანული სწავლება განესაზღვრათ და ერთობა შეენარჩუნებინათ. ნიკეის სიმბოლო („მრწამსი“) აქედან მოდის. ქალკედონის შემდეგ ეკლესიები გაიყო: სომხური, კოპტური და სირიული ეკლესიების ნაწილმა გადაწყვეტილება არ მიიღო. ქართლის ეკლესია VII საუკუნის დასაწყისში, კათოლიკოს კირიონის დროს, საბოლოოდ დადგა ქალკედონის მხარეს და სომხურს გაემიჯნა.
+# ვიკინგები მხოლოდ მძარცველები არ იყვნენ
+- ვაჭრობდნენ ბალტიის ზღვიდან კონსტანტინოპოლამდე („გზა ვარიაგთაგან ბერძნებამდე“).
+- დასახლდნენ ისლანდიასა და გრენლანდიაში, ლეიფ ერიქსონი კი დაახლოებით 1000 წელს ამერიკას მიადგა.
+- ნორმანებმა სამხრეთ იტალიასა და სიცილიაში სამეფო შექმნეს.
+? რა შეცვალა 1066 წელმა ინგლისში?
+! ახალი დიდგვაროვნები ნორმანდიიდან მოვიდნენ, მეფის ძალაუფლება გაძლიერდა, 1086 წელს ქვეყანა აღწერეს („განკითხვის დღის წიგნი“), ინგლისურ ენაში კი ათასობით ფრანგული სიტყვა შევიდა.`,
+`# Why the peoples moved
+- The attack of the Huns pushed other tribes to the west, like dominoes.
+- The climate became colder, the population grew and new land was needed.
+- The rich provinces of Rome were badly defended.
+In 378 the Visigoths defeated the emperor Valens at Adrianople. In 451 Romans and Visigoths together stopped Attila on the Catalaunian Plains.
+|Tribe|Where it settled
+|Visigoths|Spain
+|Ostrogoths|Italy, King Theodoric
+|Vandals|North Africa
+|Franks|Gaul
+|Angles and Saxons|Britain
+|Lombards|Italy from 568 (Lombardy)
+# The meaning of the seven councils
+The councils met to define Christian teaching and to keep unity. The Nicene Creed comes from them. After Chalcedon the churches divided: the Armenian and Coptic churches and a part of the Syrian one did not accept the decision. At the beginning of the 7th century, in the time of Catholicos Kirion, the Church of Kartli finally took the side of Chalcedon and separated from the Armenian Church.
+# The Vikings were not only raiders
+- They traded from the Baltic Sea to Constantinople (“the way from the Varangians to the Greeks”).
+- They settled in Iceland and Greenland, and Leif Erikson reached America in about 1000.
+- The Normans created a kingdom in southern Italy and Sicily.
+? What did 1066 change in England?
+! New nobles came from Normandy, the king's power grew, in 1086 the country was described in the “Domesday Book”, and thousands of French words entered the English language.`],
+17:[`# კარლოს V-ის იმპერია
+მის სამფლობელოებში „მზე არ ჩადიოდა“: ესპანეთი, ნიდერლანდები, ავსტრია, იტალიის ნაწილი, ამერიკის კოლონიები. ასეთი დიდი ქვეყნის მართვა ძნელი იყო. 1555 წელს აუგსბურგის ზავმა დაადგინა: ვისიც მიწაა, იმისია სარწმუნოება. 1556 წელს კარლოსი ტახტიდან გადადგა და სამფლობელო ძმასა (ფერდინანდი) და შვილს (ფილიპე II) გაუნაწილა.
+# როგორ დაიწყო ნიდერლანდების აჯანყება
+1566 წელს პროტესტანტებმა ეკლესიებში ხატები დაამსხვრიეს. ფილიპემ ჰერცოგი ალბა გაგზავნა, რომელმაც ათასზე მეტი ადამიანი სიკვდილით დასაჯა. სისასტიკემ აჯანყება კიდევ უფრო გააძლიერა. ლეიდენის ალყა (1574) დამბების გახსნით მოხსნეს: წყალმა ესპანელები უკან დაახევინა.
+# ოქროს ხანა
+XVII საუკუნეში ჰოლანდია მსოფლიო ვაჭრობის ცენტრი იყო: აღმოსავლეთ ინდოეთის კომპანია (1602), ამსტერდამის ბირჟა, მხატვრები რემბრანდტი და ვერმეერი.
+# განმანათლებლობა და ხელისუფლება
+|იდეა|სად ვხედავთ დღეს
+|ხელისუფლების დანაწილება|პარლამენტი, მთავრობა, სასამართლო
+|ბუნებითი უფლებები|ადამიანის უფლებების კანონები
+|სიტყვის თავისუფლება|თავისუფალი პრესა
+|ხალხის სუვერენიტეტი|არჩევნები
+„განათლებული აბსოლუტიზმი“: ფრიდრიხ II პრუსიაში, იოსებ II ავსტრიაში და ეკატერინე II რუსეთში რეფორმებს ატარებდნენ, მაგრამ ძალაუფლებას არ თმობდნენ.
+# შედარება
+? რით განსხვავდება ლოკისა და ჰობსის აზრი სახელმწიფოზე?
+! ჰობსის აზრით, ხალხმა ძალაუფლება ძლიერ მმართველს უნდა გადასცეს, რომ ქაოსი აიცილოს. ლოკის აზრით, თუ მმართველი უფლებებს არღვევს, ხალხს მისი შეცვლა შეუძლია.
+= ნიდერლანდების რევოლუცია ხშირად პირველ წარმატებულ ბურჟუაზიულ რევოლუციად ითვლება: ვაჭრებმა და ქალაქებმა მეფის ძალაუფლება დაამარცხეს.`,
+`# The empire of Charles V
+“The sun never set” on his lands: Spain, the Netherlands, Austria, a part of Italy, colonies in America. Such a large state was hard to rule. In 1555 the Peace of Augsburg decided that the ruler of a land chooses its religion. In 1556 Charles gave up the throne and divided his lands between his brother (Ferdinand) and his son (Philip II).
+# How the Dutch revolt began
+In 1566 Protestants smashed images in churches. Philip sent the Duke of Alba, who executed more than a thousand people. The cruelty made the revolt even stronger. The siege of Leiden (1574) was ended by opening the dykes: the water forced the Spaniards back.
+# The Golden Age
+In the 17th century Holland was the centre of world trade: the East India Company (1602), the Amsterdam stock exchange, the painters Rembrandt and Vermeer.
+# The Enlightenment and power
+|Idea|Where we see it today
+|separation of powers|parliament, government, courts
+|natural rights|human rights laws
+|freedom of speech|a free press
+|the sovereignty of the people|elections
+“Enlightened absolutism”: Frederick II in Prussia, Joseph II in Austria and Catherine II in Russia made reforms but did not give up their power.
+# Comparing
+? How do the ideas of Locke and Hobbes about the state differ?
+! Hobbes thought that people should give power to a strong ruler to avoid chaos. Locke thought that if a ruler breaks their rights, the people can replace him.
+= The Dutch Revolution is often seen as the first successful bourgeois revolution: merchants and towns defeated the power of a king.`],
+18:[`# ორი სამყარო ერთ ქვეყანაში
+1860 წელს აშშ-ში დაახლოებით 31 მილიონი ადამიანი ცხოვრობდა, მათგან თითქმის 4 მილიონი მონა იყო. სამხრეთი ბამბას ჰყიდდა ინგლისში, ჩრდილოეთი კი თავის ქარხნებს იმპორტისგან იცავდა მაღალი ბაჟით. ამიტომ ეკონომიკური ინტერესებიც ერთმანეთს ეწინააღმდეგებოდა.
+# ნაბიჯები ომამდე
+|წელი|მოვლენა
+|1820|მისურის კომპრომისი: საზღვარი მონურ და თავისუფალ ტერიტორიებს შორის
+|1852|ჰარიეტ ბიჩერ-სტოუს „ბიძია თომას ქოხი“
+|1857|დრედ სკოტის საქმე: სასამართლომ მონას მოქალაქის უფლება არ აღიარა
+|1859|ჯონ ბრაუნის თავდასხმა
+|1861, 12 აპრილი|გასროლა ფორტ სამტერზე
+# რატომ გაიმარჯვა ჩრდილოეთმა
+- მოსახლეობა ორჯერ მეტი იყო.
+- ქარხნებისა და რკინიგზის უმეტესობა მას ჰქონდა.
+- ფლოტმა სამხრეთის ნავსადგურები დაბლოკა.
+- გენერლები გრანტი და შერმანი. სამხრეთს რობერტ ლი მეთაურობდა, ნიჭიერი სარდალი.
+ომში 600 000-ზე მეტი ადამიანი დაიღუპა: აშშ-ის ისტორიაში ყველაზე სისხლიანი ომი.
+# გეტისბერგის სიტყვა
+1863 წლის ნოემბერში ლინკოლნმა დაახლოებით ორწუთიანი სიტყვა წარმოთქვა დემოკრატიაზე, რომელსაც ხალხი ქმნის და რომელიც ხალხს ემსახურება.
+# შემდეგ
+|შესწორება|რა მოიტანა
+|მე-13 (1865)|მონობის გაუქმება
+|მე-14 (1868)|მოქალაქეობა და კანონის წინაშე თანასწორობა
+|მე-15 (1870)|ხმის უფლება რასის მიუხედავად
+რეკონსტრუქციის დასრულების შემდეგ (1877) სამხრეთის შტატებმა სეგრეგაციის კანონები შემოიღეს.
+? რატომ არ დაიწყო ლინკოლნმა ომი მონობის გაუქმებით?
+! თავიდან მისი მთავარი მიზანი ქვეყნის ერთიანობა იყო. მონობის გაუქმება 1863 წელს მორალურ მიზნადაც იქცა და სამხრეთიც დაასუსტა.`,
+`# Two worlds in one country
+In 1860 about 31 million people lived in the USA, and almost 4 million of them were slaves. The South sold cotton to England, while the North protected its factories from imports with high tariffs. So their economic interests were opposite too.
+# Steps to war
+|Year|Event
+|1820|the Missouri Compromise: a line between slave and free territories
+|1852|“Uncle Tom's Cabin” by Harriet Beecher Stowe
+|1857|the Dred Scott case: the court did not accept a slave as a citizen
+|1859|John Brown's raid
+|1861, 12 April|the shots at Fort Sumter
+# Why the North won
+- Its population was twice as large.
+- It had most of the factories and railways.
+- Its navy blocked the ports of the South.
+- The generals Grant and Sherman. The South was led by Robert E. Lee, a gifted commander.
+More than 600 000 people died: it was the bloodiest war in the history of the USA.
+# The Gettysburg Address
+In November 1863 Lincoln gave a speech of about two minutes about a democracy that is made by the people and serves the people.
+# Afterwards
+|Amendment|What it brought
+|13th (1865)|the end of slavery
+|14th (1868)|citizenship and equality before the law
+|15th (1870)|the right to vote whatever the race
+After Reconstruction ended (1877) the southern states brought in segregation laws.
+? Why did Lincoln not start the war with the end of slavery?
+! At first his main aim was the unity of the country. In 1863 the end of slavery became a moral aim too, and it also weakened the South.`],
+19:[`# რა საერთო აქვს ტოტალიტარულ რეჟიმებს
+- ერთი პარტია და ერთი ბელადი, რომლის კულტსაც ქმნიან.
+- საიდუმლო პოლიცია: გესტაპო გერმანიაში, ოგპუ და ნკვდ სსრკ-ში.
+- პროპაგანდა, ცენზურა, ახალგაზრდული ორგანიზაციები.
+- მტრის ხატი: ნაცისტებისთვის ებრაელები, სსრკ-ში „კულაკები“ და „ხალხის მტრები“.
+|ნიშანი|ნაციზმი|სტალინიზმი
+|იდეა|რასა და „სასიცოცხლო სივრცე“|კლასობრივი ბრძოლა
+|საკუთრება|კერძო რჩება, სახელმწიფო აკონტროლებს|სახელმწიფო და კოლმეურნეობა
+# დიდი დეპრესია და „ახალი კურსი“
+1929 წლის ოქტომბერში ნიუ-იორკის ბირჟა დაეცა. აშშ-ში ყოველი მეოთხე მუშა უმუშევარი დარჩა. რუზველტის „ახალმა კურსმა“ (1933) სახელმწიფო სამუშაოები, ბანკების კონტროლი და პენსიები შემოიღო.
+# საქართველო: ბრძოლა ცენტრთან
+1922 წელს „ქართული საქმე“: ქართველი კომუნისტების ნაწილი ითხოვდა, რომ საქართველო კავშირში პირდაპირ შესულიყო და არა ამიერკავკასიის ფედერაციით. სტალინმა და ორჯონიკიძემ ისინი დაამარცხეს. ფედერაცია 1936 წელს გაუქმდა.
+# 1924 წლის აჯანყების მსვლელობა
+|თარიღი|მოვლენა
+|28 აგვისტო|ჭიათურაში ნაადრევად იწყება
+|შემდეგი დღეები|ბრძოლები გურიაში, კახეთში, ქართლში
+|სექტემბერი|დამარცხება, ათასობით ადამიანის დახვრეტა
+ქაქუცა ჩოლოყაშვილი საფრანგეთში გაემგზავრა, სადაც 1930 წელს გარდაიცვალა. მისი ნეშტი 2005 წელს სამშობლოში დაბრუნდა.
+# დიდი ტერორის მექანიზმი
+„სამეული“ განაჩენს სასამართლოს გარეშე, წუთებში გამოიტანდა. მოსკოვიდან „ლიმიტები“ მოდიოდა: რამდენი ადამიანი უნდა დაეპატიმრებინათ. საქართველოში მაშინ პარტიას ლავრენტი ბერია ხელმძღვანელობდა.
+? რატომ დევნიდნენ მწერლებს?
+! მწერალს ხალხზე გავლენა ჰქონდა და დამოუკიდებელ აზრს ავრცელებდა. რეჟიმს მხოლოდ მორჩილი ხელოვნება სჭირდებოდა.`,
+`# What totalitarian regimes have in common
+- One party and one leader, around whom a cult is built.
+- Secret police: the Gestapo in Germany, the OGPU and NKVD in the USSR.
+- Propaganda, censorship, youth organisations.
+- The image of an enemy: Jews for the Nazis, “kulaks” and “enemies of the people” in the USSR.
+|Feature|Nazism|Stalinism
+|idea|race and “living space”|class struggle
+|property|stays private, the state controls it|the state and collective farms
+# The Great Depression and the “New Deal”
+In October 1929 the New York stock exchange crashed. In the USA every fourth worker was without a job. Roosevelt's “New Deal” (1933) brought public works, control of banks and pensions.
+# Georgia: a struggle with the centre
+The “Georgian affair” of 1922: some Georgian communists demanded that Georgia join the Union directly and not through the Transcaucasian Federation. Stalin and Orjonikidze defeated them. The federation was abolished in 1936.
+# The course of the uprising of 1924
+|Date|Event
+|28 August|it starts too early in Chiatura
+|the next days|fighting in Guria, Kakheti, Kartli
+|September|defeat, thousands of people are shot
+Kakutsa Cholokashvili left for France, where he died in 1930. His remains came home in 2005.
+# How the Great Terror worked
+A “troika” gave sentences in minutes without a court. “Limits” came from Moscow: how many people had to be arrested. Lavrentiy Beria led the party in Georgia at that time.
+? Why were writers persecuted?
+! A writer had influence on people and spread independent thought. The regime needed only obedient art.`],
+20:[`# განდის გზა
+„სატიაგრაჰა“ ნიშნავს არაძალადობრივ წინააღმდეგობას: ბოიკოტი, უსამართლო კანონის დარღვევა, მშვიდობიანი მსვლელობა. 1930 წლის „მარილის ლაშქრობისას“ განდიმ დაახლოებით 390 კმ გაიარა და მარილი ზღვის წყლიდან მოიპოვა, რადგან ბრიტანეთს მარილზე მონოპოლია ჰქონდა. 1947 წელს ინდოეთი ორად გაიყო; გადასახლებისა და ძალადობისას ასიათასობით ადამიანი დაიღუპა. განდი 1948 წელს მოკლეს.
+# კოლონიების შემდეგ
+|პრობლემა|მიზეზი
+|სახელმწიფოს შიგნით კონფლიქტი|საზღვრები ევროპელებმა ხაზებით დახაზეს
+|სიღარიბე|ეკონომიკა ერთ ნედლეულზე იყო დამოკიდებული
+|დიქტატურა|სუსტი ინსტიტუტები, „ცივი ომის“ მხარეების ჩარევა
+1961 წელს მიუმხრობლობის მოძრაობა შეიქმნა: ნერუ, ტიტო, ნასერი. სამხრეთ აფრიკაში აპარტეიდი 1990-იანების დასაწყისამდე გაგრძელდა, 1994 წელს კი ნელსონ მანდელა პრეზიდენტი გახდა.
+# უნგრეთი დღეების მიხედვით
+|თარიღი|მოვლენა
+|23 ოქტომბერი 1956|სტუდენტების დემონსტრაცია ბუდაპეშტში
+|1 ნოემბერი|იმრე ნადი ნეიტრალიტეტს აცხადებს
+|4 ნოემბერი|საბჭოთა ტანკების შემოჭრა
+დაახლოებით 2500 უნგრელი დაიღუპა, 200 000 კი ქვეყნიდან გაიქცა. იმრე ნადი 1958 წელს სიკვდილით დასაჯეს.
+# პრაღა
+ალექსანდრ დუბჩეკს „სოციალიზმი ადამიანური სახით“ უნდოდა. 1968 წლის 20–21 აგვისტოს ღამით შემოიჭრა ჯარი. 1969 წელს სტუდენტმა იან პალახმა პროტესტის ნიშნად თავი გაწირა. ამის შემდეგ ლაპარაკობდნენ „ბრეჟნევის დოქტრინაზე“: სსრკ-ს უფლება აქვს, სოციალისტურ ქვეყანაში ჩაერიოს.
+# გამარჯვება, რომელიც მოგვიანებით მოვიდა
+- 1980: პოლონეთში იქმნება „სოლიდარობა“, ლიდერი ლეხ ვალენსა.
+- 1989: „ხავერდოვანი რევოლუცია“ ჩეხოსლოვაკიაში, პრეზიდენტი ვაცლავ ჰაველი.
+? რატომ არ ჩაერია დასავლეთი 1956 წელს?
+! ბირთვული ომის საფრთხე იყო, თანაც იმ კვირებში ბრიტანეთი და საფრანგეთი სუეცის კრიზისით იყვნენ დაკავებული.`,
+`# Gandhi's way
+“Satyagraha” means non-violent resistance: a boycott, breaking an unjust law, a peaceful march. In the “Salt March” of 1930 Gandhi walked about 390 km and took salt from sea water, because Britain had a monopoly on salt. In 1947 India was divided in two; hundreds of thousands of people died in the migration and violence. Gandhi was murdered in 1948.
+# After the colonies
+|Problem|Cause
+|conflict inside a state|Europeans had drawn the borders as lines on a map
+|poverty|the economy depended on one raw material
+|dictatorship|weak institutions, interference by both sides of the Cold War
+In 1961 the Non-Aligned Movement was created: Nehru, Tito, Nasser. In South Africa apartheid lasted until the early 1990s, and in 1994 Nelson Mandela became president.
+# Hungary by days
+|Date|Event
+|23 October 1956|a student demonstration in Budapest
+|1 November|Imre Nagy declares neutrality
+|4 November|Soviet tanks invade
+About 2500 Hungarians died and 200 000 fled the country. Imre Nagy was executed in 1958.
+# Prague
+Alexander Dubček wanted “socialism with a human face”. The troops invaded on the night of 20–21 August 1968. In 1969 the student Jan Palach gave his life in protest. After this people spoke of the “Brezhnev Doctrine”: the USSR has the right to interfere in a socialist country.
+# A victory that came later
+- 1980: “Solidarity” is created in Poland, its leader is Lech Wałęsa.
+- 1989: the “Velvet Revolution” in Czechoslovakia, President Václav Havel.
+? Why did the West not interfere in 1956?
+! There was the danger of nuclear war, and in those weeks Britain and France were busy with the Suez crisis.`]
+});
+// lessons/english-extra.js
+longerLessons("english",{
+1:[`# -s დაბოლოების წესები
+|ზმნა|he, she, it|წესი
+|play|plays|უბრალოდ -s
+|watch, go, wash|watches, goes, washes|ბოლოში ch, sh, s, x, o: -es
+|study|studies|თანხმოვანი + y: -ies
+|have|has|გამონაკლისი
+# -ing დაბოლოების წესები
+- make → making: ბოლო e იკარგება.
+- run → running: მოკლე ზმნაში ბოლო თანხმოვანი ორმაგდება.
+- lie → lying.
+# სად დგას usually და always
+ჩვეულებრივი ზმნის წინ, მაგრამ be ზმნის შემდეგ.
+- I always get up at seven.
+- He is always late.
+# Continuous სხვა მნიშვნელობით
+- დროებითი: I'm staying with my aunt this week.
+- ცვლილება: The weather is getting colder.
+# ერთი ზმნა, ორი მნიშვნელობა
+|Simple|Continuous
+|I think it is right. (აზრი)|I'm thinking about the exam. (ფიქრის პროცესი)
+|She has a car. (აქვს)|She is having lunch. (ჭამს)
+? Listen! Somebody ___ (sing) in the next room.
+! is singing: Listen! გვეუბნება, რომ მოქმედება ახლა ხდება.
+? Water ___ (boil) at 100 °C.
+! boils: ეს ფაქტია.
+= კითხვაში does უკვე შეიცავს -s-ს: Does he work? და არა Does he works?`,
+`# Rules for the -s ending
+|Verb|he, she, it|Rule
+|play|plays|just -s
+|watch, go, wash|watches, goes, washes|after ch, sh, s, x, o: -es
+|study|studies|consonant + y: -ies
+|have|has|an exception
+# Rules for the -ing ending
+- make → making: the last e disappears.
+- run → running: in a short verb the last consonant is doubled.
+- lie → lying.
+# Where usually and always go
+Before an ordinary verb, but after the verb be.
+- I always get up at seven.
+- He is always late.
+# Other meanings of the Continuous
+- Temporary: I'm staying with my aunt this week.
+- A change: The weather is getting colder.
+# One verb, two meanings
+|Simple|Continuous
+|I think it is right. (an opinion)|I'm thinking about the exam. (a process)
+|She has a car. (possession)|She is having lunch. (eating)
+? Listen! Somebody ___ (sing) in the next room.
+! is singing: Listen! tells us that the action is happening now.
+? Water ___ (boil) at 100 °C.
+! boils: this is a fact.
+= In a question does already has the -s: Does he work? not Does he works?`],
+2:[`# -ed დაბოლოება
+- live → lived, stop → stopped, study → studied, play → played.
+# კიდევ არაწესიერი ზმნები
+|I|II|III|თარგმანი
+|come|came|come|მოსვლა
+|do|did|done|კეთება
+|eat|ate|eaten|ჭამა
+|find|found|found|პოვნა
+|get|got|got|მიღება
+|give|gave|given|მიცემა
+|know|knew|known|ცოდნა
+|leave|left|left|წასვლა, დატოვება
+|make|made|made|კეთება
+|say|said|said|თქმა
+|speak|spoke|spoken|ლაპარაკი
+|take|took|taken|აღება
+|tell|told|told|მოყოლა
+|think|thought|thought|ფიქრი
+|cut|cut|cut|ჭრა
+# ორი დროის შედარება
+|წინადადება|მნიშვნელობა
+|When he came, we had dinner.|ჯერ მოვიდა, მერე ვივახშმეთ
+|When he came, we were having dinner.|მოსვლისას უკვე ვვახშმობდით
+# ამბის მოყოლა
+Past Continuous სურათს ხატავს, Past Simple მოვლენებს ყვება: The sun was shining and people were walking in the park. Suddenly a dog jumped into the lake.
+? What ___ you ___ at eight o'clock yesterday evening? (do)
+! were ... doing: კონკრეტულ წამს რა მიმდინარეობდა.
+? She ___ (not / come) to school yesterday.
+! didn't come. შეცდომაა didn't came.
+= was: I, he, she, it. were: you, we, they.`,
+`# The -ed ending
+- live → lived, stop → stopped, study → studied, play → played.
+# More irregular verbs
+|I|II|III|Used for
+|come|came|come|moving towards us
+|do|did|done|an action
+|eat|ate|eaten|food
+|find|found|found|something lost
+|get|got|got|receiving
+|give|gave|given|a present
+|know|knew|known|facts
+|leave|left|left|going away
+|make|made|made|creating
+|say|said|said|words
+|speak|spoke|spoken|a language
+|take|took|taken|picking up
+|tell|told|told|a story
+|think|thought|thought|ideas
+|cut|cut|cut|a knife
+# Comparing the two tenses
+|Sentence|Meaning
+|When he came, we had dinner.|first he came, then we ate
+|When he came, we were having dinner.|we were already eating when he came
+# Telling a story
+The Past Continuous paints the picture, the Past Simple tells the events: The sun was shining and people were walking in the park. Suddenly a dog jumped into the lake.
+? What ___ you ___ at eight o'clock yesterday evening? (do)
+! were ... doing: what was in progress at an exact moment.
+? She ___ (not / come) to school yesterday.
+! didn't come. It is a mistake to say didn't came.
+= was: I, he, she, it. were: you, we, they.`],
+3:[`# სად დგას სიტყვა
+|სიტყვა|ადგილი|მაგალითი
+|already, just, ever, never|have-სა და ზმნას შორის|I have already done it.
+|yet|ბოლოში, კითხვასა და უარყოფაში|Have you finished yet?
+|before, so far|ბოლოში|I haven't been here before.
+# been თუ gone
+- He has been to Paris: იყო და დაბრუნდა.
+- He has gone to Paris: წავიდა და ახლა იქ არის.
+# Past Simple თუ Present Perfect
+|Past Simple|Present Perfect
+|I lost my key yesterday.|I have lost my key. (ახლაც არ მაქვს)
+|When did you go to Rome?|Have you ever been to Rome?
+|She lived here for ten years. (აღარ ცხოვრობს)|She has lived here for ten years. (ახლაც ცხოვრობს)
+? How long ___ you ___ Ana? (know)
+! have ... known: ახლაც ვიცნობთ. know Continuous-ში არ გვხვდება.
+? It's the best book I ___ ever ___. (read)
+! have ... read: უმაღლესი ხარისხის შემდეგ ხშირად Present Perfect მოდის.
+# Past Perfect-ის გასაღები სიტყვები
+by the time, before, after, already: By the time I got to school, the lesson had started.
+? He was sad because he ___ his dog. (lose)
+! had lost: ჯერ დაკარგა, მერე მოიწყინა.
+= კითხვა When...? Present Perfect-თან არ გამოიყენება: When did you see it?`,
+`# Where the word goes
+|Word|Place|Example
+|already, just, ever, never|between have and the verb|I have already done it.
+|yet|at the end, in questions and negatives|Have you finished yet?
+|before, so far|at the end|I haven't been here before.
+# been or gone
+- He has been to Paris: he went and came back.
+- He has gone to Paris: he left and is there now.
+# Past Simple or Present Perfect
+|Past Simple|Present Perfect
+|I lost my key yesterday.|I have lost my key. (I still don't have it)
+|When did you go to Rome?|Have you ever been to Rome?
+|She lived here for ten years. (she doesn't now)|She has lived here for ten years. (she still does)
+? How long ___ you ___ Ana? (know)
+! have ... known: we still know her. know is not used in the Continuous.
+? It's the best book I ___ ever ___. (read)
+! have ... read: the Present Perfect often follows a superlative.
+# Key words for the Past Perfect
+by the time, before, after, already: By the time I got to school, the lesson had started.
+? He was sad because he ___ his dog. (lose)
+! had lost: first he lost it, then he was sad.
+= The question When...? is not used with the Present Perfect: When did you see it?`],
+4:[`# will კიდევ როდის გვჭირდება
+|სიტუაცია|მაგალითი
+|დაპირება|I will always help you.
+|შეთავაზება|I'll carry your bag.
+|იმ წამს მიღებული გადაწყვეტილება|It's cold. I'll close the window.
+|აზრი მომავალზე|I'm sure she will pass.
+# განრიგი აწმყო დროში
+მატარებელი, ფილმი, გაკვეთილი: The train leaves at 9:15 tomorrow. The film starts at eight.
+# ერთი სიტუაცია სამი ფორმით
+- I'm going to visit Batumi this summer: ასე მინდა და დაგეგმილი მაქვს.
+- I'm flying to Batumi on Friday: ბილეთი უკვე ნაყიდია.
+- Maybe I'll visit Batumi: ჯერ არ გადამიწყვეტია.
+? The phone is ringing. — OK, I ___ it. (answer)
+! will answer: ახლავე გადაწყვიტა.
+? Look at that car! It ___! (crash)
+! is going to crash: ნიშანი უკვე ჩანს.
+? We'll start when everybody ___ here. (be)
+! is: when-ის შემდეგ აწმყო დრო.
+# when კითხვაში
+თუ when კითხვას სვამს, will შესაძლებელია: When will you come? მაგრამ: I'll call when I come.
+# Future Continuous
+= will be + -ing
+This time tomorrow I will be flying to London: ხვალ ამ დროს მოქმედება მიმდინარე იქნება.
+= shall მხოლოდ შეთავაზებისას: Shall we go? Shall I help you?`,
+`# When else we need will
+|Situation|Example
+|a promise|I will always help you.
+|an offer|I'll carry your bag.
+|a decision made at that moment|It's cold. I'll close the window.
+|an opinion about the future|I'm sure she will pass.
+# A timetable in the present
+Trains, films, lessons: The train leaves at 9:15 tomorrow. The film starts at eight.
+# One situation in three forms
+- I'm going to visit Batumi this summer: I want it and have planned it.
+- I'm flying to Batumi on Friday: the ticket is already bought.
+- Maybe I'll visit Batumi: I haven't decided yet.
+? The phone is ringing. — OK, I ___ it. (answer)
+! will answer: the person decided just now.
+? Look at that car! It ___! (crash)
+! is going to crash: we already see the sign.
+? We'll start when everybody ___ here. (be)
+! is: a present form after when.
+# when in a question
+If when asks a question, will is possible: When will you come? But: I'll call when I come.
+# Future Continuous
+= will be + -ing
+This time tomorrow I will be flying to London: the action will be in progress at that time tomorrow.
+= shall is used only for offers and suggestions: Shall we go? Shall I help you?`],
+5:[`# გარდაქმნა სამ ნაბიჯად
+- იპოვეთ ობიექტი: They sell tickets here → tickets.
+- შეარჩიეთ be იმავე დროში: sell აწმყოა, tickets მრავლობითი: are.
+- დაუმატეთ მესამე ფორმა: Tickets are sold here.
+|Active|Passive
+|They are building a school.|A school is being built.
+|Someone stole my bike.|My bike was stolen.
+|They have cancelled the match.|The match has been cancelled.
+|We will finish the work.|The work will be finished.
+|You can buy it online.|It can be bought online.
+|They were repairing the road.|The road was being repaired.
+# by, with, თუ არაფერი
+- by: ვინ გააკეთა. The novel was written by Orwell.
+- with: რითი. The door was opened with a key.
+- თუ შემსრულებელი უცნობი ან უმნიშვნელოა, არაფერს ვწერთ.
+# კითხვა და უარყოფა
+- Was the letter sent? When was the bridge built?
+- The room hasn't been cleaned yet.
+? The Mona Lisa ___ (paint) by Leonardo.
+! was painted: ნახატი თავად არ ხატავს, წარსულია.
+? This medicine must ___ (keep) in a cool place.
+! be kept: მოდალური ზმნის შემდეგ be + მესამე ფორმა.
+# რომელ ზმნებს არ აქვს ვნებითი
+happen, arrive, die, sleep, go: The accident happened yesterday და არა was happened.
+= I was born in 2009: born ყოველთვის was ან were ზმნით იწერება.`,
+`# Changing it in three steps
+- Find the object: They sell tickets here → tickets.
+- Choose be in the same tense: sell is present, tickets is plural: are.
+- Add the third form: Tickets are sold here.
+|Active|Passive
+|They are building a school.|A school is being built.
+|Someone stole my bike.|My bike was stolen.
+|They have cancelled the match.|The match has been cancelled.
+|We will finish the work.|The work will be finished.
+|You can buy it online.|It can be bought online.
+|They were repairing the road.|The road was being repaired.
+# by, with or nothing
+- by: who did it. The novel was written by Orwell.
+- with: the tool. The door was opened with a key.
+- If the person is unknown or not important, we write nothing.
+# Questions and negatives
+- Was the letter sent? When was the bridge built?
+- The room hasn't been cleaned yet.
+? The Mona Lisa ___ (paint) by Leonardo.
+! was painted: the picture does not paint, and it is the past.
+? This medicine must ___ (keep) in a cool place.
+! be kept: after a modal verb we use be + third form.
+# Verbs with no passive
+happen, arrive, die, sleep, go: The accident happened yesterday, not was happened.
+= I was born in 2009: born always goes with was or were.`],
+6:[`# მესამე ტიპი: წარსული, რომელსაც ვეღარ შევცვლით
+= If + had + მესამე ფორმა, would have + მესამე ფორმა
+- If I had studied, I would have passed. სინამდვილეში არ ვისწავლე და ვერ ჩავაბარე.
+? If she ___ (leave) earlier, she wouldn't have missed the bus.
+! had left: მთავარ ნაწილში wouldn't have missed არის, ამიტომ მესამე ტიპია.
+# ერთი იდეა სამ დროში
+|ტიპი|წინადადება|რას ვგულისხმობთ
+|I|If I have time, I will help you.|შეიძლება მექნება
+|II|If I had time, I would help you.|ახლა არ მაქვს
+|III|If I had had time, I would have helped you.|მაშინ არ მქონდა
+# მძიმე
+if ნაწილი წინ თუ დგას, მძიმე გვჭირდება: If it rains, we'll stay. ბოლოში არ გვჭირდება: We'll stay if it rains.
+# will-ის ნაცვლად
+პირველ ტიპში შეიძლება იყოს can, may, should ან ბრძანება: If you see Nino, tell her to call me.
+# wish წარსულზე
+|წინადადება|მნიშვნელობა
+|I wish I knew the answer.|ახლა არ ვიცი
+|I wish I had known the answer.|მაშინ არ ვიცოდი
+|I wish it would stop raining.|მინდა, შეწყდეს
+# if თუ when
+- When I get home, I'll eat: აუცილებლად მივალ.
+- If I get home early, I'll cook: არ ვიცი, მივალ თუ არა ადრე.
+? I'll be angry unless you ___ me the truth. (tell)
+! tell: unless-ის შემდეგ აწმყო დროა და უარყოფა აღარ გვჭირდება.
+= If I were you, I would... რჩევის ყველაზე გავრცელებული ფორმაა.`,
+`# Type III: a past that we can no longer change
+= If + had + third form, would have + third form
+- If I had studied, I would have passed. In fact I didn't study and didn't pass.
+? If she ___ (leave) earlier, she wouldn't have missed the bus.
+! had left: the main part has wouldn't have missed, so it is type III.
+# One idea in three times
+|Type|Sentence|What we mean
+|I|If I have time, I will help you.|maybe I will have it
+|II|If I had time, I would help you.|I don't have it now
+|III|If I had had time, I would have helped you.|I didn't have it then
+# The comma
+If the if part comes first, we need a comma: If it rains, we'll stay. At the end we don't: We'll stay if it rains.
+# Instead of will
+In type I we can use can, may, should or an order: If you see Nino, tell her to call me.
+# wish about the past
+|Sentence|Meaning
+|I wish I knew the answer.|I don't know it now
+|I wish I had known the answer.|I didn't know it then
+|I wish it would stop raining.|I want it to stop
+# if or when
+- When I get home, I'll eat: I will certainly get there.
+- If I get home early, I'll cook: I don't know if it will be early.
+? I'll be angry unless you ___ me the truth. (tell)
+! tell: after unless we use the present, and no negative is needed.
+= If I were you, I would... is the most common way to give advice.`],
+7:[`# მოდალური ზმნა სხვა დროში
+|ახლა|წარსულში|მომავალში
+|can swim|could swim|will be able to swim
+|must go|had to go|will have to go
+|needn't go|didn't have to go|won't have to go
+? Yesterday I ___ get up at five. (must)
+! had to: must-ს წარსული ფორმა არ აქვს.
+# could თუ was able to
+- could: ზოგადი უნარი. She could read at four.
+- was able to: ერთხელ მოახერხა. The door was locked, but he was able to get out.
+# თავაზიანობის კიბე
+Can you help me? → Could you help me? → Would you mind helping me? რაც უფრო მარჯვნივ, მით თავაზიანი.
+# ვარაუდი წარსულზე
+|ფორმა|რამდენად ვართ დარწმუნებული
+|must have + III|თითქმის დარწმუნებული
+|may / might have + III|შესაძლებელია
+|can't have + III|შეუძლებელია
+? The street is wet. It ___ last night. (rain)
+! must have rained: კვალს ვხედავთ და თითქმის დარწმუნებული ვართ.
+? She ___ have seen us: she didn't say hello. (might not / must)
+! might not: შესაძლოა, ვერ დაგვინახა.
+# should და ought to
+ერთი მნიშვნელობა აქვს, მაგრამ ought-ს to სჭირდება: You ought to rest.
+# had better
+You had better hurry: „აჯობებს, იჩქარო“, თორემ ცუდი შედეგი იქნება. ზმნა to-ს გარეშეა.
+= მოდალურ ზმნას არასოდეს აქვს -s და კითხვაში do არ სჭირდება: Can she...? და არა Does she can...?`,
+`# Modal verbs in other tenses
+|Now|In the past|In the future
+|can swim|could swim|will be able to swim
+|must go|had to go|will have to go
+|needn't go|didn't have to go|won't have to go
+? Yesterday I ___ get up at five. (must)
+! had to: must has no past form.
+# could or was able to
+- could: a general ability. She could read at four.
+- was able to: managed to do it once. The door was locked, but he was able to get out.
+# The ladder of politeness
+Can you help me? → Could you help me? → Would you mind helping me? The further right, the more polite.
+# Guessing about the past
+|Form|How sure we are
+|must have + III|almost sure
+|may / might have + III|it is possible
+|can't have + III|it is impossible
+? The street is wet. It ___ last night. (rain)
+! must have rained: we see the signs and are almost sure.
+? She ___ have seen us: she didn't say hello. (might not / must)
+! might not: perhaps she didn't see us.
+# should and ought to
+They mean the same, but ought needs to: You ought to rest.
+# had better
+You had better hurry: it is a good idea, or there will be a bad result. The verb has no to.
+= A modal verb never has -s and needs no do in a question: Can she...? not Does she can...?`],
+8:[`# the ადგილების სახელებთან
+|the გვჭირდება|the არ გვჭირდება
+|მდინარეები: the Mtkvari, the Nile|ქალაქები: Tbilisi, London
+|ზღვები, ოკეანეები: the Black Sea|ტბები: Lake Ritsa
+|მთაგრეხილები: the Caucasus|ცალკეული მთა: Kazbek, Everest
+|მრავლობითი ქვეყნები: the Netherlands|ქუჩები: Rustaveli Avenue
+# მყარი გამოთქმები
+- the-ს გარეშე: at home, at school, go to bed, at night, by car, next week.
+- the-თი: in the morning, play the guitar, go to the cinema, the same, the first.
+- a-თი: have a headache, in a hurry, once a week, What a day!
+# უთვლადი სიტყვები, რომლებიც ქართულად ითვლება
+advice, information, news, homework, money, furniture, luggage, hair. ვამბობთ a piece of advice და The news is good.
+? Can you give me ___ information? (an / some)
+! some: information უთვლადია.
+? We have ___ milk, enough for breakfast. (little / a little)
+! a little: ცოტა არის, მაგრამ საკმარისია.
+# a lot of, plenty of, too many
+- a lot of ორივე სახის სიტყვასთან მუშაობს: a lot of friends, a lot of time.
+- too many cars, too much noise: ზედმეტად ბევრი.
+# both, either, neither
+- both + მრავლობითი: Both answers are right.
+- either: ან ერთი, ან მეორე. neither: არც ერთი: Neither answer is right.
+? ___ of my parents speaks German. (Both / Neither)
+! Neither: ზმნა მხოლობითშია (speaks). both-ის შემდეგ speak იქნებოდა.
+= each და every მხოლობით ზმნას ითხოვს: Every student has a book.`,
+`# the with names of places
+|We need the|We don't need the
+|rivers: the Mtkvari, the Nile|cities: Tbilisi, London
+|seas, oceans: the Black Sea|lakes: Lake Ritsa
+|mountain ranges: the Caucasus|a single mountain: Kazbek, Everest
+|plural countries: the Netherlands|streets: Rustaveli Avenue
+# Fixed phrases
+- without the: at home, at school, go to bed, at night, by car, next week.
+- with the: in the morning, play the guitar, go to the cinema, the same, the first.
+- with a: have a headache, in a hurry, once a week, What a day!
+# Uncountable words that Georgian can count
+advice, information, news, homework, money, furniture, luggage, hair. We say a piece of advice and The news is good.
+? Can you give me ___ information? (an / some)
+! some: information is uncountable.
+? We have ___ milk, enough for breakfast. (little / a little)
+! a little: there is not much, but it is enough.
+# a lot of, plenty of, too many
+- a lot of works with both kinds of words: a lot of friends, a lot of time.
+- too many cars, too much noise: more than we want.
+# both, either, neither
+- both + plural: Both answers are right.
+- either: one or the other. neither: not one of the two: Neither answer is right.
+? ___ of my parents speaks German. (Both / Neither)
+! Neither: the verb is singular (speaks). After both it would be speak.
+= each and every need a singular verb: Every student has a book.`],
+9:[`# ადგილი
+|წინდებული|როდის|მაგალითი
+|in|შიგნით, ქალაქი, ქვეყანა|in the box, in Kutaisi
+|on|ზედაპირზე, სართული|on the table, on the second floor
+|at|წერტილი, შენობა საქმისთვის|at the bus stop, at school
+|between|ორს შორის|between the bank and the shop
+|among|ბევრს შორის|among the trees
+# მოძრაობა
+to (სკენ), into (შიგნით), out of (გარეთ), across (გადაღმა), through (გავლით), along (გასწვრივ), towards (მიმართულებით).
+= arrive in + ქალაქი ან ქვეყანა, arrive at + შენობა, get to + ყველაფერი. go home და arrive home წინდებულის გარეშე
+# დრო კიდევ
+- by Friday: პარასკევამდე, არა უგვიანეს. until Friday: პარასკევამდე მთელი დრო.
+- during the lesson: არსებითი სახელი. while I was sleeping: წინადადება.
+- next, last, this, every: წინდებული არ გვჭირდება: I'll see you next Monday.
+? You must finish the project ___ Friday. (by / until)
+! by: ბოლო ვადაა.
+# კიდევ სიტყვა + წინდებული
+|ზედსართავი|ზმნა
+|proud of|wait for
+|famous for|think about
+|different from|belong to
+|tired of|agree with
+|worried about|look at
+|similar to|pay for
+# კიდევ ფრაზული ზმნები
+find out (გაგება), grow up (გაზრდა), set off (გზას გადგომა), carry on (გაგრძელება), break down (გაფუჭება), get on with (კარგი ურთიერთობა), turn down (უარის თქმა, ხმის დაწევა).
+? The car ___ on the way to Gori, so we took a bus. (broke down / gave up)
+! broke down: მანქანა გაფუჭდა.
+= ნაცვალსახელი ფრაზულ ზმნას შუაში ჯდება: Turn it off და არა Turn off it.`,
+`# Place
+|Preposition|When|Example
+|in|inside, a city, a country|in the box, in Kutaisi
+|on|on a surface, a floor|on the table, on the second floor
+|at|a point, a building with a purpose|at the bus stop, at school
+|between|two things|between the bank and the shop
+|among|many things|among the trees
+# Movement
+to (a destination), into (going inside), out of (leaving), across (to the other side), through (in one side and out the other), along (following a line), towards (in the direction of).
+= arrive in + a city or country, arrive at + a building, get to + any place. go home and arrive home have no preposition
+# More about time
+- by Friday: not later than Friday. until Friday: all the time up to Friday.
+- during the lesson: a noun. while I was sleeping: a sentence.
+- next, last, this, every: no preposition: I'll see you next Monday.
+? You must finish the project ___ Friday. (by / until)
+! by: it is a deadline.
+# More words with prepositions
+|Adjective|Verb
+|proud of|wait for
+|famous for|think about
+|different from|belong to
+|tired of|agree with
+|worried about|look at
+|similar to|pay for
+# More phrasal verbs
+find out (learn a fact), grow up (become an adult), set off (start a journey), carry on (continue), break down (stop working), get on with (have a good relationship), turn down (refuse; make quieter).
+? The car ___ on the way to Gori, so we took a bus. (broke down / gave up)
+! broke down: the car stopped working.
+= A pronoun goes in the middle of a phrasal verb: Turn it off, not Turn off it.`],
+10:[`# მართლწერის წესები
+- big → bigger → the biggest: თანხმოვანი ორმაგდება.
+- nice → nicer → the nicest.
+- happy → happier → the happiest.
+- ორზე მეტი მარცვალი: more expensive, the most expensive.
+|კიდევ გამონაკლისი|შედარებითი|უპირატესი
+|far|farther / further|the farthest / the furthest
+|little|less|the least
+|much, many|more|the most
+# შედარების გაძლიერება
+much, a lot, far, a bit: This test is much easier. არასოდეს ვამბობთ very easier.
+? Today it is ___ colder than yesterday. (very / much)
+! much: very შედარებით ხარისხთან არ დგას.
+# ერთი აზრი სხვადასხვანაირად
+- Ana is taller than Nino. = Nino is not as tall as Ana.
+- This is the best film I have ever seen. = I have never seen a better film.
+გამოცდაზე ხშირად ითხოვენ, წინადადება სხვა სიტყვებით გადაწეროთ.
+# ზმნიზედები
+fast → faster, hard → harder, well → better, carefully → more carefully: He drives more carefully than his brother.
+= hard ნიშნავს „ბეჯითად“, hardly კი „თითქმის არ“: He works hard. He hardly works.
+# its თუ it's
+- its: მისი. The dog lost its ball.
+- it's: it is ან it has. It's cold.
+იგივეა your და you're, their, they're და there.
+# განუსაზღვრელი ნაცვალსახელები
+|დადებითი|კითხვა, უარყოფა|არავინ, არაფერი
+|somebody|anybody|nobody
+|something|anything|nothing
+|somewhere|anywhere|nowhere
+? I don't know ___ here. (anybody / nobody)
+! anybody: ინგლისურში ერთ წინადადებაში ორი უარყოფა არ იწერება.
+= everybody მხოლობითია: Everybody is ready.`,
+`# Spelling rules
+- big → bigger → the biggest: the consonant is doubled.
+- nice → nicer → the nicest.
+- happy → happier → the happiest.
+- More than two syllables: more expensive, the most expensive.
+|More exceptions|Comparative|Superlative
+|far|farther / further|the farthest / the furthest
+|little|less|the least
+|much, many|more|the most
+# Making a comparison stronger
+much, a lot, far, a bit: This test is much easier. We never say very easier.
+? Today it is ___ colder than yesterday. (very / much)
+! much: very does not go with a comparative.
+# One idea in different ways
+- Ana is taller than Nino. = Nino is not as tall as Ana.
+- This is the best film I have ever seen. = I have never seen a better film.
+Tests often ask you to write a sentence again in other words.
+# Adverbs
+fast → faster, hard → harder, well → better, carefully → more carefully: He drives more carefully than his brother.
+= hard means “with much effort”, but hardly means “almost not”: He works hard. He hardly works.
+# its or it's
+- its: possession. The dog lost its ball.
+- it's: it is or it has. It's cold.
+The same goes for your and you're, and for their, they're and there.
+# Indefinite pronouns
+|Positive|Question, negative|None
+|somebody|anybody|nobody
+|something|anything|nothing
+|somewhere|anywhere|nowhere
+? I don't know ___ here. (anybody / nobody)
+! anybody: English does not use two negatives in one sentence.
+= everybody is singular: Everybody is ready.`],
+11:[`# უფრო სრული სია
+|+ -ing|+ to
+|suggest, keep, practise, imagine, miss, deny|agree, promise, refuse, learn, plan, offer
+|can't stand, can't help, It's worth|seem, manage, afford, expect, choose
+- He suggested going to the cinema.
+- We can't afford to buy a new car.
+# მნიშვნელობა იცვლება
+|+ -ing|+ to
+|stop smoking: აღარ ეწევი|stop to smoke: ჩერდები, რომ მოწიო
+|remember locking the door: გახსოვს, რომ ჩაკეტე|remember to lock the door: არ დაგავიწყდეს ჩაკეტვა
+|try taking a pill: სცადე, იქნებ გიშველოს|try to open it: ძალისხმევა
+? I'll never forget ___ the sea for the first time. (see)
+! seeing: მოგონებაა, უკვე მოხდა.
+? Don't forget ___ your homework. (do)
+! to do: ჯერ გასაკეთებელია.
+# ზმნა + ადამიანი + to
+ask, tell, want, allow, advise, help: My parents want me to study medicine. ქართულის გავლენით შეცდომაა want that I study.
+# -ing წინადადების დასაწყისში
+Swimming is good for you: ზმნა ქვემდებარის როლშია და მხოლობითია.
+# მიზანი
+I went to the shop to buy bread. არასოდეს ვწერთ for buy bread.
+# დანიშნულება
+A thermometer is used for measuring temperature: for-ის შემდეგ -ing.
+? The teacher let us ___ early. (leave / to leave)
+! leave: let-ის შემდეგ to არ გვჭირდება.
+? He was made ___ the room. (clean / to clean)
+! to clean: ვნებითში make-ს to უბრუნდება.
+= like, love, hate, start, begin ორივე ფორმით მუშაობს: I like reading. I like to read.`,
+`# A fuller list
+|+ -ing|+ to
+|suggest, keep, practise, imagine, miss, deny|agree, promise, refuse, learn, plan, offer
+|can't stand, can't help, It's worth|seem, manage, afford, expect, choose
+- He suggested going to the cinema.
+- We can't afford to buy a new car.
+# The meaning changes
+|+ -ing|+ to
+|stop smoking: not smoke any more|stop to smoke: stop in order to have a cigarette
+|remember locking the door: you know that you locked it|remember to lock the door: do not forget it
+|try taking a pill: see if it helps|try to open it: make an effort
+? I'll never forget ___ the sea for the first time. (see)
+! seeing: it is a memory, it has already happened.
+? Don't forget ___ your homework. (do)
+! to do: it still has to be done.
+# Verb + person + to
+ask, tell, want, allow, advise, help: My parents want me to study medicine. Because of Georgian, people wrongly say want that I study.
+# -ing at the start of a sentence
+Swimming is good for you: the verb is the subject and is singular.
+# Purpose
+I went to the shop to buy bread. We never write for buy bread.
+# What a thing is for
+A thermometer is used for measuring temperature: -ing after for.
+? The teacher let us ___ early. (leave / to leave)
+! leave: after let we don't need to.
+? He was made ___ the room. (clean / to clean)
+! to clean: in the passive make gets its to back.
+= like, love, hate, start, begin work with both forms: I like reading. I like to read.`],
+12:[`# სრული ცხრილი
+|პირდაპირი|ირიბი
+|am / is, are|was, were
+|do / does (Present Simple)|Past Simple
+|did (Past Simple)|had done
+|have done|had done
+|will|would
+|can|could
+|may|might
+|must|had to
+# სიტყვებიც იცვლება
+|პირდაპირი|ირიბი
+|today|that day
+|tomorrow|the next day
+|yesterday|the day before
+|now|then
+|here|there
+|this|that
+? "I will see you here tomorrow," she said.
+! She said she would see me there the next day.
+# როცა დრო არ იცვლება
+- მთავარი ზმნა აწმყოშია: He says he is tired.
+- მუდმივი ფაქტი: The teacher said that the Earth goes round the Sun.
+# კითხვის გარდაქმნა
+? "Where do you work?" he asked.
+! He asked me where I worked. do ქრება და ქვემდებარე ზმნის წინ დგება.
+? "Did you like the film?" she asked.
+! She asked if I had liked the film.
+# თხოვნა და რჩევა
+- "Please help me." → He asked me to help him.
+- "You should rest." → She advised me to rest.
+- "Let's go out." → He suggested going out.
+# არაპირდაპირი კითხვა საუბარში
+Could you tell me where the station is? და არა where is the station.
+# კუდიანი კითხვების გამონაკლისები
+|წინადადება|კუდი
+|I am late,|aren't I?
+|Let's dance,|shall we?
+|Open the door,|will you?
+|Nobody came,|did they?
+|She has never been here,|has she?
+= never, nobody, hardly უარყოფით წინადადებას ქმნის, ამიტომ კუდი დადებითია.`,
+`# The full table
+|Direct|Reported
+|am / is, are|was, were
+|do / does (Present Simple)|Past Simple
+|did (Past Simple)|had done
+|have done|had done
+|will|would
+|can|could
+|may|might
+|must|had to
+# Other words change too
+|Direct|Reported
+|today|that day
+|tomorrow|the next day
+|yesterday|the day before
+|now|then
+|here|there
+|this|that
+? "I will see you here tomorrow," she said.
+! She said she would see me there the next day.
+# When the tense does not change
+- The main verb is in the present: He says he is tired.
+- A fact that is always true: The teacher said that the Earth goes round the Sun.
+# Changing a question
+? "Where do you work?" he asked.
+! He asked me where I worked. do disappears and the subject stands before the verb.
+? "Did you like the film?" she asked.
+! She asked if I had liked the film.
+# Requests and advice
+- "Please help me." → He asked me to help him.
+- "You should rest." → She advised me to rest.
+- "Let's go out." → He suggested going out.
+# Indirect questions in conversation
+Could you tell me where the station is? not where is the station.
+# Exceptions in question tags
+|Sentence|Tag
+|I am late,|aren't I?
+|Let's dance,|shall we?
+|Open the door,|will you?
+|Nobody came,|did they?
+|She has never been here,|has she?
+= never, nobody and hardly make a sentence negative, so the tag is positive.`],
+13:[`# კიდევ დაბოლოებები
+|ტიპი|დაბოლოება|მაგალითი
+|არსებითი|-ance, -ence|importance, difference
+|არსებითი|-ship, -hood|friendship, childhood
+|არსებითი|-th|strength, length, health
+|ზედსართავი|-less|careless, homeless
+|ზედსართავი|-ive, -al, -ic|active, national, historic
+|ზმნა|-ise, -en|modernise, widen
+# ერთი ფუძე, ოთხი სიტყვა
+|ზმნა|არსებითი|ზედსართავი|ზმნიზედა
+|succeed|success|successful|successfully
+|decide|decision|decisive|decisively
+|create|creation|creative|creatively
+|care|care|careful, careless|carefully
+|attract|attraction|attractive|attractively
+# -ed თუ -ing
+- bored: ადამიანის გრძნობა. boring: რა იწვევს მას.
+- I'm interested in the book. The book is interesting.
+? The film was so ___ that we left. (bore)
+! boring: ფილმი იწვევს გრძნობას.
+? The ___ of the bridge took two years. (construct)
+! construction: the-სა და of-ს შორის არსებითი სახელია.
+? He drove ___ and had an accident. (care)
+! carelessly: მნიშვნელობა უარყოფითია და ზმნას ახასიათებს.
+# სიტყვები, რომლებიც ერთმანეთში ერევათ
+|სიტყვა|მნიშვნელობა|სიტყვა|მნიშვნელობა
+|job|სამსახური, ითვლება|work|შრომა, უთვლადი
+|travel|მოგზაურობა ზოგადად|trip|ერთი მოგზაურობა
+|win|მოგება თამაშში|beat|ვინმეს დამარცხება
+|rise|თავად აწევა|raise|რაღაცის აწევა
+|lose|დაკარგვა|miss|გამოტოვება, მონატრება
+= ყოველ გამოტოვებულ ადგილას სამი კითხვა: რომელი მეტყველების ნაწილია? მხოლობითია თუ მრავლობითი? დადებითია თუ უარყოფითი?`,
+`# More suffixes
+|Type|Suffix|Example
+|noun|-ance, -ence|importance, difference
+|noun|-ship, -hood|friendship, childhood
+|noun|-th|strength, length, health
+|adjective|-less|careless, homeless
+|adjective|-ive, -al, -ic|active, national, historic
+|verb|-ise, -en|modernise, widen
+# One root, four words
+|Verb|Noun|Adjective|Adverb
+|succeed|success|successful|successfully
+|decide|decision|decisive|decisively
+|create|creation|creative|creatively
+|care|care|careful, careless|carefully
+|attract|attraction|attractive|attractively
+# -ed or -ing
+- bored: how a person feels. boring: what makes them feel so.
+- I'm interested in the book. The book is interesting.
+? The film was so ___ that we left. (bore)
+! boring: the film causes the feeling.
+? The ___ of the bridge took two years. (construct)
+! construction: between the and of we need a noun.
+? He drove ___ and had an accident. (care)
+! carelessly: the meaning is negative and it describes the verb.
+# Words that people mix up
+|Word|Meaning|Word|Meaning
+|job|a position, countable|work|labour, uncountable
+|travel|travelling in general|trip|one journey
+|win|a game or a prize|beat|a person or a team
+|rise|go up by itself|raise|lift something
+|lose|not have any more|miss|not catch; feel sad without
+= Ask three questions at every gap: Which part of speech? Singular or plural? Positive or negative?`],
+14:[`# ვივარჯიშოთ მოკლე ტექსტზე
+ეს ტექსტი გაკვეთილისთვის არის დაწერილი.
+Nika used to go to school by bus. Last spring the bus became so crowded that he often arrived late. His sister suggested cycling. At first Nika thought it would be too tiring, but after two weeks he noticed that he was sleeping better and had more energy. Now he leaves home at eight and is never late.
+? Why did Nika stop taking the bus?
+! ის ხშირად აგვიანებდა, რადგან ავტობუსი გადაჭედილი იყო. დასაბუთება: so crowded that he often arrived late.
+? True or false: Nika liked the idea of cycling at once.
+! False: At first he thought it would be too tiring.
+? What does "it" mean in "it would be too tiring"?
+! cycling: წინა წინადადებაში ნახსენები იდეა.
+# უცნობი სიტყვის გამოცნობა
+- შეხედეთ ნაწილებს: un-forget-able, ანუ ის, რაც არ გავიწყდება.
+- შეხედეთ მეზობლებს: The path was steep, and we climbed slowly. steep ალბათ „ციცაბოა“.
+- გადაწყვიტეთ, დადებითია თუ უარყოფითი.
+# ხაფანგები პასუხებში
+|ხაფანგი|მაგალითი
+|იგივე სიტყვა, სხვა აზრი|ტექსტშია bus, მაგრამ პასუხი სხვას ამბობს
+|ძალიან ძლიერი სიტყვა|always, never, all, only
+|მართალია, მაგრამ კითხვას არ პასუხობს|ფაქტი ტექსტის სხვა ადგილიდან
+|ტექსტში არ წერია|თქვენი ცოდნით მართალია, მაგრამ ავტორი არ ამბობს
+# დროის განაწილება
+- ჯერ 1–2 წუთი სწრაფად გადაიკითხეთ: რაზეა ტექსტი?
+- ერთ კითხვაზე დიდხანს ნუ გაჩერდებით: მონიშნეთ და ბოლოს დაუბრუნდით.
+- ცარიელ პასუხს ნუ დატოვებთ, თუ შეცდომისთვის ქულა არ გაკლდებათ.
+# მოსმენისას
+ხშირად ჯერ არასწორ პასუხს ახსენებენ და მერე ასწორებენ: Let's meet at five. Oh no, I have a lesson. Six? პასუხი ექვსია.
+= კითხვებში ჯერ who, when, where, why მოხაზეთ: ეს გეუბნებათ, რა უნდა ეძებოთ.`,
+`# Let us practise on a short text
+This text was written for the lesson.
+Nika used to go to school by bus. Last spring the bus became so crowded that he often arrived late. His sister suggested cycling. At first Nika thought it would be too tiring, but after two weeks he noticed that he was sleeping better and had more energy. Now he leaves home at eight and is never late.
+? Why did Nika stop taking the bus?
+! He was often late because the bus was full of people. The proof: so crowded that he often arrived late.
+? True or false: Nika liked the idea of cycling at once.
+! False: At first he thought it would be too tiring.
+? What does "it" mean in "it would be too tiring"?
+! cycling: the idea in the sentence before.
+# Guessing an unknown word
+- Look at the parts: un-forget-able, so something that you cannot forget.
+- Look at the neighbours: The path was steep, and we climbed slowly. steep probably means “going up sharply”.
+- Decide if it is positive or negative.
+# Traps in the answers
+|Trap|Example
+|the same word, another idea|the text has bus, but the answer says something else
+|a very strong word|always, never, all, only
+|true, but does not answer the question|a fact from another place in the text
+|not in the text|you know it is true, but the author does not say it
+# Sharing out your time
+- First read quickly for 1–2 minutes: what is the text about?
+- Don't stay on one question for long: mark it and come back at the end.
+- Don't leave an answer empty if no points are taken off for a mistake.
+# When you listen
+Often a wrong answer is mentioned first and then corrected: Let's meet at five. Oh no, I have a lesson. Six? The answer is six.
+= First underline who, when, where, why in the questions: this tells you what to look for.`],
+15:[`# სრული ნიმუში
+თემა: Should students wear school uniforms?
+Many schools in the world have a uniform, but people do not agree about it. I believe that school uniforms are a good idea.
+Firstly, a uniform saves time. Students do not have to think about their clothes every morning, so they can sleep longer or have a proper breakfast. For example, my cousin says it saves her ten minutes a day.
+Secondly, a uniform makes students more equal. When everybody wears the same clothes, nobody can see whose family has more money. As a result, there are fewer jokes about cheap clothes.
+However, some people think that uniforms are boring and do not let students show their personality. This is partly true, but young people can express themselves in their hobbies, their ideas and their free time.
+To sum up, although a uniform may not be very exciting, it saves time and helps students feel equal. In my opinion, these advantages are more important.
+# რატომ მუშაობს ეს ესე
+- ყოველ აბზაცს ერთი აზრი აქვს და პირველი წინადადება მას ასახელებს.
+- ყოველ მიზეზს მოსდევს ახსნა ან მაგალითი.
+- საპირისპირო აზრიც ჩანს და პასუხიც აქვს.
+- დასკვნა ახალ აზრს არ ამატებს.
+# მარტივი სიტყვის უკეთესი ვარიანტი
+|ხშირად წერენ|სცადეთ
+|good|useful, helpful, important
+|bad|harmful, dangerous, unpleasant
+|very big|huge, enormous
+|I think (ყოველ ჯერზე)|In my view, It seems to me that
+|a lot of people|many people, most students
+# გეგმა დროით
+- 5 წუთი: პოზიცია, ორი მიზეზი, მაგალითები.
+- 20 წუთი: წერა.
+- 5 წუთი: შემოწმება და სიტყვების დათვლა.
+# რას ნუ გააკეთებთ
+- ნუ გადაწერთ დავალების წინადადებას სიტყვასიტყვით.
+- ნუ დაწერთ ზეპირად ნასწავლ ესეს სხვა თემაზე.
+- მოერიდეთ შემოკლებებს (don't, it's): ესეში უკეთესია do not, it is.
+= თუ სიტყვა ინგლისურად არ გახსოვთ, აზრი სხვა, მარტივი სიტყვებით თქვით.`,
+`# A full model
+Topic: Should students wear school uniforms?
+Many schools in the world have a uniform, but people do not agree about it. I believe that school uniforms are a good idea.
+Firstly, a uniform saves time. Students do not have to think about their clothes every morning, so they can sleep longer or have a proper breakfast. For example, my cousin says it saves her ten minutes a day.
+Secondly, a uniform makes students more equal. When everybody wears the same clothes, nobody can see whose family has more money. As a result, there are fewer jokes about cheap clothes.
+However, some people think that uniforms are boring and do not let students show their personality. This is partly true, but young people can express themselves in their hobbies, their ideas and their free time.
+To sum up, although a uniform may not be very exciting, it saves time and helps students feel equal. In my opinion, these advantages are more important.
+# Why this essay works
+- Every paragraph has one idea, and its first sentence names it.
+- Every reason is followed by an explanation or an example.
+- The opposite opinion is there too, and it gets an answer.
+- The conclusion does not add a new idea.
+# Better choices for simple words
+|People often write|Try
+|good|useful, helpful, important
+|bad|harmful, dangerous, unpleasant
+|very big|huge, enormous
+|I think (every time)|In my view, It seems to me that
+|a lot of people|many people, most students
+# A plan with times
+- 5 minutes: position, two reasons, examples.
+- 20 minutes: writing.
+- 5 minutes: checking and counting the words.
+# What not to do
+- Don't copy the sentence of the task word for word.
+- Don't write an essay you learned by heart on another topic.
+- Avoid short forms (don't, it's): in an essay do not and it is are better.
+= If you can't remember a word in English, say the idea in other, simpler words.`],
+16:[`# კიდევ კავშირები
+|მნიშვნელობა|სიტყვა|მაგალითი
+|მიზანი|to, in order to|I got up early to catch the train.
+|მიზანი|so that|Speak louder so that everyone can hear.
+|პირობა|unless, as long as|You can go as long as you come back by ten.
+|შედარება ორ მხარეს|while, whereas|Ana likes tea, while Nika likes coffee.
+|დრო|as soon as, until|Wait until I come.
+|შედეგი|therefore, as a result|He was ill. Therefore, he stayed at home.
+|წყვილი|both ... and, either ... or, neither ... nor|Neither Ana nor Nika came.
+# პუნქტუაცია
+- because, although, while წინადადებებს აერთებს: ერთი წერტილი ბოლოს.
+- however, therefore, moreover ახალ წინადადებას იწყებს და მძიმე მოსდევს.
+? It was late, ___ we decided to stay. (so / therefore)
+! so: მძიმის შემდეგ კავშირი გვჭირდება. therefore ახალ წინადადებას დაიწყებდა.
+# ერთი აზრი ხუთნაირად
+- He was ill, but he came.
+- Although he was ill, he came.
+- Despite his illness, he came.
+- Despite being ill, he came.
+- He was ill. However, he came.
+? ___ the bad weather, the match took place. (Although / In spite of)
+! In spite of: მოსდევს არსებითი სახელი (weather) და არა წინადადება.
+? The flight was cancelled ___ the storm. (because / because of)
+! because of: the storm არსებითი სახელია.
+# ხშირი შეცდომები
+- despite of არ არსებობს: despite ან in spite of.
+- In the end ნიშნავს „ბოლოს და ბოლოს“, at the end of კი „რაღაცის ბოლოს“: at the end of the film.
+- First of all, then, after that, finally: ამბის თანმიმდევრობისთვის.
+= ადგილს ცარიელად ნუ შეავსებთ: ჯერ გადაწყვიტეთ, მიზეზია, შედეგი თუ წინააღმდეგობა.`,
+`# More linking words
+|Meaning|Word|Example
+|purpose|to, in order to|I got up early to catch the train.
+|purpose|so that|Speak louder so that everyone can hear.
+|condition|unless, as long as|You can go as long as you come back by ten.
+|comparing two sides|while, whereas|Ana likes tea, while Nika likes coffee.
+|time|as soon as, until|Wait until I come.
+|result|therefore, as a result|He was ill. Therefore, he stayed at home.
+|pairs|both ... and, either ... or, neither ... nor|Neither Ana nor Nika came.
+# Punctuation
+- because, although, while join sentences: one full stop at the end.
+- however, therefore, moreover start a new sentence and have a comma after them.
+? It was late, ___ we decided to stay. (so / therefore)
+! so: after a comma we need a conjunction. therefore would start a new sentence.
+# One idea in five ways
+- He was ill, but he came.
+- Although he was ill, he came.
+- Despite his illness, he came.
+- Despite being ill, he came.
+- He was ill. However, he came.
+? ___ the bad weather, the match took place. (Although / In spite of)
+! In spite of: a noun follows (weather), not a sentence.
+? The flight was cancelled ___ the storm. (because / because of)
+! because of: the storm is a noun.
+# Common mistakes
+- despite of does not exist: use despite or in spite of.
+- In the end means “after everything”, but at the end of means “in the last part”: at the end of the film.
+- First of all, then, after that, finally: for the order of a story.
+= Don't guess at the gap: first decide if it is a reason, a result or a contrast.`],
+17:[`# so და such უფრო ღრმად
+|so|such
+|so + many / few + მრავლობითი: so many people|such + მრავლობითი: such nice people
+|so + much / little + უთვლადი: so much work|such + უთვლადი: such bad weather
+|so + ზმნიზედა: He spoke so quickly.|such a + ზედსართავი + არსებითი: such a long day
+? It was ___ good weather that we had lunch outside. (so / such)
+! such: weather არსებითი სახელია და უთვლადი, ამიტომ a არ გვჭირდება.
+? There were ___ many cars that we couldn't cross. (so / such)
+! so: many-სთან ყოველთვის so.
+# too და very
+- The box is very heavy: მძიმეა, მაგრამ შეიძლება ავწიო.
+- The box is too heavy: ვერ ავწევ.
+# ერთი აზრი ორი გზით
+- He is too young to vote. = He isn't old enough to vote.
+- The shelf is too high for me to reach. = I'm not tall enough to reach the shelf.
+? The coffee was so hot that I couldn't drink it. დაწერეთ too-თი.
+! The coffee was too hot for me to drink. it ბოლოში აღარ გვჭირდება.
+# used to და would
+- would მხოლოდ განმეორებულ მოქმედებას აღწერს: Every summer we would visit our grandparents.
+- მდგომარეობისთვის მხოლოდ used to: I used to have long hair.
+# get used to
+„შეჩვევის“ პროცესი: It was hard at first, but I got used to living in a big city.
+|ქართულად|ინგლისურად
+|ადრე ადრე ვდგებოდი|I used to get up early.
+|მიჩვეული ვარ ადრე ადგომას|I'm used to getting up early.
+|ვეჩვევი ადრე ადგომას|I'm getting used to getting up early.
+? She ___ driving on the left when she lived in London. (used to / got used to)
+! got used to: შემდეგ -ing დგას, ამბავი კი შეჩვევაზეა.
+= used to მხოლოდ წარსულისთვისაა. აწმყო ჩვევას usually-თი ვამბობთ: I usually get up at seven.`,
+`# A deeper look at so and such
+|so|such
+|so + many / few + plural: so many people|such + plural: such nice people
+|so + much / little + uncountable: so much work|such + uncountable: such bad weather
+|so + adverb: He spoke so quickly.|such a + adjective + noun: such a long day
+? It was ___ good weather that we had lunch outside. (so / such)
+! such: weather is a noun and uncountable, so no a is needed.
+? There were ___ many cars that we couldn't cross. (so / such)
+! so: with many we always use so.
+# too and very
+- The box is very heavy: it is heavy, but perhaps I can lift it.
+- The box is too heavy: I can't lift it.
+# One idea in two ways
+- He is too young to vote. = He isn't old enough to vote.
+- The shelf is too high for me to reach. = I'm not tall enough to reach the shelf.
+? The coffee was so hot that I couldn't drink it. Write it with too.
+! The coffee was too hot for me to drink. We don't need it at the end any more.
+# used to and would
+- would is only for a repeated action: Every summer we would visit our grandparents.
+- For a state only used to is possible: I used to have long hair.
+# get used to
+The process of becoming comfortable with something: It was hard at first, but I got used to living in a big city.
+|Meaning|In English
+|a past habit that has ended|I used to get up early.
+|it is normal for me now|I'm used to getting up early.
+|it is becoming normal|I'm getting used to getting up early.
+? She ___ driving on the left when she lived in London. (used to / got used to)
+! got used to: -ing follows, and the story is about becoming comfortable.
+= used to is only for the past. For a present habit we say usually: I usually get up at seven.`],
+18:[`# ორი სახის დამოკიდებული წინადადება
+|აუცილებელი|დამატებითი
+|The students who passed were happy. (მხოლოდ ისინი, ვინც ჩააბარა)|The students, who passed, were happy. (ყველამ ჩააბარა)
+|მძიმე არ აქვს|მძიმეები აქვს
+|that შესაძლებელია|that არ შეიძლება
+- My brother, who lives in Berlin, is a doctor.
+- Tbilisi, which is the capital of Georgia, stands on the Mtkvari.
+# როდის ვტოვებთ სიტყვას
+თუ who, which, that ობიექტია და მას სხვა ქვემდებარე მოსდევს, შეიძლება გამოტოვოთ: The book (which) I bought is great.
+თუ ქვემდებარეა, ვერ გამოტოვებთ: The man who called you is my uncle.
+? The girl ___ helped me was very kind. შეიძლება თუ არა სიტყვის გამოტოვება?
+! არა: who აქ ქვემდებარეა, მას პირდაპირ ზმნა მოსდევს.
+# ორი წინადადების გაერთიანება
+? I have a friend. His father is a pilot.
+! I have a friend whose father is a pilot. whose ცვლის his-ს.
+? This is the café. I met Ana there.
+! This is the café where I met Ana. there ქრება.
+? The film was boring. We saw it yesterday.
+! The film which we saw yesterday was boring. it ქრება.
+# წინდებული ბოლოში
+The person I spoke to, the house we live in: საუბრისას წინდებული ბოლოში რჩება. ოფიციალურად: the person to whom I spoke.
+# what და which მთელ წინადადებაზე
+- what = რაც: I don't understand what you mean.
+- მძიმე + which მთელ წინა აზრს გულისხმობს: He was late, which made me angry.
+? Tell me ___ you want for your birthday. (what / which)
+! what: წინ არსებითი სახელი არ დგას.
+= who's ნიშნავს who is ან who has-ს, whose კი კუთვნილებაა.`,
+`# Two kinds of clauses
+|Necessary|Extra information
+|The students who passed were happy. (only those who passed)|The students, who passed, were happy. (they all passed)
+|no commas|commas
+|that is possible|that is not possible
+- My brother, who lives in Berlin, is a doctor.
+- Tbilisi, which is the capital of Georgia, stands on the Mtkvari.
+# When we can leave the word out
+If who, which or that is the object and another subject follows it, you can leave it out: The book (which) I bought is great.
+If it is the subject, you can't: The man who called you is my uncle.
+? The girl ___ helped me was very kind. Can we leave the word out?
+! No: who is the subject here, and the verb follows it directly.
+# Joining two sentences
+? I have a friend. His father is a pilot.
+! I have a friend whose father is a pilot. whose replaces his.
+? This is the café. I met Ana there.
+! This is the café where I met Ana. there disappears.
+? The film was boring. We saw it yesterday.
+! The film which we saw yesterday was boring. it disappears.
+# A preposition at the end
+The person I spoke to, the house we live in: in conversation the preposition stays at the end. In formal English: the person to whom I spoke.
+# what, and which about a whole sentence
+- what = the thing that: I don't understand what you mean.
+- comma + which means the whole idea before it: He was late, which made me angry.
+? Tell me ___ you want for your birthday. (what / which)
+! what: there is no noun before it.
+= who's means who is or who has, and whose is possession.`],
+19:[`# სრული ნიმუში: მაღაზიაში
+A: Can I help you?
+B: Yes, please. I'm looking for a warm jacket.
+A: What size are you?
+B: Medium, I think. Can I try this one on?
+A: Of course. The fitting room is over there.
+B: It fits well. How much is it?
+A: It's 90 lari.
+B: OK, I'll take it. Can I pay by card?
+# სიტუაციები და მათი ფრაზები
+|ადგილი|რას გვეკითხებიან|რას ვპასუხობთ
+|რესტორანი|Are you ready to order?|I'd like the soup, please.
+|ექიმი|What's the matter?|I have a sore throat.
+|ქუჩა|How do I get to the museum?|Go straight on and turn left.
+|ტელეფონი|Can I speak to Ana?|Hold on, please. / Can I take a message?
+|სასტუმრო|How long are you staying?|For three nights.
+|სადგური|Single or return?|Return, please.
+# კითხვა პასუხის მიხედვით
+? A: ___ B: Twice a week.
+! How often...? პასუხი სიხშირეა.
+? A: ___ B: It's Ana's.
+! Whose is this?
+? A: ___ B: She's tall and has dark hair.
+! What does she look like? გარეგნობა.
+? A: ___ B: She's friendly and very funny.
+! What is she like? ხასიათი.
+# მოკლე თანხმობა
+|წინადადება|თანხმობა|უარი
+|I like jazz.|So do I.|I don't.
+|I don't like jazz.|Neither do I.|I do.
+|I'm tired.|So am I.|I'm not.
+|I went home.|So did I.|I didn't.
+? A: I can't swim. B: ___ can I. (So / Neither)
+! Neither: პირველი წინადადება უარყოფითია.
+# თავაზიანი უარი
+I'd love to, but I'm busy tonight. / I'm afraid I can't. პირდაპირი No უხეშად ჟღერს.
+= How do you do? და How are you? სხვადასხვაა: პირველს გაცნობისას იგივეთი პასუხობენ, მეორეს კი Fine, thanks.`,
+`# A full model: in a shop
+A: Can I help you?
+B: Yes, please. I'm looking for a warm jacket.
+A: What size are you?
+B: Medium, I think. Can I try this one on?
+A: Of course. The fitting room is over there.
+B: It fits well. How much is it?
+A: It's 90 lari.
+B: OK, I'll take it. Can I pay by card?
+# Situations and their phrases
+|Place|What they ask|What we answer
+|restaurant|Are you ready to order?|I'd like the soup, please.
+|doctor|What's the matter?|I have a sore throat.
+|street|How do I get to the museum?|Go straight on and turn left.
+|telephone|Can I speak to Ana?|Hold on, please. / Can I take a message?
+|hotel|How long are you staying?|For three nights.
+|station|Single or return?|Return, please.
+# The question from the answer
+? A: ___ B: Twice a week.
+! How often...? The answer is a frequency.
+? A: ___ B: It's Ana's.
+! Whose is this?
+? A: ___ B: She's tall and has dark hair.
+! What does she look like? Appearance.
+? A: ___ B: She's friendly and very funny.
+! What is she like? Character.
+# Short agreement
+|Sentence|Agree|Disagree
+|I like jazz.|So do I.|I don't.
+|I don't like jazz.|Neither do I.|I do.
+|I'm tired.|So am I.|I'm not.
+|I went home.|So did I.|I didn't.
+? A: I can't swim. B: ___ can I. (So / Neither)
+! Neither: the first sentence is negative.
+# A polite refusal
+I'd love to, but I'm busy tonight. / I'm afraid I can't. A direct No sounds rude.
+= How do you do? and How are you? are different: we answer the first with the same words when we meet someone, and the second with Fine, thanks.`],
+20:[`# კიდევ შესიტყვებები
+|ზმნა|შესიტყვება
+|make|a noise, money, progress, a promise, a phone call
+|do|your best, the washing-up, a favour, research
+|take|place, a seat, medicine, your time
+|have|a look, a dream, a good time, an accident
+|go|shopping, abroad, for a walk, wrong
+|break|the law, a record, a promise
+|save|time, money, somebody's life
+|spend|time, money, the weekend
+|lose|weight, your way, your temper
+# ზედსართავი + არსებითი
+heavy rain (და არა strong rain), strong coffee, a heavy smoker, fast food, a quick shower, high temperature, deep sleep.
+? There was ___ rain all night. (strong / heavy)
+! heavy rain მყარი შესიტყვებაა.
+# spend და take დროზე
+- I spent two hours doing my homework: ადამიანი + spend + -ing.
+- It took me two hours to do my homework: It takes + ადამიანი + to.
+? It ___ us an hour to get there. (spent / took)
+! took: ქვემდებარე it არის.
+# get-ის მნიშვნელობები
+|წინადადება|get ნიშნავს
+|I got a letter.|მივიღე
+|It's getting dark.|ხდება
+|We got to Gori at nine.|მივედით
+|I don't get it.|ვერ გავიგე
+# მსგავსი წყვილები
+- see უნებლიედ, look at განზრახ, watch მოძრავ რამეს დიდხანს: watch TV.
+- hear უნებლიედ, listen to განზრახ.
+- wear გაცვია, put on ჩაცმის მოქმედება.
+- learn სწავლობ, teach ასწავლი: My brother taught me to swim.
+? She ___ a red dress at the party. (put on / wore)
+! wore: მდგომარეობაა მთელი საღამოს განმავლობაში.
+= რვეულში შესიტყვებები თემებად დაყავით (სკოლა, ჯანმრთელობა, მოგზაურობა) და ყოველ კვირას 10 გაიმეორეთ.`,
+`# More collocations
+|Verb|Collocations
+|make|a noise, money, progress, a promise, a phone call
+|do|your best, the washing-up, a favour, research
+|take|place, a seat, medicine, your time
+|have|a look, a dream, a good time, an accident
+|go|shopping, abroad, for a walk, wrong
+|break|the law, a record, a promise
+|save|time, money, somebody's life
+|spend|time, money, the weekend
+|lose|weight, your way, your temper
+# Adjective + noun
+heavy rain (not strong rain), strong coffee, a heavy smoker, fast food, a quick shower, high temperature, deep sleep.
+? There was ___ rain all night. (strong / heavy)
+! heavy rain is a fixed collocation.
+# spend and take with time
+- I spent two hours doing my homework: person + spend + -ing.
+- It took me two hours to do my homework: It takes + person + to.
+? It ___ us an hour to get there. (spent / took)
+! took: the subject is it.
+# Meanings of get
+|Sentence|get means
+|I got a letter.|received
+|It's getting dark.|becoming
+|We got to Gori at nine.|arrived
+|I don't get it.|understand
+# Similar pairs
+- see without trying, look at on purpose, watch something that moves for some time: watch TV.
+- hear without trying, listen to on purpose.
+- wear is a state, put on is the action of dressing.
+- learn is what a student does, teach is what a teacher does: My brother taught me to swim.
+? She ___ a red dress at the party. (put on / wore)
+! wore: it is a state for the whole evening.
+= In your notebook divide collocations into topics (school, health, travel) and repeat 10 every week.`],
+21:[`# კიდევ შეცდომები, რომლებიც ქართულიდან მოდის
+|არასწორი|სწორი|რატომ
+|I didn't saw her.|I didn't see her.|did-ის შემდეგ პირველი ფორმა
+|I don't know nothing.|I don't know anything.|ერთი უარყოფა საკმარისია
+|She is more taller.|She is taller.|ორმაგი შედარება არ შეიძლება
+|I can to swim.|I can swim.|მოდალურის შემდეგ to არ არის
+|He told that he was ill.|He said that he was ill.|tell-ს ადამიანი სჭირდება
+|I went to home.|I went home.|home-თან to არ გვჭირდება
+|Explain me this.|Explain this to me.|explain + რა + to + ვის
+|I am boring.|I am bored.|boring: მე ვარ მოსაწყენი ადამიანი
+|My hairs are long.|My hair is long.|hair უთვლადია
+|I am studying since two hours.|I have been studying for two hours.|for + ხანგრძლივობა
+|How is called this?|What is this called?|კითხვის წყობა
+|It depends from you.|It depends on you.|მყარი წინდებული
+# წყობა
+ქართულში სიტყვების რიგი თავისუფალია, ინგლისურში კი არა.
+= ვინ + ზმნა + რა + სად + როდის: I met Nino at school yesterday
+? I like very much music. გაასწორეთ.
+! I like music very much. ზმნასა და ობიექტს შორის არაფერი ჩადგით.
+# he თუ she
+ქართულში „ის“ ერთია. ინგლისურში ყოველთვის აირჩიეთ: My mother is a teacher. She works... ესეს ბოლოს ცალკე გადაამოწმეთ.
+# დიდი ასო
+I, დღეები, თვეები, ენები, ეროვნებები დიდი ასოთი იწერება: On Monday I have an English lesson with a Georgian teacher.
+# მართლწერა
+|ხშირად ცდებიან|სწორი
+|becouse|because
+|beatiful|beautiful
+|wich|which
+|freind|friend
+|tommorow|tomorrow
+|recieve|receive
+? Yesterday I have went to cinema with my freind.
+! Yesterday I went to the cinema with my friend. ოთხი ცვლილება: დრო, ფორმა, არტიკლი, მართლწერა.
+= საკუთარი შეცდომების სია აწარმოეთ. უმეტესობა 5–6 შეცდომას იმეორებს, და თუ მათ გაასწორებთ, ქულა სწრაფად გაიზრდება.`,
+`# More mistakes that come from Georgian
+|Wrong|Right|Why
+|I didn't saw her.|I didn't see her.|first form after did
+|I don't know nothing.|I don't know anything.|one negative is enough
+|She is more taller.|She is taller.|no double comparison
+|I can to swim.|I can swim.|no to after a modal verb
+|He told that he was ill.|He said that he was ill.|tell needs a person
+|I went to home.|I went home.|no to with home
+|Explain me this.|Explain this to me.|explain + what + to + whom
+|I am boring.|I am bored.|boring: other people find me dull
+|My hairs are long.|My hair is long.|hair is uncountable
+|I am studying since two hours.|I have been studying for two hours.|for + a period
+|How is called this?|What is this called?|the order in a question
+|It depends from you.|It depends on you.|a fixed preposition
+# Word order
+In Georgian the order of words is free, but in English it is not.
+= who + verb + what + where + when: I met Nino at school yesterday
+? I like very much music. Correct it.
+! I like music very much. Put nothing between the verb and the object.
+# he or she
+Georgian has one word for both. In English always choose: My mother is a teacher. She works... Check this separately at the end of your essay.
+# Capital letters
+I, days, months, languages and nationalities have a capital letter: On Monday I have an English lesson with a Georgian teacher.
+# Spelling
+|A common mistake|Right
+|becouse|because
+|beatiful|beautiful
+|wich|which
+|freind|friend
+|tommorow|tomorrow
+|recieve|receive
+? Yesterday I have went to cinema with my freind.
+! Yesterday I went to the cinema with my friend. Four changes: the tense, the form, the article, the spelling.
+= Keep a list of your own mistakes. Most people repeat 5–6 mistakes, and if you correct them, your score will grow quickly.`],
+22:[`# ყველა დრო ერთ ზმნაზე
+|დრო|მაგალითი
+|Present Simple|I write every day.
+|Present Continuous|I am writing now.
+|Present Perfect|I have written two letters.
+|Present Perfect Continuous|I have been writing since nine.
+|Past Simple|I wrote a letter yesterday.
+|Past Continuous|I was writing when he came.
+|Past Perfect|I had written it before he came.
+|Past Perfect Continuous|I had been writing for an hour when he came.
+|Future Simple|I will write to you.
+|Future Continuous|I will be writing at nine tomorrow.
+|Future Perfect|I will have written it by nine.
+# შედეგი თუ პროცესი
+- I have read the book: დავამთავრე.
+- I have been reading the book: ვკითხულობდი, შეიძლება არ დამიმთავრებია.
+? Your hands are dirty. What ___ you ___? (do)
+! have ... been doing: პროცესის კვალს ვხედავთ.
+? I ___ three exercises so far. (do)
+! have done: რაოდენობა ითვლება, ამიტომ Continuous არ გვჭირდება.
+# ზმნები, რომლებიც Continuous-ში არ გვხვდება
+know, like, want, believe, belong: I have known him for years და არა have been knowing.
+# by თუ at მომავალში
+|ფრაზა|დრო
+|by nine tomorrow|Future Perfect: უკვე დასრულებული
+|at nine tomorrow|Future Continuous: მიმდინარე
+? At this time next week we ___ on the beach. (lie)
+! will be lying: იმ წამს მოქმედება მიმდინარე იქნება.
+? By 2030 they ___ the new bridge. (build)
+! will have built: ვადამდე დასრულდება.
+# Future in the Past მაგალითებით
+- He promised that he would come.
+- I was going to call you, but I forgot: განზრახვა, რომელიც არ შესრულდა.
+- We didn't know that it would rain.
+= ჯერ დროის სიტყვა იპოვეთ, მერე ჰკითხეთ: მოქმედება დასრულდა თუ გრძელდება?`,
+`# Every tense with one verb
+|Tense|Example
+|Present Simple|I write every day.
+|Present Continuous|I am writing now.
+|Present Perfect|I have written two letters.
+|Present Perfect Continuous|I have been writing since nine.
+|Past Simple|I wrote a letter yesterday.
+|Past Continuous|I was writing when he came.
+|Past Perfect|I had written it before he came.
+|Past Perfect Continuous|I had been writing for an hour when he came.
+|Future Simple|I will write to you.
+|Future Continuous|I will be writing at nine tomorrow.
+|Future Perfect|I will have written it by nine.
+# Result or process
+- I have read the book: I finished it.
+- I have been reading the book: I was busy with it, perhaps I haven't finished.
+? Your hands are dirty. What ___ you ___? (do)
+! have ... been doing: we see the signs of a process.
+? I ___ three exercises so far. (do)
+! have done: we count the number, so we don't need the Continuous.
+# Verbs that are not used in the Continuous
+know, like, want, believe, belong: I have known him for years, not have been knowing.
+# by or at in the future
+|Phrase|Tense
+|by nine tomorrow|Future Perfect: already finished
+|at nine tomorrow|Future Continuous: in progress
+? At this time next week we ___ on the beach. (lie)
+! will be lying: the action will be in progress at that moment.
+? By 2030 they ___ the new bridge. (build)
+! will have built: it will be finished before the deadline.
+# Future in the Past in examples
+- He promised that he would come.
+- I was going to call you, but I forgot: a plan that did not happen.
+- We didn't know that it would rain.
+= First find the time word, then ask: is the action finished or still going on?`],
+23:[`# each other თუ themselves
+- They looked at themselves: თითოეული საკუთარ თავს უყურებდა.
+- They looked at each other: ერთმანეთს უყურებდნენ.
+? Ana and Nika have known ___ for years. (themselves / each other)
+! each other: ერთმანეთს იცნობენ.
+# სად არ გვჭირდება myself
+wash, dress, feel, relax, hurry, meet: ჩვეულებრივ უნაცვალსახელოდ: I feel tired და არა I feel myself tired. I got up, washed and dressed.
+# მყარი ფრაზები
+help yourself (მიირთვით), enjoy yourself (კარგად გაერთეთ), behave yourself (წესიერად მოიქეცი), make yourself at home.
+# let, make, have, get
+|ფორმა|მნიშვნელობა|მაგალითი
+|let + ზმნა|ნების დართვა|She let me use her phone.
+|make + ზმნა|იძულება ან მიზეზი|The film made me cry.
+|have + ზმნა|დავალება|I had my brother carry the bag.
+|get + to|დაყოლიება|I got him to help me.
+|have + საგანი + III|სხვამ გაგვიკეთა|I had my hair cut.
+? I'm going to have my bike ___. (repair)
+! repaired: სხვა შეაკეთებს.
+= allow-ს to სჭირდება: They allowed me to go. let-ს არა: They let me go
+# ზედსართავების რიგი ცხრილში
+|აზრი|ზომა|ასაკი|ფერი|წარმოშობა|მასალა|არსებითი
+|lovely|small|old|white|Georgian|stone|church
+? დაალაგეთ: a (leather / brown / beautiful) bag
+! a beautiful brown leather bag: აზრი, ფერი, მასალა.
+# look ორი როლით
+- look + ზედსართავი: She looks sad. მდგომარეობა.
+- look at + ზმნიზედა: She looked at me sadly. მოქმედება.
+იგივეა taste, smell, feel: The cake tastes good. He tasted the cake carefully.
+# look, look like, look as if
+- He looks tired.
+- He looks like his father.
+- He looks as if he hasn't slept.
+? This perfume ___ roses. (smells / smells like)
+! smells like: შემდეგ არსებითი სახელი დგას.
+= good ზედსართავია, well კი ზმნიზედა: She is a good singer. She sings well.`,
+`# each other or themselves
+- They looked at themselves: each person looked at his or her own face.
+- They looked at each other: one looked at the other.
+? Ana and Nika have known ___ for years. (themselves / each other)
+! each other: one knows the other.
+# Where we don't need myself
+wash, dress, feel, relax, hurry, meet: usually without a pronoun: I feel tired, not I feel myself tired. I got up, washed and dressed.
+# Fixed phrases
+help yourself (take some food), enjoy yourself (have a good time), behave yourself (be polite), make yourself at home.
+# let, make, have, get
+|Form|Meaning|Example
+|let + verb|permission|She let me use her phone.
+|make + verb|force or cause|The film made me cry.
+|have + verb|give a task|I had my brother carry the bag.
+|get + to|persuade|I got him to help me.
+|have + thing + III|somebody did it for us|I had my hair cut.
+? I'm going to have my bike ___. (repair)
+! repaired: another person will do it.
+= allow needs to: They allowed me to go. let does not: They let me go
+# The order of adjectives in a table
+|opinion|size|age|colour|origin|material|noun
+|lovely|small|old|white|Georgian|stone|church
+? Put in order: a (leather / brown / beautiful) bag
+! a beautiful brown leather bag: opinion, colour, material.
+# look in two roles
+- look + adjective: She looks sad. A state.
+- look at + adverb: She looked at me sadly. An action.
+The same goes for taste, smell, feel: The cake tastes good. He tasted the cake carefully.
+# look, look like, look as if
+- He looks tired.
+- He looks like his father.
+- He looks as if he hasn't slept.
+? This perfume ___ roses. (smells / smells like)
+! smells like: a noun follows.
+= good is an adjective, and well is an adverb: She is a good singer. She sings well.`]
 });
 // lessons.js
 // The lessons page (lessons.html).
