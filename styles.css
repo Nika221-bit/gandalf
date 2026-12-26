@@ -155,23 +155,24 @@ button.bubble.solved{background:var(--ink)}
 .many:has(.opt:nth-child(7):last-child),.many:has(.opt:nth-child(8):last-child){grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 @media(max-width:700px){.passage{max-height:46vh;padding:12px 14px}.many{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}}
 /* lessons.html */
-.lesson{font-size:17px;line-height:1.75;margin-top:18px}
+.lesson{font-size:20px;line-height:1.7;margin-top:18px}
 .lesson>p{margin:0 0 14px;max-width:70ch}
-.lesson h2,#practice h2{font-size:21px;line-height:1.35;margin:34px 0 12px}
+.lesson h2,#practice h2{font-size:25px;line-height:1.35;margin:34px 0 12px}
 .lesson ul,#points ul{padding-left:20px;margin:0 0 16px}.lesson li,#points li{margin:5px 0;max-width:70ch}
 .lesson .rule,#points .rule{background:var(--strip);padding:12px 18px;margin:0 0 14px;max-width:none;font-weight:500}
 .rule+.rule{margin-top:-14px!important;padding-top:0!important}
 .example{border:1px solid var(--line);padding:14px 18px 4px;margin:0 0 16px}.example p{margin:0 0 10px;font-weight:500}
-.example details p{font-weight:400;margin:8px 0}.example summary{color:var(--soft);font-size:15px}.example summary:hover{color:var(--ink)}
-.wide{overflow-x:auto;margin:0 0 18px}.wide td,.wide th{padding:8px 14px 8px 0;vertical-align:top}.wide th{font-size:14px}
+.example details p{font-weight:400;margin:8px 0}.example summary{color:var(--soft);font-size:18px}.example summary:hover{color:var(--ink)}
+.wide{overflow-x:auto;margin:0 0 18px}.wide td,.wide th{padding:8px 14px 8px 0;vertical-align:top}.wide th{font-size:17px}
 #practice{scroll-margin-top:80px;border-top:1px solid var(--line);margin-top:36px}#practice .meta{align-items:baseline;margin:0}#practice h2{margin:24px 0 4px}
 .task{border-bottom:1px solid var(--line);padding:18px 0 16px;outline:0}.task>p{margin:8px 0 0}.task .again{margin-top:8px;font-size:14px}
-#practice .q{white-space:pre-line;font-size:18px;margin:0 0 12px}
-.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px}
+#practice .q{white-space:pre-line;font-size:20px;margin:0 0 12px}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px}
 .pick-one{background:none;border:1px solid var(--line);padding:9px 14px;text-align:left;cursor:pointer;transition:border-color .2s,background .2s}
 .pick-one:hover:enabled{border-color:var(--ink);background:var(--hover)}.pick-one:disabled{cursor:default}
 .pick-one.yes{border-color:var(--ok);color:var(--ok)}.pick-one.wrong{border-color:var(--bad);color:var(--bad)}
 .pick-one.yes .letter,.pick-one.wrong .letter{color:inherit}
+#practice .picks,#practice .task>p{font-size:18px}#practice .task>.q{font-size:20px}#practice .soft,#practice .link{font-size:16px}#practice textarea,#points{font-size:18px}
 .task .answer{margin-top:0}.task .answer input{flex:0 1 240px}.task .hint:empty{display:none}
 .more{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;padding:22px 0}
 .end{margin-top:26px;padding-top:24px;align-items:center;gap:20px}
@@ -182,7 +183,7 @@ aside .btn{display:inline-block}.hide{position:absolute;clip-path:inset(50%);wid
 .topics a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;display:inline;padding:0;border:0}
 .topics a:hover,.rules a:hover{background:none;padding:0;text-decoration-color:currentColor}
 .rules li a{display:inline;padding:0;border:0;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
-@media(max-width:700px){.lesson{font-size:16px}.picks{grid-template-columns:1fr}.lesson .rule,.example{padding-left:14px;padding-right:14px}}
+@media(max-width:700px){.lesson{font-size:18.5px;line-height:1.65}.lesson h2,#practice h2{font-size:22px}.wide th{font-size:16px}.example summary{font-size:17px}#practice .task>.q{font-size:19px}#practice .picks,#practice .task>p{font-size:17.5px}.picks{grid-template-columns:1fr}.lesson .rule,.example{padding-left:14px;padding-right:14px}}
 /* the circle itself is drawn in common.js */
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 .switching *{transition:none!important}
