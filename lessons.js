@@ -9,6 +9,7 @@ const all=Object.values(LESSONS).flat();
 
 // Practice questions, from easy to hard. Those outside the exam programme are left out, as in the tests.
 for(const x of all){
+  if(x.tasks){x.pool=[...x.tasks].sort((a,b)=>a.level-b.level);continue} // lessons with questions of their own
   const skip=SUBJECTS[x.subject].skip||[], only=x.only&&new RegExp(x.only), not=x.not&&new RegExp(x.not);
   x.pool=PROBLEMS.filter(p=>p.subject===x.subject&&p.type!=="essay"&&!skip.includes(topic(p))&&!skip.includes(p.id)&&(x.ids?x.ids.includes(p.id):x.topics?.includes(topic(p)))
     &&(!only||only.test(p.ka[1]))&&(!not||!not.test(p.ka[1]))).sort((a,b)=>a.level-b.level);

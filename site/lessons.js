@@ -2502,6 +2502,1497 @@ Read the questions before the recording starts. Choose answers the first time an
 ]);
 // Georgian language and literature is taught and tested in Georgian, so only the titles have an English version.
 translateLessons("georgian",[["Old Georgian literature"],["The Knight in the Panther's Skin"],["Literature of the 18th and 19th centuries"],["Literature of the 20th century"],["Literary terms"],["Parts of speech and cases"],["Verb tenses and moods (screeves)"],["Vocabulary and spelling"],["Syntax"],["Correcting a text"],["Writing an essay"]]);
+// lessons/more.js
+// Second part of the lessons: files ending in "-more". Each lesson brings its own practice questions,
+// so they are not on the problems page or in the tests.
+// A lesson: {ka:[title, text], en:[title, text], tasks:[...]} or, for writing, {ka, en, write, writeEn} (see add.js for the signs in a text).
+// A task: [level 1-3, Georgian question, English question, answer, Georgian explanation, English explanation, unit]
+//   answer: a number, or [options, correct one first], or {k:[Georgian options], e:[English options]}, or {t:[accepted words]}
+//   An empty English question or explanation means that the Georgian one is shown.
+// Add new lessons only at the END of a file: the address of a lesson uses its number.
+const moreLessons=(subject,rows)=>rows.forEach(({ka,en=[],tasks,...o})=>{
+  const list=LESSONS[subject], n=list.length+1, id=subject+"-"+n;
+  list.push({id,subject,n,title:ka[0],text:ka[1],titleEn:en[0],textEn:en[1],...o,...tasks&&{tasks:tasks.map(([level,qKa,qEn,a,whyKa="",whyEn,unit],i)=>{
+    const p={id:`les-${id}-${i+1}`,subject,level,ka:["",qKa,"",whyKa],en:["",qEn||qKa,"",whyEn||whyKa]};
+    if(typeof a==="number")Object.assign(p,{type:"num",ans:a,tol:0.001});
+    else if(a.t){p.type="text";p.ans=null;p.ka.push([]);p.en.push(a.t)}
+    else{
+      // Move the correct option to a fixed but varied place.
+      const k=a.k||a, at=(n*3+i*7+(i>>1))%k.length, place=l=>{const x=[...l];[x[0],x[at]]=[x[at],x[0]];return x};
+      p.type="mc";p.ans=at;p.ka.push(place(k));p.en.push(place(a.e||k));
+    }
+    if(unit)p.unit=[unit,UNITS[unit]];
+    return p;
+  })}});
+});
+// lessons/math-more.js
+moreLessons("math",[
+{ka:["ირაციონალური განტოლებები",`ირაციონალურია განტოლება, რომელშიც უცნობი ფესვის ქვეშ დგას.
+# სამი ნაბიჯი
+- ფესვი ერთ მხარეს მარტო დატოვეთ.
+- ორივე მხარე კვადრატში აიყვანეთ და ამოხსენით.
+- ნაპოვნი x აუცილებლად ჩასვით საწყის განტოლებაში.
+= კვადრატში აყვანამ შეიძლება ზედმეტი ფესვი გააჩინოს. შემოწმება ამოხსნის ნაწილია.
+? √(2x + 3) = x
+! 2x + 3 = x², x² − 2x − 3 = 0, x = 3 ან x = −1. შემოწმება: √9 = 3 სწორია, √1 = −1 არასწორია. პასუხი: 3.
+# სწრაფი შემჩნევა
+- კვადრატული ფესვი უარყოფითი არასოდესაა. √x = −5 განტოლებას ამონახსნი არ აქვს.
+- √a = √b ნიშნავს a = b, თუ ეს რიცხვები უარყოფითი არ არის.
+# უტოლობა
+? √x < 4
+! ფესვი არსებობს, როცა x ≥ 0. კვადრატში აყვანა: x < 16. პასუხი: 0 ≤ x < 16.`],
+en:["Equations with roots",`In these equations the unknown stands under a root.
+# Three steps
+- Leave the root alone on one side.
+- Square both sides and solve.
+- Always put the x you found into the original equation.
+= Squaring can create an extra root. The check is part of the solution.
+? √(2x + 3) = x
+! 2x + 3 = x², x² − 2x − 3 = 0, x = 3 or x = −1. Check: √9 = 3 is true, √1 = −1 is false. Answer: 3.
+# Notice at once
+- A square root is never negative. √x = −5 has no solution.
+- √a = √b means a = b, if these numbers are not negative.
+# Inequality
+? √x < 4
+! The root exists when x ≥ 0. Squaring gives x < 16. Answer: 0 ≤ x < 16.`],
+tasks:[
+[1,"ამოხსენით: √(x − 1) = 4.","Solve √(x − 1) = 4.",17,"x − 1 = 16, x = 17.","x − 1 = 16, x = 17."],
+[1,"რამდენი ამონახსნი აქვს განტოლებას √x = −2?","How many solutions does √x = −2 have?",0,"კვადრატული ფესვი უარყოფითი ვერ იქნება.","A square root can't be negative."],
+[2,"ამოხსენით: √(x + 6) = x.","Solve √(x + 6) = x.",3,"x² − x − 6 = 0, x = 3 ან −2. −2 არ გამოდგება, რადგან √4 = 2.","x² − x − 6 = 0, x = 3 or −2. −2 fails, because √4 = 2."],
+[2,"ამოხსენით: √(2x − 1) = √(x + 4).","Solve √(2x − 1) = √(x + 4).",5,"2x − 1 = x + 4, x = 5. ფესვის ქვეშ ორივეგან 9 დგას.","2x − 1 = x + 4, x = 5. Both roots contain 9."],
+[2,"ამოხსენით: √(3x + 4) = x.","Solve √(3x + 4) = x.",4,"x² − 3x − 4 = 0, x = 4 ან −1. −1 ზედმეტი ფესვია.","x² − 3x − 4 = 0, x = 4 or −1. −1 is an extra root."],
+[3,"რამდენი მთელი რიცხვი აკმაყოფილებს უტოლობას √x < 3?","How many integers satisfy √x < 3?",9,"0 ≤ x < 9, ანუ 0-დან 8-მდე: 9 რიცხვი.","0 ≤ x < 9, that is from 0 to 8: 9 numbers."]]},
+
+{ka:["მაჩვენებლიანი და ლოგარითმული განტოლებები",`# ერთნაირი ფუძე
+ორივე მხარე ერთი რიცხვის ხარისხად ჩაწერეთ, შემდეგ მაჩვენებლები გაუტოლეთ.
+? 9ˣ = 27
+! 3²ˣ = 3³, 2x = 3, x = 1.5.
+# აღნიშვნა
+თუ განტოლებაში 2ˣ და 4ˣ ერთად გვხვდება, აღნიშნეთ 2ˣ = t. მაშინ 4ˣ = t².
+? 4ˣ − 6 · 2ˣ + 8 = 0
+! t² − 6t + 8 = 0, t = 2 ან t = 4. ამიტომ x = 1 ან x = 2.
+= t = aˣ ყოველთვის დადებითია. უარყოფითი t უკუაგდეთ.
+# ლოგარითმული განტოლება
+? log₂ x + log₂ (x − 2) = 3
+! x(x − 2) = 8, x² − 2x − 8 = 0, x = 4 ან x = −2. ლოგარითმის ქვეშ დადებითი რიცხვი უნდა იყოს, ამიტომ x = 4.
+# უტოლობა
+- თუ ფუძე 1-ზე მეტია, ნიშანი რჩება: 2ˣ > 2³ ნიშნავს x > 3.
+- თუ ფუძე 0-სა და 1-ს შორისაა, ნიშანი ბრუნდება: (1/2)ˣ > (1/2)³ ნიშნავს x < 3.`],
+en:["Exponential and logarithmic equations",`# The same base
+Write both sides as powers of one number, then make the exponents equal.
+? 9ˣ = 27
+! 3²ˣ = 3³, 2x = 3, x = 1.5.
+# A new letter
+If 2ˣ and 4ˣ appear together, write 2ˣ = t. Then 4ˣ = t².
+? 4ˣ − 6 · 2ˣ + 8 = 0
+! t² − 6t + 8 = 0, t = 2 or t = 4. So x = 1 or x = 2.
+= t = aˣ is always positive. Throw away a negative t.
+# Logarithmic equation
+? log₂ x + log₂ (x − 2) = 3
+! x(x − 2) = 8, x² − 2x − 8 = 0, x = 4 or x = −2. The number under a logarithm must be positive, so x = 4.
+# Inequality
+- If the base is greater than 1, the sign stays: 2ˣ > 2³ means x > 3.
+- If the base is between 0 and 1, the sign turns around: (1/2)ˣ > (1/2)³ means x < 3.`],
+tasks:[
+[1,"ამოხსენით: 3²ˣ = 81.","Solve 3²ˣ = 81.",2,"81 = 3⁴, 2x = 4, x = 2.","81 = 3⁴, 2x = 4, x = 2."],
+[1,"ამოხსენით: log₃ (x + 2) = 2.","Solve log₃ (x + 2) = 2.",7,"x + 2 = 9, x = 7.","x + 2 = 9, x = 7."],
+[2,"ამოხსენით: 2ˣ + 2ˣ⁺¹ = 24.","Solve 2ˣ + 2ˣ⁺¹ = 24.",3,"2ˣ + 2 · 2ˣ = 3 · 2ˣ = 24, 2ˣ = 8, x = 3.","2ˣ + 2 · 2ˣ = 3 · 2ˣ = 24, 2ˣ = 8, x = 3."],
+[2,"ამოხსენით უტოლობა: (1/2)ˣ > 8.","Solve the inequality (1/2)ˣ > 8.",["x < −3","x > −3","x < 3","x > 3"],"8 = (1/2)⁻³. ფუძე 1-ზე ნაკლებია, ამიტომ ნიშანი ბრუნდება: x < −3.","8 = (1/2)⁻³. The base is less than 1, so the sign turns around: x < −3."],
+[3,"იპოვეთ განტოლების ფესვების ჯამი: 9ˣ − 4 · 3ˣ + 3 = 0.","Find the sum of the roots of 9ˣ − 4 · 3ˣ + 3 = 0.",1,"t = 3ˣ: t² − 4t + 3 = 0, t = 1 ან 3. x = 0 და x = 1, ჯამი 1.","t = 3ˣ: t² − 4t + 3 = 0, t = 1 or 3. x = 0 and x = 1, the sum is 1."],
+[3,"ამოხსენით: log₂ x + log₂ (x − 6) = 4.","Solve log₂ x + log₂ (x − 6) = 4.",8,"x² − 6x − 16 = 0, x = 8 ან −2. −2 ლოგარითმის ქვეშ არ შეიძლება იდგეს.","x² − 6x − 16 = 0, x = 8 or −2. −2 can't stand under a logarithm."]]},
+
+{ka:["ტრიგონომეტრიული განტოლებები",`sin და cos ერთსა და იმავე მნიშვნელობას უსასრულოდ ბევრჯერ იღებს, ამიტომ პასუხში ვწერთ n-ს, სადაც n ნებისმიერი მთელი რიცხვია.
+|განტოლება|ამონახსნები
+|sin x = a|x = arcsin a + 2πn და x = π − arcsin a + 2πn
+|cos x = a|x = ±arccos a + 2πn
+|tg x = a|x = arctg a + πn
+= თუ a > 1 ან a < −1, მაშინ sin x = a და cos x = a განტოლებებს ამონახსნი არ აქვს.
+? sin x = 1/2
+! x = π/6 + 2πn ან x = 5π/6 + 2πn. გრადუსებში: 30° და 150°.
+# დაიმახსოვრეთ
+- sin x = 0: x = πn.
+- cos x = 0: x = π/2 + πn.
+# კვადრატული სახის განტოლება
+? 2cos² x − 3cos x + 1 = 0
+! cos x = t: 2t² − 3t + 1 = 0, t = 1 ან t = 1/2. პასუხი: x = 2πn ან x = ±π/3 + 2πn.
+# მამრავლებად დაშლა
+? sin x · cos x = sin x
+! sin x(cos x − 1) = 0. ამიტომ sin x = 0 ან cos x = 1, ანუ x = πn. sin x-ზე ნუ გაყოფთ, ფესვებს დაკარგავთ.`],
+en:["Trigonometric equations",`sin and cos take the same value infinitely many times, so the answer has the letter n, which is any integer.
+|Equation|Solutions
+|sin x = a|x = arcsin a + 2πn and x = π − arcsin a + 2πn
+|cos x = a|x = ±arccos a + 2πn
+|tan x = a|x = arctan a + πn
+= If a > 1 or a < −1, then sin x = a and cos x = a have no solutions.
+? sin x = 1/2
+! x = π/6 + 2πn or x = 5π/6 + 2πn. In degrees: 30° and 150°.
+# Remember
+- sin x = 0: x = πn.
+- cos x = 0: x = π/2 + πn.
+# Quadratic form
+? 2cos² x − 3cos x + 1 = 0
+! cos x = t: 2t² − 3t + 1 = 0, t = 1 or t = 1/2. Answer: x = 2πn or x = ±π/3 + 2πn.
+# Factoring
+? sin x · cos x = sin x
+! sin x(cos x − 1) = 0. So sin x = 0 or cos x = 1, that is x = πn. Don't divide by sin x: you would lose roots.`],
+tasks:[
+[1,"რამდენი ამონახსნი აქვს განტოლებას sin x = 2?","How many solutions does sin x = 2 have?",0,"sin x ყოველთვის −1-სა და 1-ს შორისაა.","sin x is always between −1 and 1."],
+[1,"იპოვეთ cos x = 1/2 განტოლების უმცირესი დადებითი ამონახსნი გრადუსებში.","Find the smallest positive solution of cos x = 1/2 in degrees.",60,"cos 60° = 1/2.","cos 60° = 1/2.","°"],
+[2,"რამდენი ამონახსნი აქვს sin x = 1/2 განტოლებას [0°; 360°] შუალედში?","How many solutions does sin x = 1/2 have in the interval [0°, 360°]?",2,"30° და 150°.","30° and 150°."],
+[2,"აირჩიეთ cos x = 0 განტოლების ამონახსნი.","Choose the solution of cos x = 0.",["x = π/2 + πn","x = πn","x = 2πn","x = π/4 + πn"],"cos ნულია 90°-ზე, 270°-ზე და ასე შემდეგ, ყოველ 180°-ში.","cos is zero at 90°, 270° and so on, every 180°."],
+[2,"რამდენი ამონახსნი აქვს tg x = 1 განტოლებას [0°; 360°] შუალედში?","How many solutions does tan x = 1 have in the interval [0°, 360°]?",2,"45° და 225°, რადგან ტანგენსის პერიოდი 180°-ია.","45° and 225°, because the period of the tangent is 180°."],
+[3,"რამდენი ამონახსნი აქვს 2sin² x − sin x = 0 განტოლებას [0°; 180°] შუალედში?","How many solutions does 2sin² x − sin x = 0 have in the interval [0°, 180°]?",4,"sin x = 0: 0° და 180°. sin x = 1/2: 30° და 150°.","sin x = 0: 0° and 180°. sin x = 1/2: 30° and 150°."]]},
+
+{ka:["ფუნქციის თვისებები და გრაფიკის გადატანა",`# ლუწი და კენტი
+- ლუწია, თუ f(−x) = f(x). გრაფიკი y ღერძის მიმართ სიმეტრიულია: x², |x|, cos x.
+- კენტია, თუ f(−x) = −f(x). გრაფიკი სათავის მიმართ სიმეტრიულია: x³, 1/x, sin x.
+? f(x) = x³ + x
+! f(−x) = −x³ − x = −f(x), ფუნქცია კენტია.
+# გრაფიკის გადატანა
+|ფორმულა|რა ხდება
+|f(x) + 3|3-ით ზევით
+|f(x) − 3|3-ით ქვევით
+|f(x − 3)|3-ით მარჯვნივ
+|f(x + 3)|3-ით მარცხნივ
+|−f(x)|სიმეტრია x ღერძის მიმართ
+= ფრჩხილში მინუსი მარჯვნივ გადატანაა, პლუსი კი მარცხნივ.
+# უდიდესი მნიშვნელობა
+? იპოვეთ y = −x² + 6x − 5 ფუნქციის უდიდესი მნიშვნელობა.
+! წვერო: x = −b/(2a) = −6/(−2) = 3. y = −9 + 18 − 5 = 4.
+# ღერძებთან გადაკვეთა
+- x ღერძთან: y = 0. ამოხსენით f(x) = 0.
+- y ღერძთან: x = 0. გამოთვალეთ f(0).`],
+en:["Properties of functions and moving a graph",`# Even and odd
+- Even, if f(−x) = f(x). The graph is symmetric about the y-axis: x², |x|, cos x.
+- Odd, if f(−x) = −f(x). The graph is symmetric about the origin: x³, 1/x, sin x.
+? f(x) = x³ + x
+! f(−x) = −x³ − x = −f(x), so the function is odd.
+# Moving a graph
+|Formula|What happens
+|f(x) + 3|3 up
+|f(x) − 3|3 down
+|f(x − 3)|3 to the right
+|f(x + 3)|3 to the left
+|−f(x)|reflection in the x-axis
+= A minus inside the brackets moves the graph right, a plus moves it left.
+# The greatest value
+? Find the greatest value of y = −x² + 6x − 5.
+! Vertex: x = −b/(2a) = −6/(−2) = 3. y = −9 + 18 − 5 = 4.
+# Crossing the axes
+- With the x-axis: y = 0. Solve f(x) = 0.
+- With the y-axis: x = 0. Calculate f(0).`],
+tasks:[
+[1,"f კენტი ფუნქციაა და f(4) = 7. იპოვეთ f(−4).","f is an odd function and f(4) = 7. Find f(−4).",-7,"კენტი ფუნქციისთვის f(−4) = −f(4) = −7.","For an odd function f(−4) = −f(4) = −7."],
+[1,"რომელია ლუწი ფუნქცია?","Which function is even?",["y = x² + 1","y = x³","y = x + 1","y = 1/x"],"(−x)² + 1 = x² + 1.","(−x)² + 1 = x² + 1."],
+[2,"y = x² პარაბოლა 3-ით მარჯვნივ და 2-ით ზევით გადაიტანეს. რომელია ახალი ფუნქცია?","The parabola y = x² was moved 3 to the right and 2 up. Which is the new function?",["y = (x − 3)² + 2","y = (x + 3)² + 2","y = (x − 3)² − 2","y = (x + 2)² + 3"],"მარჯვნივ გადატანა ფრჩხილში მინუსია, ზევით კი ბოლოში პლუსი.","A move right is a minus inside the brackets, a move up is a plus at the end."],
+[2,"რომელ x-ზე კვეთს y = 2x + 6 წრფე x ღერძს?","At which x does the line y = 2x + 6 cross the x-axis?",-3,"2x + 6 = 0, x = −3.","2x + 6 = 0, x = −3."],
+[3,"იპოვეთ y = −x² + 4x + 1 ფუნქციის უდიდესი მნიშვნელობა.","Find the greatest value of y = −x² + 4x + 1.",5,"წვერო x = 2, y = −4 + 8 + 1 = 5.","The vertex is at x = 2, y = −4 + 8 + 1 = 5."],
+[3,"იპოვეთ y = sin 3x ფუნქციის უმცირესი დადებითი პერიოდი გრადუსებში.","Find the smallest positive period of y = sin 3x in degrees.",120,"360° : 3 = 120°.","360° : 3 = 120°.","°"]]},
+
+{ka:["სინუსების თეორემა, ქორდები და მხებები",`# სინუსების თეორემა
+= a / sin A = b / sin B = c / sin C = 2R
+R შემოხაზული წრეწირის რადიუსია. თეორემა გამოიყენეთ, როცა იცით გვერდი და მისი მოპირდაპირე კუთხე.
+? a = 6, A = 30°. იპოვეთ R.
+! 2R = 6 : 0.5 = 12, R = 6.
+# რადიუსები და ფართობი
+= S = pr, S = abc / (4R)
+p ნახევარპერიმეტრია, r ჩახაზული წრეწირის რადიუსი.
+# კუთხეები წრეწირში
+- ცენტრალური კუთხე თავისი რკალის ტოლია.
+- ჩახაზული კუთხე ამავე რკალის ნახევარია.
+- დიამეტრზე დაყრდნობილი ჩახაზული კუთხე 90°-ია.
+# ქორდა, მკვეთი და მხები
+- ორი ქორდა E წერტილში იკვეთება: AE · EB = CE · ED.
+- წერტილიდან გავლებულია მხები და მკვეთი: მხები² = მკვეთის გარე ნაწილი · მთელი მკვეთი.
+- ერთი წერტილიდან გავლებული ორი მხები ტოლია.
+? მკვეთის გარე ნაწილი 4-ია, შიდა 5. იპოვეთ მხები.
+! მთელი მკვეთი: 4 + 5 = 9. მხები² = 4 · 9 = 36, მხები 6.`],
+en:["The law of sines, chords and tangents",`# The law of sines
+= a / sin A = b / sin B = c / sin C = 2R
+R is the radius of the circumscribed circle. Use the theorem when you know a side and the angle opposite it.
+? a = 6, A = 30°. Find R.
+! 2R = 6 : 0.5 = 12, R = 6.
+# Radii and area
+= S = pr, S = abc / (4R)
+p is half the perimeter, r is the radius of the inscribed circle.
+# Angles in a circle
+- A central angle equals its arc.
+- An inscribed angle is half of the same arc.
+- An inscribed angle that stands on a diameter is 90°.
+# Chord, secant and tangent
+- Two chords cross at E: AE · EB = CE · ED.
+- A tangent and a secant from one point: tangent² = outside part of the secant · whole secant.
+- Two tangents from one point are equal.
+? The outside part of a secant is 4, the inside part is 5. Find the tangent.
+! The whole secant: 4 + 5 = 9. tangent² = 4 · 9 = 36, the tangent is 6.`],
+tasks:[
+[1,"ცენტრალური კუთხე 80°-ია. რამდენი გრადუსია იმავე რკალზე დაყრდნობილი ჩახაზული კუთხე?","A central angle is 80°. How many degrees is the inscribed angle on the same arc?",40,"ჩახაზული კუთხე ცენტრალურის ნახევარია.","The inscribed angle is half of the central one.","°"],
+[1,"სამკუთხედის გვერდია 10, მისი მოპირდაპირე კუთხე კი 30°. იპოვეთ შემოხაზული წრეწირის რადიუსი.","A side of a triangle is 10 and the opposite angle is 30°. Find the radius of the circumscribed circle.",10,"2R = 10 : 0.5 = 20, R = 10.","2R = 10 : 0.5 = 20, R = 10."],
+[2,"ორი ქორდა იკვეთება. ერთის ნაწილებია 4 და 6, მეორის ერთი ნაწილია 3. იპოვეთ მეორე ნაწილი.","Two chords cross. The parts of one are 4 and 6, one part of the other is 3. Find its second part.",8,"4 · 6 = 3 · x, x = 8.","4 · 6 = 3 · x, x = 8."],
+[2,"სამკუთხედის ერთი გვერდი წრეწირის დიამეტრია, მესამე წვერო კი წრეწირზე დევს. კათეტებია 6 და 8. იპოვეთ რადიუსი.","One side of a triangle is a diameter of a circle and the third vertex lies on the circle. The legs are 6 and 8. Find the radius.",5,"კუთხე 90°-ია, დიამეტრი √(36 + 64) = 10.","The angle is 90°, the diameter is √(36 + 64) = 10."],
+[3,"მკვეთის გარე ნაწილია 2, შიდა ნაწილი 6. იპოვეთ იმავე წერტილიდან გავლებული მხები.","The outside part of a secant is 2, the inside part is 6. Find the tangent from the same point.",4,"მთელი მკვეთი 8-ია, 2 · 8 = 16, მხები 4.","The whole secant is 8, 2 · 8 = 16, the tangent is 4."],
+[3,"სამკუთხედის გვერდებია 13, 14 და 15, ფართობი 84. იპოვეთ ჩახაზული წრეწირის რადიუსი.","The sides of a triangle are 13, 14 and 15, the area is 84. Find the radius of the inscribed circle.",4,"p = 21, r = S/p = 84/21 = 4.","p = 21, r = S/p = 84/21 = 4."]]},
+
+{ka:["კუთხეები და ზედაპირები სივრცეში",`# წრფესა და სიბრტყეს შორის კუთხე
+ეს არის კუთხე წრფესა და სიბრტყეზე მის გეგმილს შორის. დახაზეთ მართკუთხა სამკუთხედი: დახრილი, გეგმილი, მართობი.
+? 10 სმ სიგრძის დახრილი სიბრტყესთან 30°-იან კუთხეს ქმნის. რა მანძილზეა მისი ზედა ბოლო სიბრტყიდან?
+! 10 · sin 30° = 5 სმ.
+# ორწახნაგა კუთხე
+ორი სიბრტყის გადაკვეთის წრფეზე აირჩიეთ წერტილი და თითოეულ სიბრტყეში ამ წრფის მართობი გაავლეთ. კუთხე ამ მართობებს შორისაა.
+# აპოთემა და მსახველი
+- აპოთემა: წესიერი პირამიდის გვერდითი წახნაგის სიმაღლე.
+- მსახველი l: კონუსის წვეროდან ფუძის წრეწირამდე მანძილი, l² = r² + h².
+|სხეული|გვერდითი ზედაპირი
+|პრიზმა|ფუძის პერიმეტრი · h
+|წესიერი პირამიდა|ფუძის პერიმეტრი · აპოთემა / 2
+|ცილინდრი|2πrh
+|კონუსი|πrl
+? წესიერი ოთხკუთხა პირამიდა: ფუძის გვერდი 6, სიმაღლე 4.
+! აპოთემა: √(4² + 3²) = 5. გვერდითი ზედაპირი: 24 · 5 / 2 = 60.
+= სფეროს კვეთა ცენტრიდან d მანძილზე წრეა, რომლის რადიუსია √(R² − d²).`],
+en:["Angles and surfaces in space",`# The angle between a line and a plane
+It is the angle between the line and its projection on the plane. Draw a right triangle: the slanted line, its projection, the perpendicular.
+? A slanted segment of 10 cm makes an angle of 30° with a plane. How far is its upper end from the plane?
+! 10 · sin 30° = 5 cm.
+# Dihedral angle
+Choose a point on the line where the two planes meet and draw a perpendicular to this line in each plane. The angle is between these perpendiculars.
+# Slant height
+- In a regular pyramid it is the height of a side face.
+- In a cone, l is the distance from the top to the circle of the base, l² = r² + h².
+|Solid|Lateral surface
+|Prism|perimeter of the base · h
+|Regular pyramid|perimeter of the base · slant height / 2
+|Cylinder|2πrh
+|Cone|πrl
+? A regular square pyramid: side of the base 6, height 4.
+! Slant height: √(4² + 3²) = 5. Lateral surface: 24 · 5 / 2 = 60.
+= A section of a sphere at a distance d from the centre is a circle with radius √(R² − d²).`],
+tasks:[
+[1,"კონუსის ფუძის რადიუსია 6, სიმაღლე 8. იპოვეთ მსახველი.","The radius of the base of a cone is 6, its height is 8. Find the slant height.",10,"l = √(36 + 64) = 10.","l = √(36 + 64) = 10."],
+[1,"რა კუთხეს ქმნის კუბის გვერდითი წახნაგის დიაგონალი ფუძის სიბრტყესთან (გრადუსებში)?","What angle does the diagonal of a side face of a cube make with the plane of the base (in degrees)?",45,"წახნაგი კვადრატია, დიაგონალი კუთხეს შუაზე ყოფს.","The face is a square and the diagonal halves its angle.","°"],
+[2,"სფეროს რადიუსია 5. ცენტრიდან 3-ის ტოლ მანძილზე სიბრტყით გაკვეთეს. იპოვეთ კვეთის რადიუსი.","The radius of a sphere is 5. It is cut by a plane at a distance of 3 from the centre. Find the radius of the section.",4,"√(25 − 9) = 4.","√(25 − 9) = 4."],
+[2,"ცილინდრის რადიუსია 2, სიმაღლე 5. გვერდითი ზედაპირი kπ-ის ტოლია. იპოვეთ k.","The radius of a cylinder is 2, its height is 5. The lateral surface is kπ. Find k.",20,"2πrh = 2π · 2 · 5 = 20π.","2πrh = 2π · 2 · 5 = 20π."],
+[3,"წესიერი ოთხკუთხა პირამიდის ფუძის გვერდია 10, სიმაღლე 12. იპოვეთ გვერდითი ზედაპირი.","The side of the base of a regular square pyramid is 10, its height is 12. Find the lateral surface.",260,"აპოთემა √(144 + 25) = 13. 40 · 13 / 2 = 260.","The slant height is √(144 + 25) = 13. 40 · 13 / 2 = 260."],
+[3,"კონუსის რადიუსია 3, სიმაღლე 4. გვერდითი ზედაპირი kπ-ის ტოლია. იპოვეთ k.","The radius of a cone is 3, its height is 4. The lateral surface is kπ. Find k.",15,"l = 5, πrl = 15π.","l = 5, πrl = 15π."]]},
+
+{ka:["წრფის განტოლება",`= y = kx + b
+k გვიჩვენებს, რამდენით იცვლება y, როცა x 1-ით იზრდება.
+# წრფე ორ წერტილზე
+? დაწერეთ (1, 2) და (3, 8) წერტილებზე გამავალი წრფის განტოლება.
+! k = (8 − 2)/(3 − 1) = 3. ჩასვით (1, 2): 2 = 3 + b, b = −1. პასუხი: y = 3x − 1.
+# პარალელური და მართობული წრფეები
+- პარალელურია: k₁ = k₂.
+- მართობულია: k₁ · k₂ = −1.
+? იპოვეთ y = 4x + 1 წრფის მართობული წრფის k.
+! k = −1/4.
+# გადაკვეთის წერტილი
+ორი განტოლება სისტემად ამოხსენით: kx + b გაუტოლეთ მეორე წრფის kx + b-ს.
+# მანძილი წერტილიდან წრფემდე
+= d = |Ax₀ + By₀ + C| / √(A² + B²), წრფე: Ax + By + C = 0
+? იპოვეთ მანძილი (0, 0) წერტილიდან 3x + 4y − 15 = 0 წრფემდე.
+! |−15| / √(9 + 16) = 15/5 = 3.`],
+en:["The equation of a line",`= y = kx + b
+k shows how much y changes when x grows by 1.
+# A line through two points
+? Write the equation of the line through (1, 2) and (3, 8).
+! k = (8 − 2)/(3 − 1) = 3. Put in (1, 2): 2 = 3 + b, b = −1. Answer: y = 3x − 1.
+# Parallel and perpendicular lines
+- Parallel: k₁ = k₂.
+- Perpendicular: k₁ · k₂ = −1.
+? Find k for a line perpendicular to y = 4x + 1.
+! k = −1/4.
+# The point where lines cross
+Solve the two equations as a system: make kx + b of one line equal to kx + b of the other.
+# Distance from a point to a line
+= d = |Ax₀ + By₀ + C| / √(A² + B²), the line is Ax + By + C = 0
+? Find the distance from (0, 0) to the line 3x + 4y − 15 = 0.
+! |−15| / √(9 + 16) = 15/5 = 3.`],
+tasks:[
+[1,"რომელი წერტილი დევს y = 2x − 3 წრფეზე?","Which point lies on the line y = 2x − 3?",["(4, 5)","(5, 4)","(3, 0)","(0, 3)"],"2 · 4 − 3 = 5.","2 · 4 − 3 = 5."],
+[1,"y = x + 1 და y = −x + 5 წრფეები იკვეთება. რას უდრის გადაკვეთის წერტილის x?","The lines y = x + 1 and y = −x + 5 cross. What is x at the crossing point?",2,"x + 1 = −x + 5, 2x = 4, x = 2.","x + 1 = −x + 5, 2x = 4, x = 2."],
+[2,"იპოვეთ y = 2x + 1 წრფის მართობული წრფის კუთხური კოეფიციენტი.","Find the slope of a line perpendicular to y = 2x + 1.",-0.5,"2 · k = −1, k = −0.5.","2 · k = −1, k = −0.5."],
+[2,"წრფე y = 3x − 4-ის პარალელურია და (0, 5) წერტილზე გადის. იპოვეთ y, როცა x = 2.","A line is parallel to y = 3x − 4 and passes through (0, 5). Find y when x = 2.",11,"y = 3x + 5, ამიტომ y = 11.","y = 3x + 5, so y = 11."],
+[2,"იპოვეთ მანძილი (0, 0) წერტილიდან 3x + 4y − 10 = 0 წრფემდე.","Find the distance from (0, 0) to the line 3x + 4y − 10 = 0.",2,"10/5 = 2.","10/5 = 2."],
+[3,"იპოვეთ 2x + y = 6 წრფითა და კოორდინატთა ღერძებით შემოსაზღვრული სამკუთხედის ფართობი.","Find the area of the triangle bounded by the line 2x + y = 6 and the coordinate axes.",9,"წრფე ღერძებს კვეთს (3, 0) და (0, 6) წერტილებში: 3 · 6 / 2 = 9.","The line crosses the axes at (3, 0) and (0, 6): 3 · 6 / 2 = 9."]]},
+
+{ka:["ინტერვალების მეთოდი",`ეს მეთოდი ხსნის უტოლობებს, რომლებშიც ნამრავლი ან წილადი ნულს ედრება.
+# ნაბიჯები
+- იპოვეთ, სად ხდება ნული მრიცხველი და მნიშვნელი.
+- ეს წერტილები რიცხვით ღერძზე მონიშნეთ.
+- თითოეულ შუალედში ერთი რიცხვი აიღეთ და ნიშანი დაადგინეთ.
+- აირჩიეთ საჭირო შუალედები.
+? (x − 1)(x + 2) / (x − 4) ≥ 0
+! წერტილებია −2, 1 და 4. ნიშნები მარცხნიდან: −, +, −, +. პასუხი: −2 ≤ x ≤ 1 ან x > 4.
+= მნიშვნელის ნული პასუხში არასოდეს შედის, თუნდაც ნიშანი ≥ იყოს.
+# ლუწი ხარისხი
+(x − 3)² უარყოფითი არასოდესაა, ამიტომ 3-ზე გავლისას ნიშანი არ იცვლება.
+# ხშირი შეცდომა
+? 1/x > 1/2
+! x-ზე პირდაპირ ნუ გაამრავლებთ, რადგან მისი ნიშანი უცნობია. გადაიტანეთ: (2 − x)/(2x) > 0. პასუხი: 0 < x < 2.`],
+en:["The interval method",`This method solves inequalities where a product or a fraction is compared with zero.
+# Steps
+- Find where the numerator and the denominator are zero.
+- Mark these points on the number line.
+- Take one number from each interval and find the sign.
+- Choose the intervals you need.
+? (x − 1)(x + 2) / (x − 4) ≥ 0
+! The points are −2, 1 and 4. The signs from the left: −, +, −, +. Answer: −2 ≤ x ≤ 1 or x > 4.
+= A zero of the denominator is never part of the answer, even if the sign is ≥.
+# Even power
+(x − 3)² is never negative, so the sign does not change at 3.
+# Common mistake
+? 1/x > 1/2
+! Don't simply multiply by x: its sign is unknown. Move everything to one side: (2 − x)/(2x) > 0. Answer: 0 < x < 2.`],
+tasks:[
+[1,"რამდენი მთელი რიცხვი აკმაყოფილებს უტოლობას (x − 2)(x − 7) < 0?","How many integers satisfy (x − 2)(x − 7) < 0?",4,"2 < x < 7: 3, 4, 5, 6.","2 < x < 7: 3, 4, 5, 6."],
+[1,"ამოხსენით უტოლობა (x − 3)² ≤ 0 და ჩაწერეთ x.","Solve (x − 3)² ≤ 0 and write x.",3,"კვადრატი უარყოფითი ვერ იქნება, ამიტომ მხოლოდ ნული გამოდგება: x = 3.","A square can't be negative, so only zero works: x = 3."],
+[2,"ამოხსენით: (5 − x)/(x + 2) > 0.","Solve (5 − x)/(x + 2) > 0.",{k:["−2 < x < 5","x < −2 ან x > 5","x > 5","−5 < x < 2"],e:["−2 < x < 5","x < −2 or x > 5","x > 5","−5 < x < 2"]},"x = 0: 5/2 დადებითია, ამიტომ შუა შუალედი გვჭირდება.","x = 0: 5/2 is positive, so we need the middle interval."],
+[2,"რამდენი მთელი რიცხვი აკმაყოფილებს უტოლობას (x + 2)/(x − 3) ≤ 0?","How many integers satisfy (x + 2)/(x − 3) ≤ 0?",5,"−2 ≤ x < 3: −2, −1, 0, 1, 2. 3 არ შედის, მნიშვნელი ნულია.","−2 ≤ x < 3: −2, −1, 0, 1, 2. 3 is not included: the denominator is zero."],
+[3,"რამდენი დადებითი მთელი რიცხვი აკმაყოფილებს უტოლობას x²(x − 7) < 0?","How many positive integers satisfy x²(x − 7) < 0?",6,"x < 7 და x ≠ 0. დადებითებია 1-დან 6-მდე.","x < 7 and x ≠ 0. The positive ones are 1 to 6."],
+[3,"იპოვეთ უდიდესი მთელი x, რომლისთვისაც 6/x > 1.","Find the greatest integer x for which 6/x > 1.",5,"(6 − x)/x > 0, 0 < x < 6.","(6 − x)/x > 0, 0 < x < 6."]]},
+
+{ka:["როგორ დავწეროთ სრული ამოხსნა",`გამოცდის ბოლო ამოცანებში მარტო პასუხი საკმარისი არ არის. შემფასებელმა უნდა დაინახოს, როგორ მიხვედით მასთან.
+# რა უნდა ჩანდეს
+- აღნიშვნა: რა არის x. მაგალითად, „ვთქვათ, x არის პირველი ტურისტის სიჩქარე“.
+- განტოლება ან ნახაზი: საიდან გამოდის ის.
+- ამოხსნა: ნაბიჯები რიგზე, ერთი სტრიქონი ერთი გარდაქმნა.
+- დასაბუთება: რომელი თეორემა ან თვისება გამოიყენეთ.
+- შემოწმება და პასუხი ერთეულით.
+? მართკუთხედის ერთი გვერდი მეორეზე 3-ით მეტია, ფართობი 40-ია. იპოვეთ პერიმეტრი.
+! ვთქვათ, მცირე გვერდი x-ია, მაშინ დიდი x + 3. x(x + 3) = 40, x² + 3x − 40 = 0, x = 5 ან x = −8. გვერდი უარყოფითი ვერ იქნება, ამიტომ x = 5, დიდი გვერდი 8. P = 2(5 + 8) = 26. პასუხი: 26.
+= თუ ამოცანა ბოლომდე ვერ ამოხსენით, დაწერეთ ის, რაც იცით. სწორ ნაბიჯებს შეიძლება ქულა ჰქონდეს.
+# ნახაზი გეომეტრიაში
+- დახაზეთ დიდად და მონიშნეთ მოცემული სიდიდეები.
+- დაასახელეთ ტოლი კუთხეები და ტოლი გვერდები.`],
+en:["How to write a full solution",`In the last problems of the exam the answer alone is not enough. The examiner must see how you reached it.
+# What must be visible
+- The letter: what x is. For example, "Let x be the speed of the first hiker".
+- The equation or the drawing: where it comes from.
+- The solution: steps in order, one change per line.
+- The reason: which theorem or property you used.
+- The check, and the answer with its unit.
+? One side of a rectangle is 3 longer than the other, the area is 40. Find the perimeter.
+! Let the shorter side be x, then the longer one is x + 3. x(x + 3) = 40, x² + 3x − 40 = 0, x = 5 or x = −8. A side can't be negative, so x = 5 and the longer side is 8. P = 2(5 + 8) = 26. Answer: 26.
+= If you can't finish a problem, write what you know. Correct steps may earn points.
+# Drawings in geometry
+- Draw large and mark the given values.
+- Name the equal angles and the equal sides.`],
+write:{task:"დაწერეთ სრული ამოხსნა:\n\nორი ქალაქი ერთმანეთისგან 120 კმ-ითაა დაშორებული. მოტოციკლი ამ გზას ველოსიპედზე 6 საათით ნაკლებ დროში გადის, რადგან მისი სიჩქარე 45 კმ/სთ-ით მეტია. იპოვეთ ველოსიპედის სიჩქარე.",points:["წერია, რა არის x: ველოსიპედის სიჩქარე.","განტოლება: 120/x − 120/(x + 45) = 6.","გამარტივება: x² + 45x − 900 = 0.","ფესვები: x = 15 და x = −60. ახსნილია, რატომ არ გამოდგება −60.","შემოწმება: 120/15 = 8 სთ, 120/60 = 2 სთ, სხვაობა 6 სთ.","პასუხი ერთეულით: 15 კმ/სთ."]},
+writeEn:{task:"Write a full solution:\n\nTwo towns are 120 km apart. A motorcycle covers this distance in 6 hours less than a bicycle, because its speed is 45 km/h higher. Find the speed of the bicycle.",points:["You wrote what x is: the speed of the bicycle.","The equation: 120/x − 120/(x + 45) = 6.","Simplified: x² + 45x − 900 = 0.","The roots: x = 15 and x = −60. You explained why −60 doesn't work.","The check: 120/15 = 8 h, 120/60 = 2 h, the difference is 6 h.","The answer with its unit: 15 km/h."]}}
+]);
+// lessons/physics-more.js
+moreLessons("physics",[
+{ka:["ფარდობითი მოძრაობა და მოძრაობის გრაფიკები",`სიჩქარე იმაზეა დამოკიდებული, საიდან ვაკვირდებით სხეულს.
+# ერთი წრფის გასწვრივ
+- ერთმანეთის შესახვედრად: სიჩქარეები იკრიბება.
+- ერთი მიმართულებით: დიდს პატარა აკლდება.
+- დინების მიმართულებით: v = ნავი + დინება. საწინააღმდეგოდ: v = ნავი − დინება.
+? ნავი დინების მიმართულებით 14 კმ/სთ-ით მოძრაობს, საწინააღმდეგოდ 10 კმ/სთ-ით.
+! დინება: (14 − 10)/2 = 2 კმ/სთ. ნავი: (14 + 10)/2 = 12 კმ/სთ.
+# მართობული სიჩქარეები
+= v = √(v₁² + v₂²)
+# გრაფიკი
+|გრაფიკი|დახრა გვიჩვენებს|ფართობი გრაფიკის ქვეშ
+|კოორდინატი x(t)|სიჩქარეს|
+|სიჩქარე v(t)|აჩქარებას|გავლილ მანძილს
+? სიჩქარე 4 წამში თანაბრად იზრდება 0-დან 8 მ/წმ-მდე.
+! აჩქარება: 8/4 = 2 მ/წმ². მანძილი სამკუთხედის ფართობია: 4 · 8/2 = 16 მ.
+# საშუალო სიჩქარე
+= მთელი გზა / მთელი დრო, და არა სიჩქარეების საშუალო`],
+en:["Relative motion and graphs of motion",`Speed depends on where we watch the body from.
+# Along one line
+- Towards each other: the speeds add up.
+- In the same direction: subtract the smaller from the larger.
+- With the current: v = boat + current. Against it: v = boat − current.
+? A boat moves at 14 km/h with the current and at 10 km/h against it.
+! Current: (14 − 10)/2 = 2 km/h. Boat: (14 + 10)/2 = 12 km/h.
+# Perpendicular speeds
+= v = √(v₁² + v₂²)
+# Graphs
+|Graph|The slope shows|Area under the graph
+|position x(t)|speed|
+|speed v(t)|acceleration|distance
+? The speed grows evenly from 0 to 8 m/s in 4 seconds.
+! Acceleration: 8/4 = 2 m/s². The distance is the area of a triangle: 4 · 8/2 = 16 m.
+# Average speed
+= whole distance / whole time, not the average of the speeds`],
+tasks:[
+[1,"ორი მატარებელი ერთმანეთისკენ 20 მ/წმ და 15 მ/წმ სიჩქარით მოძრაობს. რა სიჩქარით უახლოვდებიან ისინი ერთმანეთს?","Two trains move towards each other at 20 m/s and 15 m/s. How fast do they approach each other?",35,"20 + 15 = 35 მ/წმ.","20 + 15 = 35 m/s.","m/s"],
+[1,"v(t) გრაფიკი ჰორიზონტალური წრფეა ნულის ზემოთ. როგორ მოძრაობს სხეული?","The graph v(t) is a horizontal line above zero. How does the body move?",{k:["თანაბრად","აჩქარებულად","შენელებულად","უძრავია"],e:["at a constant speed","it speeds up","it slows down","it doesn't move"]},"სიჩქარე არ იცვლება.","The speed doesn't change."],
+[2,"ნავის სიჩქარე დინების მიმართულებით 18 კმ/სთ-ია, საწინააღმდეგოდ 12 კმ/სთ. იპოვეთ დინების სიჩქარე.","A boat moves at 18 km/h with the current and at 12 km/h against it. Find the speed of the current.",3,"(18 − 12)/2 = 3 კმ/სთ.","(18 − 12)/2 = 3 km/h.","km/h"],
+[2,"მოცურავე დინების მართობულად 4 მ/წმ სიჩქარით ცურავს, დინება 3 მ/წმ-ია. იპოვეთ მისი სიჩქარე ნაპირის მიმართ.","A boat heads across a river at 4 m/s, the current is 3 m/s. Find its speed relative to the bank.",5,"√(16 + 9) = 5 მ/წმ.","√(16 + 9) = 5 m/s.","m/s"],
+[2,"სიჩქარე 4 წამში თანაბრად გაიზარდა 0-დან 10 მ/წმ-მდე. იპოვეთ გავლილი მანძილი.","The speed grew evenly from 0 to 10 m/s in 4 seconds. Find the distance covered.",20,"სამკუთხედის ფართობი: 4 · 10/2 = 20 მ.","The area of the triangle: 4 · 10/2 = 20 m.","m"],
+[3,"ავტომობილმა გზის პირველი ნახევარი 60 კმ/სთ-ით გაიარა, მეორე 30 კმ/სთ-ით. იპოვეთ საშუალო სიჩქარე.","A car covered the first half of the road at 60 km/h and the second half at 30 km/h. Find the average speed.",40,"ავიღოთ 120 კმ: 60/60 + 60/30 = 3 სთ, 120/3 = 40 კმ/სთ.","Take 120 km: 60/60 + 60/30 = 3 h, 120/3 = 40 km/h.","km/h"]]},
+
+{ka:["დახრილი სიბრტყე და ძაფით შეერთებული სხეულები",`# დახრილი სიბრტყე
+სიმძიმის ძალა ორ ნაწილად დაშალეთ.
+= სიბრტყის გასწვრივ: mg sin α. სიბრტყის მართობულად: N = mg cos α
+- ხახუნი: F = μN = μmg cos α.
+- სრიალის აჩქარება: a = g(sin α − μ cos α).
+- თუ სხეული თანაბრად სრიალებს, μ = tg α.
+# შეერთებული სხეულები
+თითოეული სხეულისთვის ცალკე დაწერეთ F = ma. ძაფით შეერთებული სხეულების აჩქარება სიდიდით ერთნაირია, დაჭიმულობა კი ძაფის ორივე ბოლოზე ტოლია.
+? ჭოჭონაქზე 3 კგ და 2 კგ ტვირთები კიდია. g = 10 მ/წმ².
+! 30 − T = 3a, T − 20 = 2a. შევკრიბოთ: 10 = 5a, a = 2 მ/წმ². T = 20 + 4 = 24 ნ.
+? 2 კგ და 3 კგ ძელები ძაფითაა შეერთებული. 2 კგ-იანს 10 ნ ძალით ექაჩებიან, ხახუნი არ არის.
+! მთელი სისტემა: a = 10/5 = 2 მ/წმ². ძაფი მხოლოდ 3 კგ-იანს ექაჩება: T = 3 · 2 = 6 ნ.
+= ჯერ მთელი სისტემის აჩქარება იპოვეთ, შემდეგ ერთი სხეული განიხილეთ.`],
+en:["Inclined planes and connected bodies",`# Inclined plane
+Split the force of gravity into two parts.
+= Along the plane: mg sin α. Perpendicular to it: N = mg cos α
+- Friction: F = μN = μmg cos α.
+- Acceleration when sliding: a = g(sin α − μ cos α).
+- If the body slides at a constant speed, μ = tan α.
+# Connected bodies
+Write F = ma for each body separately. Bodies joined by a string have the same size of acceleration, and the tension is equal at both ends of the string.
+? Weights of 3 kg and 2 kg hang over a pulley. g = 10 m/s².
+! 30 − T = 3a, T − 20 = 2a. Add them: 10 = 5a, a = 2 m/s². T = 20 + 4 = 24 N.
+? Blocks of 2 kg and 3 kg are joined by a string. The 2 kg block is pulled with a force of 10 N, there is no friction.
+! The whole system: a = 10/5 = 2 m/s². The string pulls only the 3 kg block: T = 3 · 2 = 6 N.
+= First find the acceleration of the whole system, then look at one body.`],
+tasks:[
+[1,"4 კგ სხეული 30°-იან დახრილ სიბრტყეზე დევს. რას უდრის სიმძიმის ძალის ნაწილი სიბრტყის გასწვრივ? g = 10 მ/წმ².","A 4 kg body lies on a plane inclined at 30°. What is the part of gravity along the plane? g = 10 m/s².",20,"mg sin 30° = 40 · 0.5 = 20 ნ.","mg sin 30° = 40 · 0.5 = 20 N.","N"],
+[1,"2 კგ და 3 კგ ძელები ძაფითაა შეერთებული და გლუვ მაგიდაზე 20 ნ ძალა ექაჩება. იპოვეთ აჩქარება.","Blocks of 2 kg and 3 kg are joined by a string and pulled along a smooth table with a force of 20 N. Find the acceleration.",4,"a = 20/(2 + 3) = 4 მ/წმ².","a = 20/(2 + 3) = 4 m/s².","m/s²"],
+[2,"2 კგ ძელს ექაჩებიან, 3 კგ ძელი კი მას ძაფით მისდევს. აჩქარებაა 4 მ/წმ², ხახუნი არ არის. იპოვეთ ძაფის დაჭიმულობა.","A 2 kg block is pulled and a 3 kg block follows it on a string. The acceleration is 4 m/s². Find the tension of the string (no friction).",12,"T = 3 · 4 = 12 ნ.","T = 3 · 4 = 12 N.","N"],
+[2,"ჭოჭონაქზე 6 კგ და 4 კგ ტვირთები კიდია. იპოვეთ აჩქარება, g = 10 მ/წმ².","Weights of 6 kg and 4 kg hang over a pulley. Find the acceleration, g = 10 m/s².",2,"a = (60 − 40)/10 = 2 მ/წმ².","a = (60 − 40)/10 = 2 m/s².","m/s²"],
+[3,"ჭოჭონაქზე 6 კგ და 4 კგ ტვირთები კიდია. იპოვეთ ძაფის დაჭიმულობა, g = 10 მ/წმ².","Weights of 6 kg and 4 kg hang over a pulley. Find the tension of the string, g = 10 m/s².",48,"a = 2, T = 4 · (10 + 2) = 48 ნ.","a = 2, T = 4 · (10 + 2) = 48 N.","N"],
+[3,"სხეული დახრილ სიბრტყეზე სრიალებს: sin α = 0.6, cos α = 0.8, μ = 0.5, g = 10 მ/წმ². იპოვეთ აჩქარება.","A body slides down a plane: sin α = 0.6, cos α = 0.8, μ = 0.5, g = 10 m/s². Find the acceleration.",2,"10 · (0.6 − 0.5 · 0.8) = 2 მ/წმ².","10 · (0.6 − 0.5 · 0.8) = 2 m/s².","m/s²"]]},
+
+{ka:["შეჯახება და ენერგია ერთ ამოცანაში",`რთულ ამოცანაში ხშირად ორი კანონი გვჭირდება. მთავარია ვიცოდეთ, რომელი როდის.
+|სიტუაცია|იმპულსი|მექანიკური ენერგია
+|დრეკადი შეჯახება|ინახება|ინახება
+|არადრეკადი შეჯახება (სხეულები ერთად მოძრაობენ)|ინახება|ნაწილი სითბოდ იქცევა
+|სრიალი ან რხევა ხახუნის გარეშე|იცვლება|ინახება
+# არადრეკადი შეჯახება
+? 2 კგ ბურთი 6 მ/წმ სიჩქარით უძრავ 4 კგ ბურთს ეჯახება და ერთად მოძრაობენ.
+! 2 · 6 = (2 + 4)v, v = 2 მ/წმ. ენერგია იყო 36 ჯ, დარჩა 6 · 4/2 = 12 ჯ. სითბოდ იქცა 24 ჯ.
+# შეჯახების შემდეგ აწევა
+შეჯახებაში იმპულსი გამოიყენეთ, შემდეგ აწევაში ენერგია: h = v²/(2g).
+? ზემოთ ნაპოვნი 2 მ/წმ სიჩქარით რა სიმაღლეზე ავა ძაფზე დაკიდებული სხეული?
+! h = 4/20 = 0.2 მ.
+# ხახუნი
+= ენერგიის დანაკარგი = დასაწყისის ენერგია − ბოლოს ენერგია = ხახუნის ძალის მუშაობა`],
+en:["Collisions and energy in one problem",`A harder problem often needs two laws. The key is to know which one to use when.
+|Situation|Momentum|Mechanical energy
+|elastic collision|conserved|conserved
+|inelastic collision (the bodies move together)|conserved|part becomes heat
+|sliding or swinging without friction|changes|conserved
+# Inelastic collision
+? A 2 kg ball at 6 m/s hits a 4 kg ball at rest, and they move together.
+! 2 · 6 = (2 + 4)v, v = 2 m/s. The energy was 36 J, now it is 6 · 4/2 = 12 J. 24 J became heat.
+# Rising after a collision
+Use momentum for the collision, then energy for the rise: h = v²/(2g).
+? How high does a body hanging on a string rise with the speed of 2 m/s found above?
+! h = 4/20 = 0.2 m.
+# Friction
+= lost energy = energy at the start − energy at the end = work of friction`],
+tasks:[
+[1,"1 კგ ბურთი 8 მ/წმ სიჩქარით უძრავ 3 კგ ბურთს ეჯახება და ერთად მოძრაობენ. იპოვეთ სიჩქარე.","A 1 kg ball at 8 m/s hits a 3 kg ball at rest and they move together. Find their speed.",2,"1 · 8 = 4v, v = 2 მ/წმ.","1 · 8 = 4v, v = 2 m/s.","m/s"],
+[1,"რა ინახება ყოველთვის, როცა ჩაკეტილ სისტემაში ორი სხეული ერთმანეთს ეჯახება?","What is always conserved when two bodies collide in a closed system?",{k:["იმპულსი","კინეტიკური ენერგია","სიჩქარე","ძალა"],e:["momentum","kinetic energy","speed","force"]},"კინეტიკური ენერგია მხოლოდ დრეკადი შეჯახებისას ინახება.","Kinetic energy is conserved only in an elastic collision."],
+[2,"სხეული 5 მ სიმაღლიდან ხახუნის გარეშე ჩამოსრიალდა. იპოვეთ სიჩქარე ბოლოს, g = 10 მ/წმ².","A body slid down from a height of 5 m without friction. Find its speed at the bottom, g = 10 m/s².",10,"v = √(2gh) = √100 = 10 მ/წმ.","v = √(2gh) = √100 = 10 m/s.","m/s"],
+[2,"ძაფზე დაკიდებულ სხეულს ქვედა წერტილში 4 მ/წმ სიჩქარე აქვს. რა სიმაღლეზე ავა ის? g = 10 მ/წმ².","A body on a string has a speed of 4 m/s at the lowest point. How high will it rise? g = 10 m/s².",0.8,"h = 16/20 = 0.8 მ.","h = 16/20 = 0.8 m.","m"],
+[3,"1 კგ ბურთი 8 მ/წმ სიჩქარით უძრავ 3 კგ ბურთს ეჯახება და ერთად მოძრაობენ. რამდენი ჯოული იქცა სითბოდ?","A 1 kg ball at 8 m/s hits a 3 kg ball at rest and they move together. How many joules became heat?",24,"იყო 32 ჯ, დარჩა 4 · 4/2 = 8 ჯ. სხვაობა 24 ჯ.","There were 32 J, 4 · 4/2 = 8 J are left. The difference is 24 J.","J"],
+[3,"50 კგ მოთხილამურე 10 მ სიმაღლიდან დაეშვა და ბოლოს 10 მ/წმ სიჩქარე ჰქონდა. რამდენი ენერგია დაიკარგა ხახუნზე? g = 10 მ/წმ².","A 50 kg skier went down from a height of 10 m and had a speed of 10 m/s at the bottom. How much energy was lost to friction? g = 10 m/s².",2500,"5000 − 2500 = 2500 ჯ.","5000 − 2500 = 2500 J.","J"]]},
+
+{ka:["შესაბამისობის დავალება: სიდიდე, ერთეული, გრაფიკი",`გამოცდაზე არის დავალებები, სადაც ორი სვეტი უნდა დააკავშიროთ. ჯერ ის წყვილები მონიშნეთ, რომლებშიც დარწმუნებული ხართ.
+# ერთეულის დაშლა
+ერთეული ფორმულიდან გამოდის.
+|სიდიდე|ფორმულა|ერთეული
+|ძალა|ma|ნ = კგ·მ/წმ²
+|მუშაობა|Fs|ჯ = ნ·მ
+|სიმძლავრე|A/t|ვტ = ჯ/წმ
+|წნევა|F/S|პა = ნ/მ²
+|ტევადობა|q/U|ფ = კ/ვ
+|ძაბვა|A/q|ვ = ჯ/კ
+|ძალის იმპულსი|Ft|ნ·წმ = კგ·მ/წმ
+# გრაფიკის ფორმა
+|დამოკიდებულება|გრაფიკი
+|y = kx (მაგალითად, I ძაბვაზე)|სათავეზე გამავალი წრფე
+|y = kx² (Eₖ სიჩქარეზე)|პარაბოლა
+|y = k/x (p მოცულობაზე, T მუდმივია)|ჰიპერბოლა
+|sin ან cos (რხევა დროზე)|ტალღა
+? როგორია აირის წნევის გრაფიკი ტემპერატურაზე (კელვინებში), თუ მოცულობა მუდმივია?
+! p/T = const, ამიტომ p = kT: წრფე, რომელიც სათავეზე გადის.
+= დახრა გაყოფას ნიშნავს, ფართობი კი გამრავლებას. F(s) გრაფიკის ქვეშ ფართობი F · s, ანუ მუშაობაა.`],
+en:["Matching tasks: quantity, unit, graph",`The exam has tasks where you connect two columns. First mark the pairs you are sure about.
+# Taking a unit apart
+A unit comes from the formula.
+|Quantity|Formula|Unit
+|force|ma|N = kg·m/s²
+|work|Fs|J = N·m
+|power|A/t|W = J/s
+|pressure|F/S|Pa = N/m²
+|capacitance|q/U|F = C/V
+|voltage|A/q|V = J/C
+|impulse of a force|Ft|N·s = kg·m/s
+# The shape of a graph
+|Dependence|Graph
+|y = kx (for example, I on voltage)|a line through the origin
+|y = kx² (Eₖ on speed)|a parabola
+|y = k/x (p on volume, T constant)|a hyperbola
+|sin or cos (oscillation over time)|a wave
+? What does the graph of gas pressure against temperature (in kelvins) look like if the volume is constant?
+! p/T = const, so p = kT: a line through the origin.
+= A slope is a division, an area is a multiplication. The area under F(s) is F · s, that is work.`],
+tasks:[
+[1,"რომელი სიდიდის ერთეულია ჯ/წმ?","Which quantity is measured in J/s?",{k:["სიმძლავრის","მუშაობის","ძალის","წნევის"],e:["power","work","force","pressure"]},"P = A/t, ჯ/წმ = ვტ.","P = A/t, J/s = W."],
+[1,"რა ფორმა აქვს აირის წნევის გრაფიკს მოცულობაზე, თუ ტემპერატურა მუდმივია?","What is the shape of the graph of gas pressure against volume at constant temperature?",{k:["ჰიპერბოლა","პარაბოლა","სათავეზე გამავალი წრფე","ტალღა"],e:["a hyperbola","a parabola","a line through the origin","a wave"]},"pV = const, ამიტომ p = k/V.","pV = const, so p = k/V."],
+[2,"რას გვიჩვენებს ფართობი F(s) გრაფიკის ქვეშ?","What does the area under the graph F(s) show?",{k:["მუშაობას","სიმძლავრეს","აჩქარებას","იმპულსს"],e:["work","power","acceleration","momentum"]},"F · s = A.","F · s = work."],
+[2,"რომელი სიდიდის ერთეულია ნ·წმ?","Which quantity is measured in N·s?",{k:["ძალის იმპულსის","ენერგიის","სიმძლავრის","სიხისტის"],e:["impulse of a force","energy","power","stiffness"]},"Ft: ნ·წმ, იგივე კგ·მ/წმ.","Ft: N·s, the same as kg·m/s."],
+[2,"კ/ვ რომელი ერთეულია?","Which unit is C/V?",{k:["ფარადი","ომი","ამპერი","ჯოული"],e:["farad","ohm","ampere","joule"]},"C = q/U.","Capacitance is q/U."],
+[3,"სხეულის სიჩქარე 3-ჯერ გაიზარდა. რამდენჯერ გაიზარდა კინეტიკური ენერგია?","The speed of a body grew 3 times. How many times did its kinetic energy grow?",9,"Eₖ სიჩქარის კვადრატის პროპორციულია: 3² = 9.","Eₖ is proportional to the square of the speed: 3² = 9."]]},
+
+{ka:["შერეული შეერთება ნაბიჯ-ნაბიჯ",`რთულ სქემას თანდათან ვამარტივებთ, სანამ ერთი წინაღობა არ დარჩება.
+# ნაბიჯები
+- იპოვეთ წმინდა პარალელური ან წმინდა მიმდევრობითი ნაწილი.
+- შეცვალეთ ის ერთი წინაღობით და სქემა ხელახლა დახაზეთ.
+- გაიმეორეთ, სანამ ერთი R არ დარჩება. იპოვეთ სრული დენი.
+- უკან დაბრუნდით და თითოეულ ნაწილზე U და I გამოთვალეთ.
+? 6 ომი და 3 ომი პარალელურადაა, მათთან მიმდევრობით 4 ომი. ძაბვაა 12 ვ.
+! პარალელური ნაწილი: 6 · 3/(6 + 3) = 2 ომი. სრული: 2 + 4 = 6 ომი. I = 12/6 = 2 ა. 4 ომზე 8 ვ, პარალელურ ნაწილზე 4 ვ. დენები: 4/6 = 0.67 ა და 4/3 = 1.33 ა, ჯამი 2 ა.
+# სწრაფი წესები
+- n ერთნაირი წინაღობა პარალელურად: R/n.
+- პარალელური შეერთების წინაღობა უმცირესზე ნაკლებია.
+- მიმდევრობით: დიდ წინაღობაზე დიდი ძაბვაა. პარალელურად: დიდ წინაღობაში მცირე დენია.
+# მოკლე ჩართვა
+= I = E/r, რადგან გარე წინაღობა ნულია
+ასეთი დენი ძალიან დიდია, ამიტომ მოკლე ჩართვა საშიშია.`],
+en:["Mixed circuits step by step",`We simplify a complex circuit until one resistor is left.
+# Steps
+- Find a part that is purely parallel or purely in series.
+- Replace it with one resistor and draw the circuit again.
+- Repeat until one R is left. Find the total current.
+- Go back and calculate U and I for each part.
+? 6 Ω and 3 Ω are in parallel, and 4 Ω is in series with them. The voltage is 12 V.
+! Parallel part: 6 · 3/(6 + 3) = 2 Ω. Total: 2 + 4 = 6 Ω. I = 12/6 = 2 A. There are 8 V on the 4 Ω resistor and 4 V on the parallel part. The currents: 4/6 = 0.67 A and 4/3 = 1.33 A, together 2 A.
+# Quick rules
+- n equal resistors in parallel: R/n.
+- The resistance of a parallel connection is less than the smallest resistor.
+- In series, the larger resistor has the larger voltage. In parallel, the larger resistor has the smaller current.
+# Short circuit
+= I = E/r, because the outside resistance is zero
+Such a current is very large, so a short circuit is dangerous.`],
+tasks:[
+[1,"სამი 9-ომიანი წინაღობა პარალელურადაა შეერთებული. იპოვეთ საერთო წინაღობა.","Three 9 Ω resistors are in parallel. Find the total resistance.",3,"9/3 = 3 ომი.","9/3 = 3 Ω.","Ω"],
+[1,"2 ომი და 4 ომი მიმდევრობითაა, ძაბვა 12 ვ. რა ძაბვაა 4 ომზე?","2 Ω and 4 Ω are in series, the voltage is 12 V. What is the voltage on the 4 Ω resistor?",8,"I = 12/6 = 2 ა, U = 2 · 4 = 8 ვ.","I = 12/6 = 2 A, U = 2 · 4 = 8 V.","V"],
+[2,"12 ომი და 6 ომი პარალელურადაა, მათთან მიმდევრობით 5 ომი. იპოვეთ საერთო წინაღობა.","12 Ω and 6 Ω are in parallel, and 5 Ω is in series with them. Find the total resistance.",9,"12 · 6/18 = 4, 4 + 5 = 9 ომი.","12 · 6/18 = 4, 4 + 5 = 9 Ω.","Ω"],
+[2,"ელემენტის ემძ 12 ვ-ია, შიდა წინაღობა 0.5 ომი. იპოვეთ მოკლე ჩართვის დენი.","The EMF of a cell is 12 V, its internal resistance is 0.5 Ω. Find the short-circuit current.",24,"12/0.5 = 24 ა.","12/0.5 = 24 A.","A"],
+[2,"2 და 3 მკფ კონდენსატორები პარალელურადაა შეერთებული. იპოვეთ საერთო ტევადობა.","Capacitors of 2 and 3 µF are in parallel. Find the total capacitance.",5,"კონდენსატორებისთვის პარალელურად ვკრებთ: 2 + 3 = 5 მკფ.","For capacitors in parallel we add: 2 + 3 = 5 µF.","µF"],
+[3,"ორი ერთნაირი წინაღობა მიმდევრობითი შეერთებიდან პარალელურზე გადართეს, ძაბვა იგივე დარჩა. რამდენჯერ გაიზარდა საერთო სიმძლავრე?","Two equal resistors were switched from series to parallel at the same voltage. How many times did the total power grow?",4,"2R-დან R/2-მდე წინაღობა 4-ჯერ შემცირდა, P = U²/R კი 4-ჯერ გაიზარდა.","The resistance fell 4 times, from 2R to R/2, so P = U²/R grew 4 times."]]},
+
+{ka:["ფიზიკის ამოცანის სრული ამოხსნა",`გამოცდის რთულ ამოცანებს ამოხსნა სჭირდება, არა მარტო პასუხი.
+# ექვსი ნაბიჯი
+- მოცემულობა: ჩამოწერეთ სიდიდეები და გადაიყვანეთ ძირითად ერთეულებში (სმ მეტრებში, გ კილოგრამებში).
+- ნახაზი: ძალები, მიმართულებები, ღერძი.
+- კანონი: დაასახელეთ და დაწერეთ ფორმულა.
+- ჯერ ასოებით ამოხსენით, რიცხვები ბოლოს ჩასვით.
+- გამოთვალეთ.
+- შეამოწმეთ ერთეული და აზრი: ველოსიპედი 300 მ/წმ-ით ვერ ივლის.
+? 500 გ სხეულს 40 ნ/მ სიხისტის ზამბარაზე კიდებენ. რამდენით წაგრძელდება ზამბარა? g = 10 მ/წმ².
+! მოცემულია: m = 0.5 კგ, k = 40 ნ/მ. სხეული წონასწორობაშია, ამიტომ kx = mg. x = mg/k = 0.5 · 10/40 = 0.125 მ = 12.5 სმ.
+= ასოებით ამოხსნა შეცდომას ამცირებს და შემფასებელიც ადვილად ხედავს თქვენს აზრს.`],
+en:["A full solution of a physics problem",`The hard problems of the exam need a solution, not only an answer.
+# Six steps
+- Given: list the quantities and change them to basic units (cm to metres, g to kilograms).
+- Drawing: forces, directions, an axis.
+- Law: name it and write the formula.
+- Solve in letters first and put in the numbers at the end.
+- Calculate.
+- Check the unit and the sense: a bicycle can't move at 300 m/s.
+? A 500 g body hangs on a spring with a stiffness of 40 N/m. How much does the spring stretch? g = 10 m/s².
+! Given: m = 0.5 kg, k = 40 N/m. The body is in equilibrium, so kx = mg. x = mg/k = 0.5 · 10/40 = 0.125 m = 12.5 cm.
+= Solving in letters means fewer mistakes, and the examiner can easily see your idea.`],
+write:{task:"დაწერეთ სრული ამოხსნა:\n\n2 კგ ყუთს ჰორიზონტალურ იატაკზე 14 ნ ჰორიზონტალური ძალით ექაჩებიან. ხახუნის კოეფიციენტია 0.3, ყუთი უძრაობიდან იძვრის. რა მანძილს გაივლის ის 3 წამში? g = 10 მ/წმ².",points:["ჩამოწერილია მოცემულობა: m, F, μ, t, v₀ = 0.","ნახაზზე ოთხი ძალაა: სიმძიმე, რეაქცია, წევა და ხახუნი.","ხახუნი: μmg = 0.3 · 2 · 10 = 6 ნ.","ნიუტონის II კანონი: a = (14 − 6)/2 = 4 მ/წმ².","მანძილი: s = at²/2 = 4 · 9/2 = 18 მ.","პასუხს ერთეული აქვს: 18 მ."]},
+writeEn:{task:"Write a full solution:\n\nA 2 kg box is pulled along a horizontal floor with a horizontal force of 14 N. The coefficient of friction is 0.3, the box starts from rest. How far does it move in 3 seconds? g = 10 m/s².",points:["The given values are listed: m, F, μ, t, v₀ = 0.","The drawing has four forces: gravity, reaction, pull and friction.","Friction: μmg = 0.3 · 2 · 10 = 6 N.","Newton's second law: a = (14 − 6)/2 = 4 m/s².","Distance: s = at²/2 = 4 · 9/2 = 18 m.","The answer has a unit: 18 m."]}}
+]);
+// lessons/chemistry-more.js
+moreLessons("chemistry",[
+{ka:["ჟანგვა-აღდგენა: გათანაბრება ელექტრონული ბალანსით",`რთულ რეაქციას თვალით ვერ გავათანაბრებთ. გვეხმარება წესი: რამდენ ელექტრონსაც ერთი გასცემს, იმდენს მეორე იღებს.
+# ნაბიჯები
+- დაწერეთ ჟანგვის რიცხვები და იპოვეთ ორი ელემენტი, რომელთა რიცხვიც შეიცვალა.
+- ჩაწერეთ, რამდენ ელექტრონს გასცემს ან იღებს თითოეული.
+- იპოვეთ უმცირესი საერთო ჯერადი და კოეფიციენტები.
+- დაითვალეთ დანარჩენი ატომები: ჯერ ლითონები, შემდეგ H, ბოლოს შეამოწმეთ O.
+? MnO₂ + HCl → MnCl₂ + Cl₂ + H₂O
+! Mn: +4 → +2, იღებს 2e. Cl: −1 → 0, ორი ატომი გასცემს 2e. MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O. ორი Cl დაიჟანგა, ორი MnCl₂-ში დარჩა.
+= დამჟანგველი ელექტრონებს იღებს და აღდგება. აღმდგენი ელექტრონებს გასცემს და იჟანგება.
+# ხშირი დამჟანგველები
+KMnO₄, K₂Cr₂O₇, HNO₃, კონცენტრირებული H₂SO₄, Cl₂, O₂.
+# როგორ ამოვიცნოთ
+თუ არც ერთი ჟანგვის რიცხვი არ იცვლება, რეაქცია ჟანგვა-აღდგენითი არ არის. ასეთია ნეიტრალიზაცია.`],
+en:["Redox: balancing with electrons",`A complex reaction is hard to balance by eye. One rule helps: one element takes exactly as many electrons as the other gives.
+# Steps
+- Write the oxidation numbers and find the two elements whose numbers changed.
+- Write how many electrons each one gives or takes.
+- Find the least common multiple and the coefficients.
+- Count the other atoms: metals first, then H, and check O at the end.
+? MnO₂ + HCl → MnCl₂ + Cl₂ + H₂O
+! Mn: +4 → +2, it takes 2e. Cl: −1 → 0, two atoms give 2e. MnO₂ + 4HCl → MnCl₂ + Cl₂ + 2H₂O. Two Cl were oxidised and two stayed in MnCl₂.
+= An oxidising agent takes electrons and is reduced. A reducing agent gives electrons and is oxidised.
+# Common oxidising agents
+KMnO₄, K₂Cr₂O₇, HNO₃, concentrated H₂SO₄, Cl₂, O₂.
+# How to recognise it
+If no oxidation number changes, it is not a redox reaction. Neutralisation is an example.`],
+tasks:[
+[1,"რამდენ ელექტრონს გასცემს ერთი იონი: Fe²⁺ → Fe³⁺?","How many electrons does one ion give: Fe²⁺ → Fe³⁺?",1,"მუხტი 1-ით გაიზარდა.","The charge grew by 1."],
+[1,"რომელი რეაქცია არ არის ჟანგვა-აღდგენითი?","Which reaction is not redox?",["NaOH + HCl → NaCl + H₂O","Zn + 2HCl → ZnCl₂ + H₂","2Mg + O₂ → 2MgO","Cl₂ + 2KBr → 2KCl + Br₂"],"ნეიტრალიზაციისას ჟანგვის რიცხვები არ იცვლება.","In a neutralisation the oxidation numbers don't change."],
+[2,"რომელი ნივთიერებაა დამჟანგველი: Zn + CuSO₄ → ZnSO₄ + Cu?","Which substance is the oxidising agent: Zn + CuSO₄ → ZnSO₄ + Cu?",["CuSO₄","Zn","ZnSO₄","Cu"],"Cu²⁺ ორ ელექტრონს იღებს.","Cu²⁺ takes two electrons."],
+[2,"რას უდრის Mn-ის ჟანგვის რიცხვი KMnO₄-ში?","What is the oxidation number of Mn in KMnO₄?",7,"1 + x − 8 = 0, x = +7.","1 + x − 8 = 0, x = +7."],
+[3,"გაათანაბრეთ: Cu + HNO₃ (განზ.) → Cu(NO₃)₂ + NO + H₂O. რა კოეფიციენტი აქვს HNO₃-ს?","Balance Cu + HNO₃ (dilute) → Cu(NO₃)₂ + NO + H₂O. What is the coefficient of HNO₃?",8,"3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O.","3Cu + 8HNO₃ → 3Cu(NO₃)₂ + 2NO + 4H₂O."],
+[3,"გაათანაბრეთ: KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O. რა კოეფიციენტი აქვს Cl₂-ს?","Balance KMnO₄ + HCl → KCl + MnCl₂ + Cl₂ + H₂O. What is the coefficient of Cl₂?",5,"2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O.","2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O."]]},
+
+{ka:["ჰალოგენები და გოგირდი",`# ჰალოგენები: F, Cl, Br, I
+გარე შრეზე 7 ელექტრონი აქვთ, ამიტომ ერთს ადვილად იერთებენ.
+|ელემენტი|ჩვეულებრივ პირობებში
+|F₂|ღია ყვითელი აირი
+|Cl₂|მოყვითალო-მწვანე აირი
+|Br₂|წითელ-მურა სითხე
+|I₂|მუქი მყარი ნივთიერება
+= აქტიურობა მცირდება: F₂ > Cl₂ > Br₂ > I₂
+აქტიური ჰალოგენი ნაკლებად აქტიურს მარილიდან გამოაძევებს: Cl₂ + 2KBr → 2KCl + Br₂.
+- H₂ + Cl₂ → 2HCl. HCl წყალში მარილმჟავაა.
+# გოგირდი
+- S + O₂ → SO₂. შემდეგ 2SO₂ + O₂ ⇄ 2SO₃ (კატალიზატორი). SO₃ + H₂O → H₂SO₄.
+- SO₂ წყალთან გოგირდოვან მჟავას იძლევა და მჟავა წვიმას იწვევს.
+- H₂S შხამიანი აირია ლაყე კვერცხის სუნით.
+# კონცენტრირებული H₂SO₄
+წყალს ხარბად იერთებს.
+= განზავებისას მჟავას ვასხამთ წყალში ნელა, და არა წყალს მჟავაში: ხსნარი ძლიერ ცხელდება.
+? რა მასის გოგირდი დაიწვა, თუ 4.48 ლ SO₂ მიიღეს (ნ. პ.)?
+! n = 4.48/22.4 = 0.2 მოლი. m = 0.2 · 32 = 6.4 გ.`],
+en:["Halogens and sulfur",`# Halogens: F, Cl, Br, I
+They have 7 electrons in the outer shell, so they easily take one more.
+|Element|At ordinary conditions
+|F₂|pale yellow gas
+|Cl₂|yellow-green gas
+|Br₂|red-brown liquid
+|I₂|dark solid
+= Activity falls: F₂ > Cl₂ > Br₂ > I₂
+A more active halogen pushes a less active one out of its salt: Cl₂ + 2KBr → 2KCl + Br₂.
+- H₂ + Cl₂ → 2HCl. HCl in water is hydrochloric acid.
+# Sulfur
+- S + O₂ → SO₂. Then 2SO₂ + O₂ ⇄ 2SO₃ (catalyst). SO₃ + H₂O → H₂SO₄.
+- SO₂ makes sulfurous acid with water and causes acid rain.
+- H₂S is a poisonous gas that smells of rotten eggs.
+# Concentrated H₂SO₄
+It absorbs water strongly.
+= To dilute it, pour the acid slowly into water, never water into the acid: the solution gets very hot.
+? What mass of sulfur burned if 4.48 L of SO₂ formed (at standard conditions)?
+! n = 4.48/22.4 = 0.2 mol. m = 0.2 · 32 = 6.4 g.`],
+tasks:[
+[1,"რომელი ჰალოგენია სითხე ჩვეულებრივ პირობებში?","Which halogen is a liquid at ordinary conditions?",{k:["ბრომი","ქლორი","იოდი","ფტორი"],e:["bromine","chlorine","iodine","fluorine"]},"ქლორი და ფტორი აირებია, იოდი კი მყარია.","Chlorine and fluorine are gases, iodine is a solid."],
+[1,"როგორ განვაზავებთ კონცენტრირებულ გოგირდმჟავას?","How do we dilute concentrated sulfuric acid?",{k:["მჟავას ნელა ვასხამთ წყალში","წყალს სწრაფად ვასხამთ მჟავაში","ორივეს ერთდროულად ვაცხელებთ","მჟავას ვურევთ სპირტს"],e:["we pour the acid slowly into water","we pour water quickly into the acid","we heat both at the same time","we mix the acid with alcohol"]},"პირიქით რომ მოვიქცეთ, ცხელი მჟავა შეიძლება გადმოისხას.","The other way round, hot acid can splash out."],
+[2,"რომელი რეაქცია არ წავა?","Which reaction does not happen?",["I₂ + 2KCl","Cl₂ + 2KI","Br₂ + 2KI","Cl₂ + 2KBr"],"იოდი ქლორზე ნაკლებად აქტიურია და მას ვერ გამოაძევებს.","Iodine is less active than chlorine and can't push it out."],
+[2,"რა მოცულობის SO₂ მიიღება 3.2 გ გოგირდის დაწვისას (ნ. პ.)? S = 32.","What volume of SO₂ forms when 3.2 g of sulfur burns (standard conditions)? S = 32.",2.24,"n = 0.1 მოლი, V = 2.24 ლ.","n = 0.1 mol, V = 2.24 L.","L"],
+[2,"რომელი აირი იწვევს მჟავა წვიმას?","Which gas causes acid rain?",["SO₂","N₂","O₂","CH₄"],"SO₂ წყალთან მჟავას წარმოქმნის.","SO₂ forms an acid with water."],
+[3,"რას უდრის გოგირდის ჟანგვის რიცხვი H₂S-ში?","What is the oxidation number of sulfur in H₂S?",-2,"2 · 1 + x = 0, x = −2.","2 · 1 + x = 0, x = −2."]]},
+
+{ka:["აზოტი, ფოსფორი და ნახშირბადი",`# აზოტი
+- N₂ ძნელად რეაგირებს, რადგან მოლეკულაში სამმაგი ბმაა.
+- ამიაკი: N₂ + 3H₂ ⇄ 2NH₃. მკვეთრი სუნი აქვს, წყალხსნარი ლაკმუსს ალურჯებს.
+- NH₃ + HCl → NH₄Cl: ამონიუმის მარილი.
+- აზოტმჟავა HNO₃ ძლიერი დამჟანგველია. ლითონებთან წყალბადს ჩვეულებრივ არ გამოყოფს.
+# ფოსფორი
+- ალოტროპია: თეთრი (შხამიანი, აალებადი) და წითელი (უფრო მდგრადი).
+- 4P + 5O₂ → 2P₂O₅. P₂O₅ + 3H₂O → 2H₃PO₄.
+# ნახშირბადი
+- ალოტროპია: ალმასი (ძალიან მაგარი) და გრაფიტი (რბილი, დენს ატარებს).
+|აირი|თვისება
+|CO|შხამიანია, უფერო და უსუნოა. ლითონს ოქსიდიდან აღადგენს
+|CO₂|ჰაერზე მძიმეა, კირიან წყალს ამღვრევს
+- Ca(OH)₂ + CO₂ → CaCO₃ + H₂O: ასე ამოვიცნობთ CO₂-ს.
+- CaCO₃ → CaO + CO₂ (გაცხელება).
+= CO სისხლში ჟანგბადის გადატანას უშლის ხელს. გამათბობელი კარგად უნდა ნიავდებოდეს.
+? რა არის აზოტის მასური წილი NH₄NO₃-ში?
+! M = 80, აზოტი 2 · 14 = 28. 28/80 = 35%.`],
+en:["Nitrogen, phosphorus and carbon",`# Nitrogen
+- N₂ reacts with difficulty, because its molecule has a triple bond.
+- Ammonia: N₂ + 3H₂ ⇄ 2NH₃. It has a sharp smell, and its solution turns litmus blue.
+- NH₃ + HCl → NH₄Cl: an ammonium salt.
+- Nitric acid HNO₃ is a strong oxidising agent. With metals it usually gives no hydrogen.
+# Phosphorus
+- Forms (allotropes): white (poisonous, catches fire easily) and red (more stable).
+- 4P + 5O₂ → 2P₂O₅. P₂O₅ + 3H₂O → 2H₃PO₄.
+# Carbon
+- Forms (allotropes): diamond (very hard) and graphite (soft, conducts electricity).
+|Gas|Property
+|CO|poisonous, no colour, no smell. It reduces metal oxides to the metal
+|CO₂|heavier than air, turns limewater cloudy
+- Ca(OH)₂ + CO₂ → CaCO₃ + H₂O: this is how we recognise CO₂.
+- CaCO₃ → CaO + CO₂ (heating).
+= CO stops blood from carrying oxygen. A room with a heater must be well aired.
+? What is the mass fraction of nitrogen in NH₄NO₃?
+! M = 80, nitrogen is 2 · 14 = 28. 28/80 = 35%.`],
+tasks:[
+[1,"რომელი აირი ამღვრევს კირიან წყალს?","Which gas turns limewater cloudy?",["CO₂","O₂","N₂","H₂"],"წარმოიქმნება უხსნადი CaCO₃.","Insoluble CaCO₃ forms."],
+[1,"რომელია ნახშირბადის ალოტროპია?","Which are allotropes of carbon?",{k:["ალმასი და გრაფიტი","CO და CO₂","მეთანი და ეთანი","ცარცი და კირი"],e:["diamond and graphite","CO and CO₂","methane and ethane","chalk and lime"]},"ორივე მხოლოდ ნახშირბადის ატომებისგან შედგება.","Both consist only of carbon atoms."],
+[2,"რამდენი მოლი NH₃ მიიღება 3 მოლი H₂-ისგან, თუ აზოტი საკმარისია და რეაქცია ბოლომდე მიდის?","How many moles of NH₃ form from 3 mol of H₂ if there is enough nitrogen and the reaction is complete?",2,"N₂ + 3H₂ → 2NH₃.","N₂ + 3H₂ → 2NH₃.","mol"],
+[2,"რატომ არის N₂ ქიმიურად ნაკლებად აქტიური?","Why is N₂ not very reactive?",{k:["მოლეკულაში მტკიცე სამმაგი ბმაა","ის ჰაერზე მძიმეა","მას გარე ელექტრონები არ აქვს","ის წყალში კარგად იხსნება"],e:["its molecule has a strong triple bond","it is heavier than air","it has no outer electrons","it dissolves well in water"]},"სამმაგი ბმის გასაწყვეტად დიდი ენერგიაა საჭირო.","Breaking a triple bond takes a lot of energy."],
+[2,"რა ფერი ექნება ლაკმუსს ამიაკის წყალხსნარში?","What colour is litmus in a solution of ammonia?",{k:["ლურჯი","წითელი","ყვითელი","უფერული"],e:["blue","red","yellow","colourless"]},"ხსნარს ტუტე გარემო აქვს.","The solution is alkaline."],
+[3,"რა მოცულობის CO₂ გამოიყოფა 50 გ CaCO₃-ის სრული დაშლისას (ნ. პ.)? M = 100.","What volume of CO₂ forms when 50 g of CaCO₃ breaks down completely (standard conditions)? M = 100.",11.2,"n = 0.5 მოლი, V = 0.5 · 22.4 = 11.2 ლ.","n = 0.5 mol, V = 0.5 · 22.4 = 11.2 L.","L"]]},
+
+{ka:["ლითონები: ნატრიუმი, კალციუმი, ალუმინი, რკინა",`# ნატრიუმი და კალციუმი
+ძალიან აქტიურია და წყალთან ცივადაც რეაგირებს.
+- 2Na + 2H₂O → 2NaOH + H₂
+- Ca + 2H₂O → Ca(OH)₂ + H₂
+- ნატრიუმს ნავთში ინახავენ, რომ ჰაერთან და წყალთან შეხება არ ჰქონდეს.
+# ალუმინი
+- ზედაპირს მტკიცე Al₂O₃ ფენა იცავს.
+- ამფოტერულია: მჟავასთანაც რეაგირებს და ტუტესთანაც.
+- 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂
+- მიიღება Al₂O₃-ის ნალღობის ელექტროლიზით.
+# რკინა
+|რეაგენტი|პროდუქტი|ჟანგვის რიცხვი
+|HCl, განზავებული H₂SO₄|FeCl₂, FeSO₄|+2
+|Cl₂|FeCl₃|+3
+|S|FeS|+2
+- ბრძმედში: Fe₂O₃ + 3CO → 2Fe + 3CO₂.
+- თუჯში ნახშირბადი უფრო მეტია, ვიდრე ფოლადში.
+= Al და Fe ცივ კონცენტრირებულ HNO₃-სა და H₂SO₄-ში არ იხსნება: ზედაპირზე დამცავი ფენა ჩნდება.
+? რა მასის რკინა მიიღება 160 გ Fe₂O₃-ისგან?
+! n = 160/160 = 1 მოლი. Fe: 2 მოლი, 2 · 56 = 112 გ.
+# შენადნობები
+ბრინჯაო: სპილენძი და კალა. თითბერი: სპილენძი და თუთია.`],
+en:["Metals: sodium, calcium, aluminium, iron",`# Sodium and calcium
+They are very active and react even with cold water.
+- 2Na + 2H₂O → 2NaOH + H₂
+- Ca + 2H₂O → Ca(OH)₂ + H₂
+- Sodium is kept under kerosene, away from air and water.
+# Aluminium
+- A strong layer of Al₂O₃ protects its surface.
+- It is amphoteric: it reacts both with acids and with alkalis.
+- 2Al + 2NaOH + 6H₂O → 2Na[Al(OH)₄] + 3H₂
+- It is made by electrolysis of molten Al₂O₃.
+# Iron
+|Reagent|Product|Oxidation number
+|HCl, dilute H₂SO₄|FeCl₂, FeSO₄|+2
+|Cl₂|FeCl₃|+3
+|S|FeS|+2
+- In a blast furnace: Fe₂O₃ + 3CO → 2Fe + 3CO₂.
+- Cast iron has more carbon than steel.
+= Al and Fe don't dissolve in cold concentrated HNO₃ and H₂SO₄: a protective layer forms on the surface.
+? What mass of iron comes from 160 g of Fe₂O₃?
+! n = 160/160 = 1 mol. Fe: 2 mol, 2 · 56 = 112 g.
+# Alloys
+Bronze: copper and tin. Brass: copper and zinc.`],
+tasks:[
+[1,"სად ინახავენ ნატრიუმს?","Where is sodium kept?",{k:["ნავთში","წყალში","მჟავაში","ღია ჰაერზე"],e:["under kerosene","in water","in acid","in the open air"]},"წყალთან და ჰაერთან რეაგირებს.","It reacts with water and air."],
+[1,"რომელი ლითონების შენადნობია ბრინჯაო?","Bronze is an alloy of which metals?",{k:["სპილენძისა და კალის","სპილენძისა და თუთიის","რკინისა და ალუმინის","ოქროსა და ვერცხლის"],e:["copper and tin","copper and zinc","iron and aluminium","gold and silver"]},"სპილენძი და თუთია თითბერს ქმნის.","Copper and zinc make brass."],
+[2,"რა მარილი წარმოიქმნება რკინისა და მარილმჟავას რეაქციისას?","Which salt forms when iron reacts with hydrochloric acid?",["FeCl₂","FeCl₃","Fe₂O₃","FeS"],"HCl-თან რკინა +2 ხდება, Cl₂-თან კი +3.","With HCl iron becomes +2, with Cl₂ it becomes +3."],
+[2,"რომელი ლითონი რეაგირებს მჟავასთანაც და ტუტის ხსნართანაც?","Which metal reacts both with acids and with a solution of alkali?",["Al","Cu","Ag","Mg"],"ალუმინი ამფოტერულია.","Aluminium is amphoteric."],
+[2,"რა მასის რკინა მიიღება 80 გ Fe₂O₃-ისგან? Fe = 56, O = 16.","What mass of iron comes from 80 g of Fe₂O₃? Fe = 56, O = 16.",56,"0.5 მოლი ოქსიდი 1 მოლ რკინას იძლევა: 56 გ.","0.5 mol of the oxide gives 1 mol of iron: 56 g.","g"],
+[3,"რა მოცულობის H₂ გამოიყოფა 4.6 გ ნატრიუმისა და წყლის რეაქციისას (ნ. პ.)? Na = 23.","What volume of H₂ forms when 4.6 g of sodium reacts with water (standard conditions)? Na = 23.",2.24,"n(Na) = 0.2, n(H₂) = 0.1, V = 2.24 ლ.","n(Na) = 0.2, n(H₂) = 0.1, V = 2.24 L.","L"]]},
+
+{ka:["ხარისხობრივი რეაქციები და გარდაქმნების ჯაჭვი",`# როგორ ამოვიცნოთ იონი
+|იონი|რას ვამატებთ|რას ვხედავთ
+|Cl⁻|AgNO₃|თეთრი ნალექი AgCl
+|SO₄²⁻|BaCl₂|თეთრი ნალექი BaSO₄
+|CO₃²⁻|მჟავა|CO₂-ის ბუშტუკები
+|NH₄⁺|ტუტე და გაცხელება|ამიაკის სუნი
+|Cu²⁺|ტუტე|ლურჯი ნალექი Cu(OH)₂
+|Fe²⁺|ტუტე|მომწვანო ნალექი Fe(OH)₂
+|Fe³⁺|ტუტე|მურა ნალექი Fe(OH)₃
+# ალის ფერი
+ნატრიუმი: ყვითელი. კალიუმი: იისფერი. კალციუმი: აგურისფერი.
+# ორგანული ნივთიერებები
+- ალკენი: ბრომიან წყალს აუფერულებს.
+- ალდეჰიდი: ვერცხლის სარკე.
+- სახამებელი: იოდთან ლურჯი ფერი.
+# გარდაქმნების ჯაჭვი
+ყოველ ისარზე ჰკითხეთ: რა დაემატა ან რა მოსცილდა?
+? Ca → CaO → Ca(OH)₂ → CaCO₃ → CO₂
+! 1) 2Ca + O₂ → 2CaO. 2) CaO + H₂O → Ca(OH)₂. 3) Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. 4) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.
+? S → SO₂ → SO₃ → H₂SO₄ → BaSO₄
+! ჟანგბადი, ისევ ჟანგბადი კატალიზატორით, წყალი, ბოლოს BaCl₂.`],
+en:["Tests for ions and chains of reactions",`# How to recognise an ion
+|Ion|What we add|What we see
+|Cl⁻|AgNO₃|white solid AgCl
+|SO₄²⁻|BaCl₂|white solid BaSO₄
+|CO₃²⁻|acid|bubbles of CO₂
+|NH₄⁺|alkali and heating|smell of ammonia
+|Cu²⁺|alkali|blue solid Cu(OH)₂
+|Fe²⁺|alkali|greenish solid Fe(OH)₂
+|Fe³⁺|alkali|brown solid Fe(OH)₃
+# Colour of the flame
+Sodium: yellow. Potassium: violet. Calcium: brick red.
+# Organic substances
+- Alkene: bromine water loses its colour.
+- Aldehyde: silver mirror.
+- Starch: blue colour with iodine.
+# Chains of reactions
+At every arrow ask: what was added or taken away?
+? Ca → CaO → Ca(OH)₂ → CaCO₃ → CO₂
+! 1) 2Ca + O₂ → 2CaO. 2) CaO + H₂O → Ca(OH)₂. 3) Ca(OH)₂ + CO₂ → CaCO₃ + H₂O. 4) CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂.
+? S → SO₂ → SO₃ → H₂SO₄ → BaSO₄
+! Oxygen, oxygen again with a catalyst, water, and BaCl₂ at the end.`],
+tasks:[
+[1,"რომელი ნივთიერებით ამოვიცნობთ Cl⁻ იონს?","Which substance shows the presence of Cl⁻?",["AgNO₃","BaCl₂","NaOH","HCl"],"წარმოიქმნება თეთრი AgCl.","White AgCl forms."],
+[1,"რა ფერის ნალექს იძლევა Cu²⁺ ტუტესთან?","What colour is the solid that Cu²⁺ gives with an alkali?",{k:["ლურჯს","თეთრს","მურას","ყვითელს"],e:["blue","white","brown","yellow"]},"Cu(OH)₂ ლურჯია.","Cu(OH)₂ is blue."],
+[2,"ხსნარს ტუტე დაუმატეს და მურა ნალექი მიიღეს. რომელი იონი იყო ხსნარში?","An alkali was added to a solution and a brown solid formed. Which ion was in the solution?",["Fe³⁺","Fe²⁺","Cu²⁺","Na⁺"],"Fe(OH)₃ მურაა.","Fe(OH)₃ is brown."],
+[2,"მარილმა ალი ყვითლად შეფერა, AgNO₃-თან კი თეთრი ნალექი მოგვცა. რომელი მარილია?","A salt coloured the flame yellow and gave a white solid with AgNO₃. Which salt is it?",["NaCl","KCl","Na₂SO₄","CaCl₂"],"ყვითელი ალი ნატრიუმს ნიშნავს, თეთრი AgCl კი ქლორიდს.","A yellow flame means sodium, white AgCl means chloride."],
+[2,"რა უნდა დავუმატოთ CaO-ს, რომ Ca(OH)₂ მივიღოთ?","What do we add to CaO to get Ca(OH)₂?",["H₂O","CO₂","O₂","H₂"],"CaO + H₂O → Ca(OH)₂.","CaO + H₂O → Ca(OH)₂."],
+[3,"რა არის X: Cu → CuO → X → Cu(OH)₂, თუ CuO-ს მარილმჟავა დაუმატეს, X-ს კი NaOH?","What is X in Cu → CuO → X → Cu(OH)₂, if hydrochloric acid was added to CuO and NaOH to X?",["CuCl₂","CuS","Cu₂O","CuCO₃"],"CuO + 2HCl → CuCl₂ + H₂O.","CuO + 2HCl → CuCl₂ + H₂O."]]},
+
+{ka:["ორგანული ნაერთების დასახელება",`# ნაბიჯები
+- იპოვეთ ყველაზე გრძელი ჯაჭვი: ის ძირითად სახელს იძლევა.
+- გადანომრეთ იმ ბოლოდან, რომელთანაც ფუნქციური ჯგუფი, ორმაგი ბმა ან განშტოება უფრო ახლოსაა.
+- ჩაწერეთ განშტოებების ნომრები და სახელები: მეთილ- (CH₃), ეთილ- (C₂H₅).
+- ერთნაირი განშტოებები: დი-, ტრი-.
+|კლასი|დაბოლოება|მაგალითი
+|ალკანი|-ანი|პროპანი
+|ალკენი|-ენი|პროპენი
+|ალკინი|-ინი|პროპინი
+|სპირტი|-ოლი|პროპანოლი
+|ალდეჰიდი|-ალი|პროპანალი
+|კარბონმჟავა|-მჟავა|პროპანმჟავა
+? CH₃–CH(CH₃)–CH₂–CH₃
+! გრძელი ჯაჭვი 4 ატომიანია: ბუტანი. მეთილის ჯგუფი მეორე ატომზეა: 2-მეთილბუტანი.
+? CH₃–CH₂–CH=CH₂
+! ორმაგი ბმა პირველ ატომთან იწყება: ბუტენ-1.
+= სახელიდან ფორმულაზე: ჯერ დახაზეთ ჯაჭვი, შემდეგ განშტოებები, ბოლოს წყალბადი დაუმატეთ ისე, რომ ნახშირბადს ოთხი ბმა ჰქონდეს.
+# ესტერები
+ჯერ სპირტის ნაწილი, შემდეგ მჟავის: CH₃COOC₂H₅ ეთილაცეტატია, HCOOCH₃ კი მეთილფორმიატი.`],
+en:["Naming organic compounds",`# Steps
+- Find the longest chain: it gives the main name.
+- Number it from the end that is closer to the functional group, double bond or branch.
+- Write the numbers and names of the branches: methyl (CH₃), ethyl (C₂H₅).
+- Equal branches: di-, tri-.
+|Class|Ending|Example
+|alkane|-ane|propane
+|alkene|-ene|propene
+|alkyne|-yne|propyne
+|alcohol|-ol|propanol
+|aldehyde|-al|propanal
+|carboxylic acid|-oic acid|propanoic acid
+? CH₃–CH(CH₃)–CH₂–CH₃
+! The longest chain has 4 atoms: butane. The methyl group is on the second atom: 2-methylbutane.
+? CH₃–CH₂–CH=CH₂
+! The double bond starts at the first atom: but-1-ene.
+= From a name to a formula: draw the chain, then the branches, and add hydrogen so that every carbon has four bonds.
+# Esters
+First the alcohol part, then the acid part: CH₃COOC₂H₅ is ethyl acetate, HCOOCH₃ is methyl formate.`],
+tasks:[
+[1,"რა ჰქვია CH₃–CH₂–CH₃-ს?","What is the name of CH₃–CH₂–CH₃?",{k:["პროპანი","ეთანი","პროპენი","ბუტანი"],e:["propane","ethane","propene","butane"]},"სამი ნახშირბადი, ერთმაგი ბმები.","Three carbons, single bonds."],
+[1,"რომელია ეთანალი?","Which one is ethanal?",["CH₃CHO","CH₃COOH","C₂H₅OH","C₂H₄"],"-ალი ალდეჰიდს აღნიშნავს: ჯგუფი –CHO.","The ending -al means an aldehyde: the group –CHO."],
+[2,"დაასახელეთ CH₃–CH=CH–CH₃.","Name CH₃–CH=CH–CH₃.",{k:["ბუტენ-2","ბუტენ-1","ბუტანი","პროპენი"],e:["but-2-ene","but-1-ene","butane","propene"]},"ორმაგი ბმა მეორე ატომთან იწყება.","The double bond starts at the second atom."],
+[2,"დაასახელეთ CH₃COOC₂H₅.","Name CH₃COOC₂H₅.",{k:["ეთილაცეტატი","მეთილაცეტატი","ეთილფორმიატი","ბუტანმჟავა"],e:["ethyl acetate","methyl acetate","ethyl formate","butanoic acid"]},"C₂H₅ სპირტის ნაწილია, CH₃COO ძმარმჟავის.","C₂H₅ comes from the alcohol, CH₃COO from acetic acid."],
+[3,"რამდენი ნახშირბადის ატომია 2,3-დიმეთილპენტანის მოლეკულაში?","How many carbon atoms are in a molecule of 2,3-dimethylpentane?",7,"პენტანი 5, ორი მეთილი 2: სულ 7.","Pentane has 5, two methyl groups have 2: 7 in total."],
+[3,"დაასახელეთ CH₃–C(CH₃)₂–CH₃.","Name CH₃–C(CH₃)₂–CH₃.",{k:["2,2-დიმეთილპროპანი","2-მეთილბუტანი","პენტანი","2-მეთილპროპანი"],e:["2,2-dimethylpropane","2-methylbutane","pentane","2-methylpropane"]},"გრძელი ჯაჭვი 3 ატომიანია, მეორე ატომზე ორი მეთილია.","The longest chain has 3 atoms, and the second one has two methyl groups."]]}
+]);
+// lessons/history-more.js
+moreLessons("history",[
+{ka:["როგორ ვიმუშაოთ ისტორიულ წყაროზე",`გამოცდაზე მოცემულია ტექსტი და კითხვები მის შესახებ. პასუხი ჯერ ტექსტში ეძებეთ, შემდეგ დაუმატეთ თქვენი ცოდნა.
+# ხუთი კითხვა ნებისმიერ წყაროსთან
+- ვინ დაწერა? მონაწილე იყო, მოწმე თუ სხვა დროის ადამიანი?
+- როდის? მოვლენის დროს თუ წლების შემდეგ?
+- ვისთვის და რატომ?
+- რა არის ფაქტი და რა არის ავტორის აზრი?
+- რას არ ამბობს წყარო?
+|პირველადი წყარო|მეორეული წყარო
+|იმ დროის წერილი, კანონი, წარწერა, მონეტა|სახელმძღვანელო, ისტორიკოსის წიგნი
+# ფაქტი თუ შეფასება
+- ფაქტი შეიძლება შემოწმდეს: „რკინიგზა 1883 წელს გაიხსნა“.
+- შეფასება აზრია: „ეს ყველაზე სასარგებლო მშენებლობა იყო“.
+# სასწავლო ტექსტი
+ეს ტექსტი გაკვეთილისთვის არის შედგენილი და ნამდვილი დოკუმენტი არ არის.
+„ვწერ 1910 წელს. 1883 წელს, როცა ჩვენს სადგურში პირველი მატარებელი შემოვიდა, ათი წლის ვიყავი. მთელი სოფელი იქ შეიკრიბა. მამაჩემი, რომელიც ურმით ტვირთს ეზიდებოდა, დაღონებული იდგა. მე კი მგონია, რომ რკინიგზამ ჩვენს მხარეს მხოლოდ სიკეთე მოუტანა.“
+= მოგონება თვითმხილველის ნაამბობია, მაგრამ წლების შემდეგ დაწერილში დეტალები შეიძლება შეცდომით იყოს გადმოცემული.`],
+en:["How to work with a historical source",`The exam gives a text and questions about it. Look for the answer in the text first, then add what you know.
+# Five questions for any source
+- Who wrote it? A participant, a witness or a person of another time?
+- When? During the event or years later?
+- For whom and why?
+- What is a fact and what is the author's opinion?
+- What does the source not say?
+|Primary source|Secondary source
+|a letter, law, inscription or coin of that time|a textbook, a historian's book
+# Fact or opinion
+- A fact can be checked: "The railway opened in 1883".
+- An opinion is a view: "It was the most useful thing ever built".
+# Practice text
+This text was written for the lesson and is not a real document.
+"I am writing in 1910. In 1883, when the first train came to our station, I was ten years old. The whole village gathered there. My father, who carried goods by ox-cart, stood there sadly. But I think the railway brought nothing but good to our region."
+= A memoir is told by a witness, but when it is written years later, some details may be wrong.`],
+tasks:[
+[1,"რამდენი წლის შემდეგ დაიწერა სასწავლო ტექსტი აღწერილი მოვლენიდან?","How many years after the event was the practice text written?",27,"1910 − 1883 = 27.","1910 − 1883 = 27."],
+[1,"რომელია პირველადი წყარო XII საუკუნის შესახებ?","Which is a primary source about the 12th century?",{k:["XII საუკუნის მონეტა","დღევანდელი სახელმძღვანელო","ისტორიული ფილმი","XX საუკუნის რომანი"],e:["a coin of the 12th century","a modern textbook","a historical film","a novel of the 20th century"]},"მონეტა თვითონ იმ დროს შეიქმნა.","The coin was made at that time."],
+[2,"სასწავლო ტექსტიდან რომელი წინადადებაა ავტორის შეფასება?","Which sentence of the practice text is the author's opinion?",{k:["რკინიგზამ მხოლოდ სიკეთე მოიტანა","სოფელი სადგურში შეიკრიბა","ავტორი ათი წლის იყო","მამა ურმით ტვირთს ეზიდებოდა"],e:["The railway brought nothing but good","The village gathered at the station","The author was ten years old","The father carried goods by ox-cart"]},"სიტყვა „მგონია“ შეფასებაზე მიგვანიშნებს.","The words \"I think\" show that it is an opinion."],
+[2,"რატომ იყო მამა დაღონებული? აირჩიეთ ყველაზე სავარაუდო მიზეზი.","Why was the father sad? Choose the most likely reason.",{k:["მატარებელი ურმით გადაზიდვას ჩაანაცვლებდა","მატარებელმა დააგვიანა","შვილი სკოლაში არ წავიდა","სადგური შორს იყო"],e:["The train would replace transport by ox-cart","The train was late","His son didn't go to school","The station was far away"]},"ტექსტი პირდაპირ არ ამბობს, მაგრამ მისი საქმიანობა გვკარნახობს.","The text doesn't say it directly, but his work gives the answer."],
+[2,"რატომ უნდა შევამოწმოთ ეს მოგონება სხვა წყაროებით?","Why should we check this memoir against other sources?",{k:["ის წლების შემდეგ დაიწერა და ავტორის აზრს შეიცავს","მოგონებები არასოდეს არის სანდო","ავტორი უცხოელია","ტექსტი ძალიან მოკლეა"],e:["It was written years later and contains the author's opinion","Memoirs are never reliable","The author is a foreigner","The text is too short"]},"მოგონება ღირებული წყაროა, მაგრამ მეხსიერება და პირადი დამოკიდებულება გავლენას ახდენს.","A memoir is a valuable source, but memory and personal feelings affect it."],
+[3,"რომელი ორი წყარო დაგვეხმარებოდა ყველაზე მეტად, რომ გავიგოთ, როგორ შეცვალა რკინიგზამ ვაჭრობა?","Which two sources would help most to learn how the railway changed trade?",{k:["სადგურის ტვირთების წიგნი და ვაჭრების წერილები","ლექსი მატარებელზე და დღევანდელი რუკა","ავტორის ბავშვობის ფოტო და სოფლის სიმღერა","მატარებლის ნახატი და ბილეთი"],e:["the freight book of the station and letters of merchants","a poem about trains and a modern map","a childhood photo of the author and a village song","a drawing of a train and a ticket"]},"ეს წყაროები სწორედ ტვირთსა და ვაჭრობაზე გვაძლევს ცნობებს.","These sources tell us about goods and trade."]]},
+
+{ka:["ისტორიული რუკა",`რუკის დავალებაში ადგილი უნდა ამოიცნოთ ან თქვათ, რომელ პერიოდს ასახავს რუკა.
+# როგორ წავიკითხოთ
+- ჯერ სათაური და პირობითი ნიშნები: ფერი სახელმწიფოა, ისარი ლაშქრობა.
+- იპოვეთ ორიენტირები: შავი ზღვა, კასპიის ზღვა, კავკასიონი, მტკვარი, რიონი.
+- პერიოდი სახელმწიფოებით დაადგინეთ: თუ რუკაზე თბილისის საამიროა, ეს VIII–XII საუკუნეებია.
+# საქართველოს ისტორიის ადგილები
+|ადგილი|რით არის ცნობილი|სად არის
+|ფაზისი|ბერძნული კოლონია|ფოთის მიდამოები
+|უფლისციხე|კლდეში ნაკვეთი ქალაქი|გორთან
+|მცხეთა|ქართლის ძველი დედაქალაქი, სვეტიცხოველი|მტკვრისა და არაგვის შესართავთან
+|დიდგორი|1121 წლის ბრძოლა|თბილისის დასავლეთით
+|გელათი|მონასტერი და აკადემია|ქუთაისთან
+|ვარძია|კლდეში ნაკვეთი მონასტერი|სამცხე-ჯავახეთი
+|გრემი|კახეთის სამეფოს დედაქალაქი|კახეთი
+|კრწანისი|1795 წლის ბრძოლა|თბილისი
+# დღეს საქართველოს ფარგლებს გარეთ
+|ადგილი|დღევანდელი ქვეყანა
+|ტაო-კლარჯეთი (ოშკი, ხახული, იშხანი)|თურქეთი
+|ანისი|თურქეთი
+|ბასიანი|თურქეთი
+|ტრაპიზონი|თურქეთი
+|შამქორი|აზერბაიჯანი
+|გეორგიევსკი|რუსეთი, ჩრდილოეთ კავკასია
+# მსოფლიო ისტორია
+კართაგენი: ტუნისი. ბაბილონი: ერაყი. ტროა: თურქეთი. ვატერლოო: ბელგია. კონსტანტინოპოლი: დღევანდელი სტამბოლი.`],
+en:["Historical maps",`In a map task you recognise a place or say which period the map shows.
+# How to read it
+- First the title and the key: a colour is a state, an arrow is a campaign.
+- Find landmarks: the Black Sea, the Caspian Sea, the Caucasus mountains, the rivers Mtkvari and Rioni.
+- Find the period from the states: if the map shows the Emirate of Tbilisi, it is the 8th–12th centuries.
+# Places of Georgian history
+|Place|Known for|Where it is
+|Phasis|a Greek colony|around Poti
+|Uplistsikhe|a city cut into rock|near Gori
+|Mtskheta|the old capital of Kartli, Svetitskhoveli|where the Mtkvari and Aragvi meet
+|Didgori|the battle of 1121|west of Tbilisi
+|Gelati|a monastery and an academy|near Kutaisi
+|Vardzia|a monastery cut into rock|Samtskhe-Javakheti
+|Gremi|the capital of the Kingdom of Kakheti|Kakheti
+|Krtsanisi|the battle of 1795|Tbilisi
+# Outside Georgia today
+|Place|Country today
+|Tao-Klarjeti (Oshki, Khakhuli, Ishkhani)|Turkey
+|Ani|Turkey
+|Basiani|Turkey
+|Trebizond|Turkey
+|Shamkor|Azerbaijan
+|Georgievsk|Russia, North Caucasus
+# World history
+Carthage: Tunisia. Babylon: Iraq. Troy: Turkey. Waterloo: Belgium. Constantinople: today's Istanbul.`],
+tasks:[
+[1,"რომელ მდინარეებს შორისაა მცხეთა, სადაც ისინი ერთდება?","At the meeting point of which rivers does Mtskheta stand?",{k:["მტკვარი და არაგვი","რიონი და ენგური","ალაზანი და იორი","მტკვარი და ალაზანი"],e:["Mtkvari and Aragvi","Rioni and Enguri","Alazani and Iori","Mtkvari and Alazani"]}],
+[1,"სად არის დღეს კართაგენის ტერიტორია?","In which country is Carthage today?",{k:["ტუნისში","იტალიაში","ეგვიპტეში","საბერძნეთში"],e:["Tunisia","Italy","Egypt","Greece"]},"კართაგენი ჩრდილოეთ აფრიკაში მდებარეობდა.","Carthage was in North Africa."],
+[2,"რომელი ქალაქი იყო კახეთის სამეფოს დედაქალაქი?","Which town was the capital of the Kingdom of Kakheti?",{k:["გრემი","ქუთაისი","ახალციხე","ზუგდიდი"],e:["Gremi","Kutaisi","Akhaltsikhe","Zugdidi"]},"გრემი XVII საუკუნის დასაწყისში შაჰ-აბასის ლაშქრობებმა გაანადგურა.","Gremi was destroyed by the campaigns of Shah Abbas in the early 17th century."],
+[2,"სად არის დღეს ოშკის ტაძარი?","In which country is the church of Oshki today?",{k:["თურქეთში","სომხეთში","საქართველოში","აზერბაიჯანში"],e:["Turkey","Armenia","Georgia","Azerbaijan"]},"ოშკი ისტორიულ ტაოშია.","Oshki is in historical Tao."],
+[2,"რომელი ბრძოლა გაიმართა თბილისის დასავლეთით 1121 წელს?","Which battle took place west of Tbilisi in 1121?",{k:["დიდგორის","შამქორის","კრწანისის","ასპინძის"],e:["Didgori","Shamkor","Krtsanisi","Aspindza"]}],
+[3,"რუკაზე ერთდროულად ჩანს თბილისის საამირო და ტაო-კლარჯეთის სამთავრო. რომელ საუკუნეს ასახავს რუკა?","A map shows both the Emirate of Tbilisi and the principality of Tao-Klarjeti. Which century does it show?",{k:["IX","V","XIV","XVIII"],e:["9th","5th","14th","18th"]},"ტაო-კლარჯეთი IX საუკუნის დასაწყისში გაძლიერდა, თბილისის საამირო კი 1122 წლამდე არსებობდა.","Tao-Klarjeti grew strong in the early 9th century, and the Emirate of Tbilisi existed until 1122."]]},
+
+{ka:["მეფეები და რეფორმები",`თარიღი საკმარისი არ არის: უნდა იცოდეთ, რა პრობლემა იყო, რა გააკეთა მეფემ და რა მოჰყვა ამას.
+# დავით IV აღმაშენებელი
+|პრობლემა|რეფორმა|შედეგი
+|თურქ-სელჩუკთა ბატონობა|ხარკის შეწყვეტა|დამოუკიდებელი პოლიტიკა
+|ურჩი დიდებულები და სასულიერო პირები|რუის-ურბნისის კრება|მეფის დასაყრდენი ეკლესიაში
+|სუსტი მმართველობა|მწიგნობართუხუცეს-ჭყონდიდელი|ეკლესია და სახელმწიფო კარი დაახლოვდა
+|ჯარის ნაკლებობა|ყივჩაღების ჩამოსახლება|მუდმივი ლაშქარი, დიდგორის გამარჯვება
+|განათლება|გელათის აკადემია|კულტურის ცენტრი
+# თამარი
+დარბაზის როლი გაიზარდა. ყუთლუ-არსლანის დასი მეფის ძალაუფლების შეზღუდვას ითხოვდა. შამქორისა და ბასიანის გამარჯვებებმა სამეფო რეგიონში უძლიერესად აქცია.
+# გიორგი V ბრწყინვალე
+მონღოლთა ბატონობას ბოლო მოუღო და ქვეყანა გააერთიანა. მთიელებისთვის კანონები შეადგინა: „ძეგლის დება“.
+# ვახტანგ VI და ერეკლე II
+- ვახტანგ VI: ქართული სტამბა (1709), სამართლის წიგნი, სწავლულ კაცთა კომისია.
+- ერეკლე II: მორიგე ჯარი, მანუფაქტურები, სკოლები, გეორგიევსკის ტრაქტატი.
+= პასუხის სქემა: პრობლემა, ღონისძიება, შედეგი.
+? რატომ ჩამოასახლა დავით IV-მ ყივჩაღები?
+! მეფე ფეოდალების ლაშქარზე იყო დამოკიდებული. ყივჩაღებმა მას მუდმივი ჯარი მისცეს, ამან კი დიდგორში გამარჯვებასაც შეუწყო ხელი.`],
+en:["Kings and their reforms",`A date is not enough: you should know what the problem was, what the king did and what followed.
+# David IV the Builder
+|Problem|Reform|Result
+|rule of the Seljuk Turks|stopped paying tribute|independent policy
+|disobedient nobles and clergy|the council of Ruis-Urbnisi|support of the king in the Church
+|weak government|the office of chief secretary and bishop of Chqondidi|Church and state came closer
+|not enough soldiers|settling the Kipchaks|a standing army, victory at Didgori
+|education|the academy of Gelati|a centre of culture
+# Tamar
+The role of the royal council (darbazi) grew. The group of Qutlu-Arslan wanted to limit the power of the monarch. The victories at Shamkor and Basiani made the kingdom the strongest in the region.
+# George V the Brilliant
+He ended Mongol rule and united the country. He made laws for the highlanders.
+# Vakhtang VI and Erekle II
+- Vakhtang VI: a Georgian printing house (1709), a law code, a commission of learned men.
+- Erekle II: a standing guard, manufactories, schools, the Treaty of Georgievsk.
+= A plan for your answer: problem, measure, result.
+? Why did David IV settle the Kipchaks in Georgia?
+! The king depended on the armies of the nobles. The Kipchaks gave him a standing army, which also helped him to win at Didgori.`],
+tasks:[
+[1,"რომელმა მეფემ მოიწვია რუის-ურბნისის კრება?","Which king called the council of Ruis-Urbnisi?",{k:["დავით IV-მ","გიორგი V-მ","ბაგრატ III-მ","ერეკლე II-მ"],e:["David IV","George V","Bagrat III","Erekle II"]}],
+[1,"ვინ დააარსა 1709 წელს ქართული სტამბა თბილისში?","Who founded the Georgian printing house in Tbilisi in 1709?",{k:["ვახტანგ VI-მ","სოლომონ I-მა","ერეკლე II-მ","გიორგი XII-მ"],e:["Vakhtang VI","Solomon I","Erekle II","George XII"]}],
+[2,"რა იყო ყივჩაღების ჩამოსახლების მთავარი მიზანი?","What was the main aim of settling the Kipchaks?",{k:["მეფის ერთგული მუდმივი ჯარი","ვაჭრობის განვითარება","ახალი ქალაქების აშენება","ეკლესიის გაძლიერება"],e:["a standing army loyal to the king","the growth of trade","building new towns","a stronger Church"]},"მეფე ფეოდალთა ლაშქარზე აღარ იყო დამოკიდებული.","The king no longer depended on the armies of the nobles."],
+[2,"რას ითხოვდა ყუთლუ-არსლანის დასი თამარის დროს?","What did the group of Qutlu-Arslan want under Tamar?",{k:["მეფის ძალაუფლების შეზღუდვას","ბატონყმობის გაუქმებას","დედაქალაქის გადატანას","მონღოლებთან ზავს"],e:["to limit the power of the monarch","to end serfdom","to move the capital","peace with the Mongols"]},"მათ სურდათ „კარავი“, სადაც გადაწყვეტილებებს დიდებულები მიიღებდნენ.","They wanted a \"karavi\", where the nobles would make decisions."],
+[2,"რომელმა მეფემ მოუღო ბოლო მონღოლთა ბატონობას საქართველოში?","Which king ended Mongol rule in Georgia?",{k:["გიორგი V ბრწყინვალემ","ვახტანგ გორგასალმა","სიმონ I-მა","დავით IV-მ"],e:["George V the Brilliant","Vakhtang Gorgasali","Simon I","David IV"]}],
+[3,"დაალაგეთ დროის მიხედვით: ა) გელათის დაარსება, ბ) გეორგიევსკის ტრაქტატი, გ) შამქორის ბრძოლა, დ) ქართული სტამბა.","Put in order of time: a) founding of Gelati, b) Treaty of Georgievsk, c) battle of Shamkor, d) the Georgian printing house.",{k:["ა, გ, დ, ბ","გ, ა, დ, ბ","ა, გ, ბ, დ","ა, დ, გ, ბ"],e:["a, c, d, b","c, a, d, b","a, c, b, d","a, d, c, b"]},"1106, 1195, 1709, 1783.","1106, 1195, 1709, 1783."]]},
+
+{ka:["XIX საუკუნის ეროვნული მოძრაობა",`1801 წლის შემდეგ ბრძოლის სამი ეტაპი გამოიყოფა: აჯანყებები, შეთქმულება, კულტურული და პოლიტიკური მოძრაობა.
+# აჯანყებიდან განათლებამდე
+- 1804 და 1812: აჯანყებები მთიულეთსა და კახეთში.
+- 1832: თავადაზნაურთა შეთქმულება. მონაწილეებს შორის იყვნენ ალექსანდრე ჭავჭავაძე და გრიგოლ ორბელიანი. შეთქმულება გამოააშკარავეს.
+- 1860-იანებიდან: თერგდალეულები.
+|წელი|მოვლენა
+|1811|ქართული ეკლესიის ავტოკეფალიის გაუქმება
+|1864|ბატონყმობის გაუქმება იწყება თბილისის გუბერნიაში
+|1866|გაზეთი „დროება“
+|1876|იაკობ გოგებაშვილის „დედა ენა“
+|1877|ილია ჭავჭავაძის „ივერია“
+|1879|ქართველთა შორის წერა-კითხვის გამავრცელებელი საზოგადოება
+# რას აკეთებდნენ თერგდალეულები
+- ენა: უბრალო, გასაგები ქართული გაზეთებსა და წიგნებში.
+- სკოლა: ქართული სკოლები და სახელმძღვანელოები.
+- ეკონომიკა: საადგილმამულო ბანკი, რომელსაც ილია ხელმძღვანელობდა.
+- იდეა: „მამული, ენა, სარწმუნოება“.
+? რით განსხვავდებოდა თერგდალეულების გზა 1832 წლის შეთქმულებისგან?
+! 1832 წელს თავადაზნაურთა მცირე ჯგუფი აჯანყებას გეგმავდა. თერგდალეულები მთელ ხალხს მიმართავდნენ: პრესით, სკოლით და თეატრით.`],
+en:["The national movement of the 19th century",`After 1801 the struggle had three stages: uprisings, a conspiracy, a cultural and political movement.
+# From uprisings to education
+- 1804 and 1812: uprisings in Mtiuleti and Kakheti.
+- 1832: a conspiracy of the nobility. Alexander Chavchavadze and Grigol Orbeliani took part. The plot was discovered.
+- From the 1860s: the Tergdaleulebi, a new generation educated in Russia.
+|Year|Event
+|1811|the Georgian Church loses its independence
+|1864|serfdom begins to end in the Tbilisi Governorate
+|1866|the newspaper "Droeba"
+|1876|"Deda Ena", the primer by Iakob Gogebashvili
+|1877|"Iveria" by Ilia Chavchavadze
+|1879|the Society for the Spreading of Literacy among Georgians
+# What the Tergdaleulebi did
+- Language: simple, clear Georgian in newspapers and books.
+- School: Georgian schools and textbooks.
+- Economy: a land bank, headed by Ilia.
+- Idea: "Homeland, language, faith".
+? How was the way of the Tergdaleulebi different from the conspiracy of 1832?
+! In 1832 a small group of nobles planned an uprising. The Tergdaleulebi spoke to the whole people: through the press, schools and theatre.`],
+tasks:[
+[1,"ვინ არის „დედა ენის“ ავტორი?","Who is the author of \"Deda Ena\"?",{k:["იაკობ გოგებაშვილი","ილია ჭავჭავაძე","აკაკი წერეთელი","ნიკო ნიკოლაძე"],e:["Iakob Gogebashvili","Ilia Chavchavadze","Akaki Tsereteli","Niko Nikoladze"]}],
+[1,"რომელ გამოცემას ხელმძღვანელობდა ილია ჭავჭავაძე 1877 წლიდან?","Which periodical did Ilia Chavchavadze run from 1877?",{k:["„ივერიას“","„დროებას“","„ცისკარს“","„კვალს“"],e:["\"Iveria\"","\"Droeba\"","\"Tsiskari\"","\"Kvali\""]}],
+[2,"რომელ წელს დაარსდა წერა-კითხვის გამავრცელებელი საზოგადოება?","In which year was the Society for the Spreading of Literacy founded?",1879,"საზოგადოება სკოლებს ხსნიდა და წიგნებს გამოსცემდა.","The society opened schools and published books."],
+[2,"ვინ გეგმავდა 1832 წლის შეთქმულებას?","Who planned the conspiracy of 1832?",{k:["ქართველი თავადაზნაურობა","გურიის გლეხობა","თბილისის მუშები","რუსი ოფიცრები"],e:["the Georgian nobility","the peasants of Guria","the workers of Tbilisi","Russian officers"]}],
+[2,"რა დაკარგა ქართულმა ეკლესიამ 1811 წელს?","What did the Georgian Church lose in 1811?",{k:["ავტოკეფალია","სვეტიცხოველი","დამწერლობა","სახელმწიფო რელიგიის სახელი"],e:["its independence (autocephaly)","Svetitskhoveli","its alphabet","the name of state religion"]},"ავტოკეფალია 1917 წელს აღადგინეს.","It was restored in 1917."],
+[3,"რომელი იყო თერგდალეულების მთავარი საშუალება?","What was the main tool of the Tergdaleulebi?",{k:["პრესა და სკოლა","შეიარაღებული აჯანყება","უცხო ქვეყნის ჯარი","ტერორი"],e:["the press and schools","an armed uprising","a foreign army","terror"]},"მათ ხალხის განათლება და ეროვნული ცნობიერების გაღვიძება სურდათ.","They wanted to educate the people and awaken national consciousness."]]},
+
+{ka:["პირველი რესპუბლიკა: 1918–1921",`# როგორ გამოცხადდა დამოუკიდებლობა
+- 1917: რუსეთის იმპერია ირღვევა.
+- 1918, აპრილი: ამიერკავკასიის ფედერაცია (საქართველო, სომხეთი, აზერბაიჯანი). ის დაახლოებით ერთ თვეში დაიშალა, რადგან ინტერესები განსხვავდებოდა.
+- 1918, 26 მაისი: საქართველოს დამოუკიდებლობის აქტი.
+# რა გააკეთა რესპუბლიკამ
+|სფერო|რა შეიცვალა
+|არჩევნები|1919 წელს აირჩიეს დამფუძნებელი კრება. მის წევრებს შორის ხუთი ქალი იყო
+|მიწა|აგრარული რეფორმა: დიდი მამულების ნაწილი გლეხებს გადაეცა
+|განათლება|1918 წელს თბილისში უნივერსიტეტი გაიხსნა. სათავეში ივანე ჯავახიშვილი ედგა
+|კანონი|1921 წლის 21 თებერვლის კონსტიტუცია: თანასწორობა, სიკვდილით დასჯის გაუქმება
+# საგარეო პოლიტიკა
+- 1918: გერმანიის მხარდაჭერა. შემდეგ ბრიტანელები.
+- 1920, 7 მაისი: საბჭოთა რუსეთი დამოუკიდებლობას აღიარებს.
+- 1921, იანვარი: ანტანტის სახელმწიფოები საქართველოს იურიდიულად აღიარებენ.
+# დასასრული
+1921 წლის თებერვალში წითელი არმია შემოიჭრა. იუნკრები კოჯორ-ტაბახმელასთან იბრძოდნენ. 25 თებერვალს თბილისი დაეცა, მარტში მთავრობა ბათუმიდან ემიგრაციაში წავიდა.
+= გამოცდისთვის: საბჭოთა რუსეთმა 1920 წელს დადებული ხელშეკრულება ერთ წელიწადზე ნაკლებ დროში დაარღვია.`],
+en:["The First Republic: 1918–1921",`# How independence was declared
+- 1917: the Russian Empire falls apart.
+- April 1918: the Transcaucasian Federation (Georgia, Armenia, Azerbaijan). It broke up in about a month, because their interests were different.
+- 26 May 1918: the Act of Independence of Georgia.
+# What the republic did
+|Area|What changed
+|elections|in 1919 a Constituent Assembly was elected. Five of its members were women
+|land|land reform: part of the large estates went to peasants
+|education|a university opened in Tbilisi in 1918. Ivane Javakhishvili led this work
+|law|the constitution of 21 February 1921: equality, no death penalty
+# Foreign policy
+- 1918: support from Germany. Then the British came.
+- 7 May 1920: Soviet Russia recognises the independence.
+- January 1921: the Allied powers recognise Georgia legally.
+# The end
+In February 1921 the Red Army invaded. The cadets fought at Kojori and Tabakhmela. Tbilisi fell on 25 February, and in March the government left Batumi and went into exile.
+= For the exam: Soviet Russia broke the treaty of 1920 less than a year after signing it.`],
+tasks:[
+[1,"რომელ წელს გამოცხადდა საქართველოს დამოუკიდებლობა 26 მაისს?","In which year was the independence of Georgia declared on 26 May?",1918],
+[1,"ვინ ედგა სათავეში თბილისის უნივერსიტეტის დაარსებას?","Who led the founding of the university in Tbilisi?",{k:["ივანე ჯავახიშვილი","ნოე რამიშვილი","იაკობ გოგებაშვილი","კონსტანტინე გამსახურდია"],e:["Ivane Javakhishvili","Noe Ramishvili","Iakob Gogebashvili","Konstantine Gamsakhurdia"]}],
+[2,"რომელი სახელმწიფო არსებობდა დამოუკიდებლობის გამოცხადებამდე სულ ცოტა ხნით?","Which state existed for a very short time just before the declaration of independence?",{k:["ამიერკავკასიის ფედერაცია","საბჭოთა კავშირი","ქართლ-კახეთის სამეფო","ბალტიის კავშირი"],e:["the Transcaucasian Federation","the Soviet Union","the Kingdom of Kartli-Kakheti","the Baltic Union"]},"მასში საქართველო, სომხეთი და აზერბაიჯანი შედიოდა.","Georgia, Armenia and Azerbaijan were part of it."],
+[2,"რამდენი ქალი აირჩიეს 1919 წელს დამფუძნებელ კრებაში?","How many women were elected to the Constituent Assembly in 1919?",5],
+[2,"რა დაავალდებულა საბჭოთა რუსეთი 1920 წლის 7 მაისის ხელშეკრულებამ?","What did the treaty of 7 May 1920 oblige Soviet Russia to do?",{k:["ეღიარებინა საქართველოს დამოუკიდებლობა","შემოეყვანა ჯარი თბილისში","გაეუქმებინა ბატონყმობა","აღედგინა მონარქია"],e:["to recognise the independence of Georgia","to send troops to Tbilisi","to end serfdom","to bring back the monarchy"]}],
+[3,"დაალაგეთ დროის მიხედვით: ა) კონსტიტუციის მიღება, ბ) დამფუძნებელი კრების არჩევნები, გ) თბილისის დაცემა, დ) ხელშეკრულება საბჭოთა რუსეთთან.","Put in order of time: a) the constitution, b) elections of the Constituent Assembly, c) the fall of Tbilisi, d) the treaty with Soviet Russia.",{k:["ბ, დ, ა, გ","ბ, ა, დ, გ","დ, ბ, ა, გ","ბ, დ, გ, ა"],e:["b, d, a, c","b, a, d, c","d, b, a, c","b, d, c, a"]},"1919, 1920 წლის 7 მაისი, 1921 წლის 21 თებერვალი, 25 თებერვალი.","1919, 7 May 1920, 21 February 1921, 25 February 1921."]]},
+
+{ka:["ისტორიული ანალიზის წერა",`ღია კითხვაზე პასუხი მოკლე, მაგრამ დასაბუთებული უნდა იყოს. ფაქტების ჩამოთვლა ანალიზი არ არის.
+# პასუხის აგებულება
+- პოზიცია: ერთი წინადადება, რომელიც კითხვას პასუხობს.
+- მიზეზი 1 და ფაქტი, რომელიც მას ამტკიცებს.
+- მიზეზი 2 და ფაქტი.
+- შედეგი ან დასკვნა.
+# სიტყვები, რომლებიც კავშირს აჩვენებს
+რადგან, ამის გამო, შედეგად, მიუხედავად იმისა რომ, ამასთან ერთად.
+|მიზეზი|საბაბი|შედეგი
+|ღრმა პრობლემა, რომელიც წლობით გროვდება|მოვლენა, რომელმაც პროცესი დაიწყო|რა შეიცვალა შემდეგ
+|მაგალითი: დაპირისპირება დიდ სახელმწიფოებს შორის|მკვლელობა სარაევოში, 1914|პირველი მსოფლიო ომი
+? რატომ დამარცხდა ერეკლე II კრწანისის ბრძოლაში?
+! ერეკლე II დამარცხდა, რადგან მცირე ძალით მარტო დარჩა. რუსეთმა გეორგიევსკის ტრაქტატით დაპირებული დახმარება დროულად არ გამოგზავნა. ამასთან, სამეფოში ერთიანობა არ იყო და ბრძოლაში ყველა ძალა ვერ შეიკრიბა. შედეგად აღა-მაჰმად-ხანმა თბილისი გაანადგურა.
+= არ დაწეროთ „კარგი“ ან „ცუდი“ დასაბუთების გარეშე. დაწერეთ, ვისთვის და რატომ.`],
+en:["Writing a historical analysis",`An answer to an open question should be short but have reasons. A list of facts is not an analysis.
+# The structure of an answer
+- Position: one sentence that answers the question.
+- Reason 1 and a fact that proves it.
+- Reason 2 and a fact.
+- Result or conclusion.
+# Words that show connections
+because, for this reason, as a result, although, at the same time.
+|Cause|Trigger|Result
+|a deep problem that grows for years|the event that started the process|what changed later
+|for example: rivalry between the great powers|the murder in Sarajevo, 1914|the First World War
+? Why did Erekle II lose the battle of Krtsanisi?
+! Erekle II lost because he was left alone with a small force. Russia did not send in time the help promised by the Treaty of Georgievsk. At the same time the kingdom was not united, and not all of its forces came to the battle. As a result Agha Mohammad Khan destroyed Tbilisi.
+= Don't write "good" or "bad" without a reason. Write for whom and why.`],
+write:{min:80,max:150,task:"უპასუხეთ კითხვას 80–150 სიტყვით:\n\nრატომ მოაწერა ხელი ერეკლე II-მ გეორგიევსკის ტრაქტატს და რა შედეგი მოჰყვა ამ ნაბიჯს ქართლ-კახეთის სამეფოსთვის?",points:["პირველივე წინადადება კითხვას პასუხობს.","დასახელებულია საფრთხე: ირანი, ოსმალეთი, თავდასხმები ჩრდილოეთ კავკასიიდან.","წერია, რას ჰპირდებოდა რუსეთი: მფარველობას და სამეფოს შენარჩუნებას.","მოყვანილია ფაქტი: 1783 წელი, 1795 წლის კრწანისის ბრძოლა, 1801 წელს სამეფოს გაუქმება.","მიზეზი და შედეგი ერთმანეთთან სიტყვებითაა დაკავშირებული: რადგან, ამის გამო, შედეგად.","შეფასება დასაბუთებულია და არა მხოლოდ გამოთქმული."]},
+writeEn:{task:"Answer the question in 80–150 words:\n\nWhy did Erekle II sign the Treaty of Georgievsk, and what did this step bring to the Kingdom of Kartli-Kakheti?",points:["The first sentence answers the question.","The danger is named: Iran, the Ottoman Empire, raids from the North Caucasus.","You wrote what Russia promised: protection and the preservation of the kingdom.","There are facts: 1783, the battle of Krtsanisi in 1795, the end of the kingdom in 1801.","Cause and result are connected with words: because, for this reason, as a result.","Your judgement has reasons."]}}
+]);
+// lessons/english-more.js
+moreLessons("english",[
+{ka:["დამაკავშირებელი სიტყვები: because, although, however",`ტექსტის შევსებისა და ესეს დავალებებში ეს სიტყვები აჩვენებს, როგორაა ორი აზრი დაკავშირებული.
+|რას გამოხატავს|სიტყვა|რა მოსდევს
+|მიზეზი|because|ქვემდებარე + ზმნა
+|მიზეზი|because of|არსებითი სახელი
+|შედეგი|so|ქვემდებარე + ზმნა
+|დათმობა|although|ქვემდებარე + ზმნა
+|დათმობა|despite, in spite of|არსებითი ან -ing
+|დაპირისპირება|but, however|ახალი აზრი
+|დამატება|also, moreover|ახალი აზრი
+- Although it was raining, we went out.
+- Despite the rain, we went out.
+- It was raining. However, we went out.
+= although და but ერთ წინადადებაში ერთად არ იწერება. because და so ასევე.
+? ___ he was tired, he finished his homework. (Although / Because of)
+! Although: მოსდევს ქვემდებარე და ზმნა (he was), აზრი კი დათმობაა: დაღლილი იყო, მაგრამ დაასრულა.`],
+en:["Linking words: because, although, however",`In gap-filling tasks and essays these words show how two ideas are connected.
+|Meaning|Word|What follows
+|reason|because|subject + verb
+|reason|because of|noun
+|result|so|subject + verb
+|contrast|although|subject + verb
+|contrast|despite, in spite of|noun or -ing
+|contrast|but, however|a new idea
+|adding|also, moreover|a new idea
+- Although it was raining, we went out.
+- Despite the rain, we went out.
+- It was raining. However, we went out.
+= Don't use although and but in one sentence. The same goes for because and so.
+? ___ he was tired, he finished his homework. (Although / Because of)
+! Although: a subject and a verb follow (he was), and the idea is a contrast.`],
+tasks:[
+[1,"We stayed at home ___ it was very cold.","",["because","although","despite","however"],"სიცივე სახლში დარჩენის მიზეზია.","The cold is the reason for staying at home."],
+[1,"She was ill, ___ she didn't go to school.","",["so","because","although","despite"],"მეორე ნაწილი შედეგია.","The second part is a result."],
+[2,"The match was cancelled ___ the bad weather.","",["because of","because","although","so"],"მოსდევს არსებითი სახელი ზმნის გარეშე.","A noun follows, without a verb."],
+[2,"___ he studied hard, he didn't pass the exam.","",["Although","Because","So","Despite"],"მოსდევს he studied, აზრი კი საპირისპიროა.","\"He studied\" follows, and the idea is a contrast."],
+[2,"___ the heavy traffic, we arrived on time.","",["Despite","Although","Because","However"],"მოსდევს არსებითი სახელი: the heavy traffic.","A noun follows: the heavy traffic."],
+[3,"The hotel was expensive. ___, the rooms were small and dirty.","",["Moreover","Although","So","Because"],"მეორე წინადადება კიდევ ერთ ნაკლს ამატებს.","The second sentence adds one more bad point."]]},
+
+{ka:["so, such, too, enough და used to",`# so და such
+- so + ზედსართავი: The film was so boring that I fell asleep.
+- such + (a) + ზედსართავი + არსებითი: It was such a boring film that I fell asleep.
+# too და enough
+- too + ზედსართავი: ზედმეტად. The tea is too hot to drink.
+- ზედსართავი + enough: საკმარისად. He is old enough to drive.
+- enough + არსებითი: We have enough time.
+= enough ზედსართავის შემდეგ დგას, არსებითის წინ კი.
+# used to
+|ფორმა|მნიშვნელობა|მაგალითი
+|used to + ზმნა|წარსულში იყო, ახლა აღარ არის|I used to live in Gori.
+|be used to + -ing|მიჩვეულია|I am used to getting up early.
+კითხვასა და უარყოფაში: Did you use to...? I didn't use to...
+? He isn't (tall enough / enough tall) to reach the shelf.
+! tall enough: enough ზედსართავის შემდეგ მოდის.`],
+en:["so, such, too, enough and used to",`# so and such
+- so + adjective: The film was so boring that I fell asleep.
+- such + (a) + adjective + noun: It was such a boring film that I fell asleep.
+# too and enough
+- too + adjective: more than is good. The tea is too hot to drink.
+- adjective + enough: He is old enough to drive.
+- enough + noun: We have enough time.
+= enough stands after an adjective but before a noun.
+# used to
+|Form|Meaning|Example
+|used to + verb|true in the past, not now|I used to live in Gori.
+|be used to + -ing|it is normal for me|I am used to getting up early.
+In questions and negatives: Did you use to...? I didn't use to...
+? He isn't (tall enough / enough tall) to reach the shelf.
+! tall enough: enough comes after the adjective.`],
+tasks:[
+[1,"The soup is ___ hot to eat.","",["too","enough","such","so that"],"too hot to eat: იმდენად ცხელია, რომ ვერ შეჭამ.","too hot to eat: you can't eat it."],
+[1,"It was ___ a beautiful day that we went to the beach.","",["such","so","too","very"],"such + a + ზედსართავი + არსებითი.","such + a + adjective + noun."],
+[2,"She isn't ___ to vote. She is only 15.","",["old enough","enough old","too old","so old"],"enough ზედსართავის შემდეგ დგას.","enough stands after the adjective."],
+[2,"My father ___ smoke, but he stopped ten years ago.","",["used to","is used to","use to","was used"],"წარსულის ჩვევა, რომელიც აღარ არსებობს.","A past habit that is over."],
+[2,"The music was ___ loud that we couldn't talk.","",["so","such","too","enough"],"so + ზედსართავი + that.","so + adjective + that."],
+[3,"I live in a noisy street, but I am used to ___ with the window open.","",["sleeping","sleep","slept","have slept"],"be used to-ს შემდეგ -ing დგას.","After be used to we use -ing."]]},
+
+{ka:["who, which, where: დამოკიდებული წინადადებები",`ეს სიტყვები ორ წინადადებას ერთად აერთებს და ქართულ „რომელიც“, „სადაც“ სიტყვებს შეესაბამება.
+|სიტყვა|რისთვის|მაგალითი
+|who|ადამიანი|the girl who lives next door
+|which|საგანი, ცხოველი|the book which I bought
+|that|ადამიანი ან საგანი|the film that we saw
+|where|ადგილი|the town where I was born
+|whose|ვისი|the boy whose bike was stolen
+|when|დრო|the day when we met
+= who-ს შემდეგ he ან she აღარ იწერება: the man who lives here, და არა the man who he lives here.
+# where თუ which?
+- the house where I live: where-ის შემდეგ სრული წინადადებაა (I live).
+- the house which I bought: which ზმნის დამატებაა (I bought it).
+? The hotel ___ we stayed was near the sea.
+! where: we stayed there. სიტყვა ადგილს აღნიშნავს და წინადადებას დამატება არ აკლია.`],
+en:["who, which, where: relative clauses",`These words join two sentences into one.
+|Word|For|Example
+|who|people|the girl who lives next door
+|which|things, animals|the book which I bought
+|that|people or things|the film that we saw
+|where|places|the town where I was born
+|whose|possession|the boy whose bike was stolen
+|when|time|the day when we met
+= After who don't add he or she: the man who lives here, not the man who he lives here.
+# where or which?
+- the house where I live: a full sentence follows where (I live).
+- the house which I bought: which is the object of the verb (I bought it).
+? The hotel ___ we stayed was near the sea.
+! where: we stayed there. The word means a place, and no object is missing.`],
+tasks:[
+[1,"The woman ___ teaches us English is from London.","",["who","which","where","whose"],"საუბარია ადამიანზე.","It is about a person."],
+[1,"This is the phone ___ I bought yesterday.","",["which","who","where","whose"],"საუბარია საგანზე.","It is about a thing."],
+[2,"This is the school ___ my parents met.","",["where","which","who","whose"],"They met there: ადგილი.","They met there: a place."],
+[2,"I know a boy ___ father is a pilot.","",["whose","who","which","that"],"ვისი მამა: whose father.","The father of the boy: whose father."],
+[2,"Do you remember the day ___ we first met?","",["when","where","which","who"],"საუბარია დროზე.","It is about time."],
+[3,"The village ___ we visited last summer was very old.","",["which","where","whose","who"],"We visited it: visited-ს დამატება სჭირდება, ამიტომ which.","We visited it: the verb needs an object, so which."]]},
+
+{ka:["დიალოგის შევსება",`გამოცდაზე დიალოგში გამოტოვებული რეპლიკები უნდა ჩასვათ. ბევრი მათგანი მყარი ფრაზაა.
+# როგორ იმუშაოთ
+- წაიკითხეთ მთელი დიალოგი და გაიგეთ, ვინ ლაპარაკობს და სად.
+- გამოტოვებულ ადგილას პასუხს შემდეგი რეპლიკა გკარნახობთ.
+- კითხვას დააკვირდეთ: Do-ზე პასუხია yes ან no, How long-ზე კი დრო.
+|სიტუაცია|ფრაზა|შესაფერისი პასუხი
+|შეთავაზება|Would you like some tea?|Yes, please. / No, thank you.
+|წინადადება|Why don't we go out?|That's a good idea.
+|თხოვნა|Could you help me?|Of course.
+|ნებართვა|Do you mind if I sit here?|Not at all.
+|ბოდიში|I'm sorry I'm late.|Never mind.
+|მადლობა|Thanks for your help.|You're welcome.
+|ცუდი ამბავი|I failed my exam.|I'm sorry to hear that.
+= Do you mind...? კითხვაზე No, not at all თანხმობას ნიშნავს.
+? A: ___ B: It's about ten minutes on foot.
+! How far is the station? პასუხში მანძილი დროითაა ნათქვამი.`],
+en:["Completing a dialogue",`In the exam you put the missing lines into a dialogue. Many of them are fixed phrases.
+# How to work
+- Read the whole dialogue: who is speaking and where?
+- The line after the gap helps you most.
+- Look at the question: Do... needs yes or no, How long... needs a time.
+|Situation|Phrase|A suitable answer
+|offer|Would you like some tea?|Yes, please. / No, thank you.
+|suggestion|Why don't we go out?|That's a good idea.
+|request|Could you help me?|Of course.
+|permission|Do you mind if I sit here?|Not at all.
+|apology|I'm sorry I'm late.|Never mind.
+|thanks|Thanks for your help.|You're welcome.
+|bad news|I failed my exam.|I'm sorry to hear that.
+= Do you mind...? The answer "No, not at all" means that you agree.
+? A: ___ B: It's about ten minutes on foot.
+! How far is the station? The answer gives the distance as a time.`],
+tasks:[
+[1,"A: Thank you for the lovely present!\nB: ___","",["You're welcome.","Never mind.","Yes, please.","I'm sorry to hear that."],"მადლობაზე პასუხია.","It is an answer to thanks."],
+[1,"A: ___\nB: I'm a nurse.","",["What do you do?","How do you do?","What are you doing?","How are you?"],"What do you do? პროფესიას ეკითხება.","What do you do? asks about a job."],
+[2,"A: Would you like another piece of cake?\nB: ___ I'm full.","",["No, thank you.","Yes, please.","Never mind.","You're welcome."],"I'm full: აღარ უნდა.","I'm full: the person doesn't want more."],
+[2,"A: Do you mind if I open the window?\nB: ___ It's hot in here.","",["Not at all.","Yes, I do.","I'd rather you didn't.","I'm afraid so."],"It's hot in here თანხმობას გვიჩვენებს.","It's hot in here shows that the person agrees."],
+[2,"A: ___\nB: Twice a week.","",["How often do you play tennis?","How long do you play tennis?","When did you play tennis?","How far is the tennis court?"],"twice a week სიხშირეა.","Twice a week tells us how often."],
+[3,"A: I've lost my wallet.\nB: Oh dear! ___\nA: On the bus, I think.","",["Where did you last have it?","What does it look like?","How much did it cost?","Whose wallet is it?"],"პასუხი On the bus ადგილია, ამიტომ კითხვა where-ით იწყება.","On the bus is a place, so the question starts with where."]]},
+
+{ka:["შესიტყვებები: get, have, take, pay და სხვა",`ზოგი სიტყვა მხოლოდ გარკვეულ ზმნასთან იხმარება. სიტყვასიტყვით თარგმნა აქ არ მუშაობს.
+|ზმნა|შესიტყვებები
+|have|a shower, lunch, a rest, fun, a problem
+|take|a break, part in, care of, notes, a bus
+|get|married, lost, ready, better, angry
+|pay|attention to, for the tickets, a visit
+|give|advice, a lift, an example
+|keep|a secret, a promise, calm
+|catch|a cold, a bus
+|tell|the truth, a lie, a story
+|say|hello, sorry, a word
+# say თუ tell
+- tell + ადამიანი: She told me the news.
+- say + სიტყვები: She said that she was tired.
+# გამოცდის რჩევა
+ახალ სიტყვას მარტო ნუ ისწავლით. რვეულში ჩაწერეთ მთელი ფრაზა: take part in a competition.
+? Please ___ attention to the rules. (pay / give)
+! pay attention to მყარი ფრაზაა.`],
+en:["Collocations: get, have, take, pay and others",`Some words go only with certain verbs. Translating word for word doesn't work here.
+|Verb|Collocations
+|have|a shower, lunch, a rest, fun, a problem
+|take|a break, part in, care of, notes, a bus
+|get|married, lost, ready, better, angry
+|pay|attention to, for the tickets, a visit
+|give|advice, a lift, an example
+|keep|a secret, a promise, calm
+|catch|a cold, a bus
+|tell|the truth, a lie, a story
+|say|hello, sorry, a word
+# say or tell
+- tell + person: She told me the news.
+- say + words: She said that she was tired.
+# Exam tip
+Don't learn a new word alone. Write the whole phrase in your notebook: take part in a competition.
+? Please ___ attention to the rules. (pay / give)
+! pay attention to is a fixed phrase.`],
+tasks:[
+[1,"Always ___ the truth.","",["tell","say","speak","talk"],"tell the truth მყარი ფრაზაა.","tell the truth is a fixed phrase."],
+[1,"They ___ married last summer.","",["got","took","paid","did"],"get married.","get married."],
+[2,"Twenty schools took ___ in the competition.","",["part","place","care","notes"],"take part in: მონაწილეობის მიღება.","take part in: to be one of the people in it."],
+[2,"Can you ___ a secret?","",["keep","hold","save","stay"],"keep a secret: საიდუმლოს შენახვა.","keep a secret."],
+[2,"The teacher ___ me some useful advice.","",["gave","made","said","did"],"give advice.","give advice."],
+[3,"Put your coat on or you'll ___ a cold.","",["catch","take","do","make"],"catch a cold: გაციება.","catch a cold: to become ill."]]},
+
+{ka:["ქართველი მოსწავლეების ხშირი შეცდომები",`ინგლისური და ქართული სხვადასხვანაირად აგებს წინადადებას. აქ არის ადგილები, სადაც ეს განსხვავება შეცდომას იწვევს.
+|არასწორია|სწორია|რატომ
+|She have a dog.|She has a dog.|he, she, it + has
+|He work here.|He works here.|he, she, it + -s
+|I am agree.|I agree.|agree თვითონ ზმნაა
+|Is raining.|It is raining.|ქვემდებარე აუცილებელია
+|I have seen him yesterday.|I saw him yesterday.|yesterday, ago, last: Past Simple
+|People is kind.|People are kind.|people მრავლობითია
+|an advice|some advice|advice არ ითვლება
+|I am 17 years.|I am 17 years old.|ან უბრალოდ I am 17
+|He is doctor.|He is a doctor.|პროფესიას a ან an სჭირდება
+|I very like it.|I like it very much.|very ზმნის წინ არ დგას
+# შემოწმება ესეს შემდეგ
+- ყველა ზმნას ჰკითხეთ: ვინ აკეთებს? თუ he, she ან it, დაბოლოება შეამოწმეთ.
+- ყველა წინადადებას აქვს ქვემდებარე და ზმნა?
+- yesterday, ago და last სიტყვებთან have ხომ არ წერია?
+? I live here since 2015.
+! I have lived here since 2015: მოქმედება წარსულში დაიწყო და ახლაც გრძელდება.`],
+en:["Common mistakes of Georgian speakers",`English and Georgian build sentences in different ways. These are the places where the difference causes mistakes.
+|Wrong|Right|Why
+|She have a dog.|She has a dog.|he, she, it + has
+|He work here.|He works here.|he, she, it + -s
+|I am agree.|I agree.|agree is a verb itself
+|Is raining.|It is raining.|a subject is necessary
+|I have seen him yesterday.|I saw him yesterday.|yesterday, ago, last: Past Simple
+|People is kind.|People are kind.|people is plural
+|an advice|some advice|advice is uncountable
+|I am 17 years.|I am 17 years old.|or simply I am 17
+|He is doctor.|He is a doctor.|a job needs a or an
+|I very like it.|I like it very much.|very doesn't stand before a verb
+# Check after your essay
+- Ask every verb: who does it? If it is he, she or it, check the ending.
+- Does every sentence have a subject and a verb?
+- Is there a have next to yesterday, ago or last?
+? I live here since 2015.
+! I have lived here since 2015: it started in the past and is still true.`],
+tasks:[
+[1,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["My brother has a car.","My brother have a car.","My brother is have a car.","My brother having a car."],"he + has.","he + has."],
+[1,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["I agree with you.","I am agree with you.","I am agreeing with you.","I agree you."],"agree ზმნაა, am არ სჭირდება.","agree is a verb, it doesn't need am."],
+[2,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["I saw this film last week.","I have seen this film last week.","I seen this film last week.","I did saw this film last week."],"last week: Past Simple.","last week: Past Simple."],
+[2,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["She gave me some good advice.","She gave me a good advice.","She gave me good advices.","She gave me an advice."],"advice უთვლადია.","advice is uncountable."],
+[2,"She ___ here since 2020.","",["has worked","works","is working","worked"],"since 2020: დაიწყო წარსულში და გრძელდება.","since 2020: it started in the past and continues."],
+[3,"აირჩიეთ სწორი წინადადება.","Choose the correct sentence.",["Most people are afraid of change.","Most people is afraid of change.","Most people are afraid from change.","Most peoples are afraid of change."],"people მრავლობითია, afraid-ს კი of სჭირდება.","people is plural, and afraid takes of."]]}
+]);
+// lessons/georgian-more.js
+moreLessons("georgian",[
+{ka:["წაკითხული ტექსტის გააზრება",`ამ დავალებაში მოწმდება, რა გაიგეთ ტექსტიდან, და არა ის, რას ფიქრობთ თემაზე.
+# კითხვების სამი სახე
+- პირდაპირი: პასუხი ტექსტში წერია. იპოვეთ წინადადება.
+- დასკვნის: პასუხი ტექსტიდან გამომდინარეობს, მაგრამ სიტყვასიტყვით არ წერია.
+- ენის: რას ნიშნავს სიტყვა ან რატომ აირჩია ავტორმა ეს ხერხი.
+= სავარაუდო პასუხს ჰკითხეთ: ტექსტის რომელი სიტყვები ამტკიცებს ამას? თუ ვერ პოულობთ, პასუხი სავარაუდოდ არასწორია.
+# სასავარჯიშო ტექსტი
+ბაბუაჩემი ყოველ გაზაფხულზე ერთ ხეს რგავდა. სოფელში ზოგს ეცინებოდა: ოთხმოცი წლის კაცს ვაშლის ხე რად უნდა, ნაყოფს მაინც ვერ მოესწრებაო. ბაბუა არ კამათობდა. ორმოს თხრიდა, ნერგს ჩადგამდა და წყალს დაასხამდა.
+ერთხელ მეც ვკითხე, რატომ იღლიდა თავს. მან ეზოს ბოლოში მდგარ დიდ კაკალს გახედა და მითხრა: ეს ხე ბაბუაჩემმა დარგო, მე კი მთელი ბავშვობა მის ჩრდილში ვთამაშობდიო.
+წელს ბაბუას დარგულმა ვაშლმა პირველად მოისხა. სავსე კალათა ჯერ იმ მეზობელს მივუტანე, ყველაზე ხმამაღლა რომ იცინოდა. ვაშლს დიდხანს ატრიალებდა ხელში. მეორე დღეს მის ეზოში ახლად ჩარგული ნერგი დავინახე.`],en:["Reading comprehension"],
+tasks:[
+[1,"ვინ ყვება ამბავს?","",["შვილიშვილი","მეზობელი","ბაბუა","უცხო მგზავრი"],"პირველივე სიტყვაა „ბაბუაჩემი“."],
+[1,"რატომ ეცინებოდა ზოგს სოფელში?","",["ფიქრობდნენ, რომ ბაბუა ნაყოფს ვერ მოესწრებოდა","ვაშლის ხე სოფელში არ ხარობდა","ბაბუა ხეებს ცუდად რგავდა","ბაბუას ეზო ძალიან პატარა იყო"],"ტექსტში წერია: „ნაყოფს მაინც ვერ მოესწრებაო“."],
+[2,"რისი თქმა სურდა ბაბუას დიდი კაკლის ამბით?","",["ის ისეთ სიკეთეს აგრძელებს, რომელიც თავად წინაპრისგან მიიღო","კაკალი ვაშლს სჯობს","მას ბავშვობის დაბრუნება სურს","ხეები მხოლოდ ჩრდილისთვის ირგვება"],"კაკალი მისმა ბაბუამ დარგო, ჩრდილით კი თვითონ ისარგებლა."],
+[2,"რას გვიჩვენებს ის, რომ მეზობელმა ნერგი ჩარგო?","",["მან ბაბუის აზრი გაიგო და გაიზიარა","მას ვაშლი არ მოეწონა","ის ბაბუას ეჯიბრებოდა","მას ეზოს გაყიდვა სურდა"],"ის ჯერ ხმამაღლა იცინოდა, ვაშლის მიღების შემდეგ კი თვითონაც დარგო ხე."],
+[3,"რომელი სათაური გადმოსცემს ტექსტის მთავარ აზრს ყველაზე ზუსტად?","",["ხე, რომელსაც სხვისთვის რგავენ","როგორ მოვუაროთ ვაშლის ხეს","მეზობლების ჩხუბი","ჩემი ბავშვობის თამაშები"],"ტექსტი თაობებს შორის ზრუნვაზეა."],
+[3,"რა დანიშნულება აქვს დეტალს: „ვაშლს დიდხანს ატრიალებდა ხელში“?","",["გვიჩვენებს, რომ მეზობელი ჩაფიქრდა","გვიჩვენებს, რომ ვაშლი დამპალი იყო","აღწერს ვაშლის ფერს","გვიჩვენებს, რომ მეზობელი ჩქარობდა"],"ავტორი გრძნობას პირდაპირ არ ასახელებს, ქცევით გვიჩვენებს."]]},
+
+{ka:["პუნქტუაცია: მძიმე, ორწერტილი, ტირე",`# მძიმეს ვწერთ
+- რომ, რადგან, რომელიც, სადაც, თუ სიტყვებით დაწყებულ წინადადებასთან: ვიცი, რომ მოხვალ.
+- თუ ასეთი წინადადება შუაში დგას, მძიმე ორივე მხარესაა: სახლი, რომელიც მამამ ააშენა, მდინარის პირას დგას.
+- მაგრამ, ხოლო კავშირების წინ: ვეძებე, მაგრამ ვერ ვიპოვე.
+- მიმართვასთან: ნინო, კარი დახურე.
+- ჩართულ სიტყვებთან: ჩემი აზრით, რა თქმა უნდა, მაგალითად.
+- ჩამოთვლისას: ვიყიდე პური, ყველი და ხილი.
+= ერთეული „და“-ს წინ ერთგვარ წევრებს შორის მძიმე არ იწერება.
+# ორწერტილი
+- ჩამოთვლის წინ, თუ ჯერ განმაზოგადებელი სიტყვაა: ბაღში სამი ხე დგას: ვაშლი, მსხალი და კომში.
+- პირდაპირი თქმის წინ: მასწავლებელმა თქვა: „დაიწყეთ“.
+# ტირე
+- გამოტოვებული ზმნის ადგილას: თბილისი – საქართველოს დედაქალაქი.
+? დასვით მძიმეები: „წიგნი რომელიც მაჩუქე ძალიან მომეწონა“.
+! წიგნი, რომელიც მაჩუქე, ძალიან მომეწონა.`],en:["Punctuation: comma, colon, dash"],
+tasks:[
+[1,"რომელ წინადადებაშია მძიმე სწორად დასმული?","",["მითხრა, რომ დაიღალა.","მითხრა რომ, დაიღალა.","მითხრა რომ დაიღალა,","მითხრა, რომ, დაიღალა."],"მძიმე „რომ“ კავშირის წინ იწერება."],
+[1,"რომელია სწორი?","",["ანა, მოდი აქ!","ანა მოდი, აქ!","ანა მოდი აქ,!","ანა, მოდი, აქ!"],"მიმართვა მძიმით გამოიყოფა."],
+[2,"რომელ წინადადებაშია სასვენი ნიშნები სწორი?","",["ქალაქი, სადაც დავიბადე, პატარაა.","ქალაქი სადაც დავიბადე, პატარაა.","ქალაქი, სადაც დავიბადე პატარაა.","ქალაქი სადაც, დავიბადე პატარაა."],"შუაში მდგარი დამოკიდებული წინადადება ორივე მხრიდან გამოიყოფა."],
+[2,"რომელი ნიშანი უნდა დაისვას: „კალათაში სამი ხილი იდო _ ვაშლი, მსხალი და ატამი“?","",["ორწერტილი","მძიმე","კითხვის ნიშანი","წერტილ-მძიმე"],"ჩამოთვლას განმაზოგადებელი სიტყვა უძღვის."],
+[2,"რომელ წინადადებაშია ზედმეტი მძიმე?","",["ვიყიდე პური, და ყველი.","ვეძებე, მაგრამ ვერ ვიპოვე.","ჩემი აზრით, მართალი ხარ.","დავრჩი, რადგან წვიმდა."],"ერთეული „და“-ს წინ ერთგვარ წევრებს შორის მძიმე არ იწერება."],
+[3,"რამდენი მძიმე აკლია: „ჩემი აზრით წიგნი რომელიც წაიკითხე საინტერესოა მაგრამ გრძელია“?","",4,"ჩემი აზრით, წიგნი, რომელიც წაიკითხე, საინტერესოა, მაგრამ გრძელია."]]},
+
+{ka:["სხვისი სიტყვის გადმოცემა: -ო, -მეთქი, -თქო",`სხვისი ნათქვამი სამნაირად შეგვიძლია გადმოვცეთ.
+|ხერხი|მაგალითი
+|პირდაპირი თქმა|ნინომ თქვა: „ხვალ მოვალ“.
+|„რომ“ კავშირით|ნინომ თქვა, რომ ხვალ მოვიდოდა.
+|ნაწილაკით|ნინომ თქვა, ხვალ მოვალო.
+# სამი ნაწილაკი
+|ნაწილაკი|ვისი სიტყვაა|მაგალითი|როგორ იწერება
+|-ო|სხვისი|მითხრა, მოვალო|ერთად
+|-მეთქი|ჩემი, ადრე ნათქვამი|ვუთხარი, მოვალ-მეთქი|დეფისით
+|-თქო|რასაც სხვას ვაბარებ|უთხარი, მოვალ-თქო|დეფისით
+= „რომ“ და „-ო“ ერთად არ იხმარება. არასწორია: თქვა, რომ მოვალო.
+# ბრჭყალები
+პირდაპირ თქმას ბრჭყალებში ვსვამთ. ნაწილაკიან წინადადებას ბრჭყალები არ სჭირდება.
+? გადააკეთეთ ნაწილაკით: გიორგიმ თქვა: „წიგნი დავკარგე“.
+! გიორგიმ თქვა, წიგნი დავკარგეო.`],en:["Reported speech in Georgian: -ო, -მეთქი, -თქო"],
+tasks:[
+[1,"აირჩიეთ სწორი ფორმა: „დედას ვუთხარი, მალე დავბრუნდები...“","",["-მეთქი","-ო","-თქო","რომ"],"საკუთარ ნათქვამს „-მეთქი“ გადმოსცემს."],
+[1,"აირჩიეთ სწორი: ლუკამ თქვა, ...","",["მშიაო","მშია-ო","მშია ო","მშია-მეთქი"],"სხვისი სიტყვაა, „-ო“ კი სიტყვასთან ერთად იწერება."],
+[2,"რომელი წინადადებაა სწორი?","",["მითხრა, რომ ხვალ მოვიდოდა.","მითხრა, რომ ხვალ მოვალო.","მითხრა, რომ ხვალ მოვალ-მეთქი.","მითხრა რომ ხვალ მოვალ-ო."],"„რომ“ და „-ო“ ერთად არ იხმარება."],
+[2,"აირჩიეთ სწორი ფორმა: „მიდი, უთხარი ანას, გელოდებიან...“","",["-თქო","-მეთქი","რომ","-ვე"],"სიტყვებს სხვას ვაბარებთ."],
+[2,"როგორ დაიწერება პირდაპირი თქმა სწორად?","",["ექიმმა თქვა: „დაისვენეთ“.","ექიმმა თქვა „დაისვენეთო“.","ექიმმა თქვა, რომ: „დაისვენეთ“.","ექიმმა თქვა; დაისვენეთ."],"პირდაპირი თქმის წინ ორწერტილია, ნათქვამი კი ბრჭყალებშია."],
+[3,"რომელი შეესაბამება წინადადებას: გიამ თქვა: „არ მახსოვს“?","",["გიამ თქვა, არ მახსოვსო.","გიამ თქვა, არ ახსოვსო.","გიამ თქვა, არ მახსოვს-მეთქი.","გიამ თქვა, რომ არ მახსოვსო."],"„-ო“ ნაწილაკთან ნათქვამი უცვლელი რჩება: მახსოვს."]]},
+
+{ka:["ერთად, ცალკე თუ დეფისით",`# ერთად იწერება
+- ერთი ცნების აღმნიშვნელი რთული სიტყვა: დედაქალაქი, გულკეთილი, მზესუმზირა, ცხვირსახოცი.
+- თანდებულები -ში, -ზე, -თან, -თვის, -გან, -ვით: სახლში, ჩემთვის, დედასავით.
+- ნაწილაკები -ც, -ვე, -ღა, -მე: ისიც, იქვე, ვიღაც, რამე.
+- არავინ, არაფერი, არსად, ვერავინ, ნურავინ.
+# დეფისით იწერება
+- თუ ორ სიტყვას შორის „და“ იგულისხმება: დედ-მამა, და-ძმა, ცოლ-ქმარი, ავ-კარგი.
+- გამეორებული ფუძე: ნელ-ნელა, ჩუმ-ჩუმად.
+- მიახლოებითი რაოდენობა: ორ-სამი, ხუთ-ექვსი.
+- ორი ენა, ხალხი ან მხარე: ქართულ-ინგლისური, სამხრეთ-აღმოსავლეთი.
+# ცალკე იწერება
+- უარყოფითი ნაწილაკი ზმნასთან: არ ვიცი, ვერ მოვედი, ნუ წახვალ.
+- სიტყვები შესახებ, მიერ, გარდა, მიხედვით: წიგნის შესახებ, მასწავლებლის მიერ.
+- ნაწილაკები ხოლმე, კი: მოდის ხოლმე, მე კი.
+= სწრაფი შემოწმება: თუ შუაში „და“ ჩაჯდება (დედა და მამა), დეფისი გჭირდებათ.
+? როგორ დაიწერება: და ძმა, დედა ქალაქი?
+! და-ძმა (და და ძმა), დედაქალაქი (ერთი ცნებაა: მთავარი ქალაქი).`],en:["Together, separately or with a hyphen"],
+tasks:[
+[1,"რომელია სწორი?","",["დედაქალაქი","დედა-ქალაქი","დედა ქალაქი","დედ-ქალაქი"],"ერთი ცნებაა, ამიტომ ერთად იწერება."],
+[1,"რომელია სწორი?","",["და-ძმა","დაძმა","და ძმა","დაძ-მა"],"შუაში „და“ იგულისხმება: და და ძმა."],
+[2,"რომელია სწორი?","",["ორ-სამი დღე","ორსამი დღე","ორი-სამი დღე","ორ სამი დღე"],"მიახლოებითი რაოდენობა დეფისით იწერება."],
+[2,"რომელია სწორი?","",["არ ვიცი","არვიცი","არ-ვიცი","ა რვიცი"],"„არ“ ზმნასთან ცალკე იწერება."],
+[2,"რომელ რიგშია ყველა სიტყვა სწორად დაწერილი?","",["ჩემთვის, არავინ, ნელ-ნელა","ჩემ თვის, არავინ, ნელ-ნელა","ჩემთვის, არ ავინ, ნელნელა","ჩემ-თვის, არა ვინ, ნელ ნელა"],"თანდებული ერთად, გამეორებული ფუძე დეფისით."],
+[3,"რომელ წინადადებაშია შეცდომა?","",["წიგნისშესახებ ბევრი ვისაუბრეთ.","ის ხშირად მოდის ხოლმე.","ქართულ-ინგლისური ლექსიკონი ვიყიდე.","ყველაფერი მზესუმზირასავით ბრწყინავდა."],"„შესახებ“ ცალკე იწერება: წიგნის შესახებ."]]},
+
+{ka:["გმირების შედარება თემაში",`გამოცდაზე ხშირად გვჭირდება ორი პერსონაჟის ან ორი პოზიციის შედარება. შინაარსის მოყოლა შედარება არ არის.
+# გეგმა
+- შესავალი: ვის ადარებთ და რა ნიშნით (მოვალეობა, თავისუფლება, სიყვარული).
+- მსგავსება: რა აერთიანებთ და სად ჩანს ეს.
+- განსხვავება: რა არჩევანს აკეთებს თითოეული.
+- დასკვნა: რას გვასწავლის ეს შედარება ავტორის სათქმელზე.
+|ნიშანი|ალუდა ქეთელაური|ჯოყოლა
+|ნაწარმოები|ალუდა ქეთელაური|სტუმარ-მასპინძელი
+|ვის წინააღმდეგ დგება|თემის|თემის
+|რატომ|მტრის ვაჟკაცობას აფასებს|სტუმრის დაცვა მოვალეობად მიაჩნია
+|რას კარგავს|სახლსა და თემს|თემის მხარდაჭერას და სიცოცხლეს
+= ერთი აბზაცი ერთი ნიშანია. ორივე გმირი ერთსა და იმავე აბზაცში განიხილეთ, მხოლოდ მაშინ ჩანს შედარება.
+# სასარგებლო სიტყვები
+ორივე, მსგავსად, ამისგან განსხვავებით, მაშინ როცა, თუ ალუდა..., ჯოყოლა კი...
+? დაწერეთ მსგავსების ერთი წინადადება.
+! ორივე გმირი საკუთარ სინდისს უჯერებს მაშინაც, როცა მთელი თემი მის წინააღმდეგაა.`],en:["Comparing characters in an essay"],
+write:{min:120,max:250,task:"შეადარეთ ალუდა ქეთელაური და ჯოყოლა (120–250 სიტყვა):\n\nრა აერთიანებს და რა განასხვავებს ამ ორ გმირს, როცა ისინი თემს უპირისპირდებიან?",points:["შესავალში ნათქვამია, რა ნიშნით ადარებთ გმირებს.","მსგავსება და განსხვავება ცალკე აბზაცებშია.","ყოველ აბზაცში ორივე გმირზე წერთ.","მოყვანილია ეპიზოდი ორივე პოემიდან.","შინაარსს მხოლოდ იმდენად ჰყვებით, რამდენადაც არგუმენტს სჭირდება.","დასკვნა ვაჟა-ფშაველას სათქმელს უკავშირდება.","ტექსტი შემოწმებულია: მძიმეები, ბრუნვები, გამეორებები."]}}
+]);
 // lessons.js
 // The lessons page (lessons.html).
 // Addresses: #math the lessons of one subject, #math-3 one lesson, #q=math-20 the lesson that teaches this question.
@@ -2514,6 +4005,7 @@ const all=Object.values(LESSONS).flat();
 
 // Practice questions, from easy to hard. Those outside the exam programme are left out, as in the tests.
 for(const x of all){
+  if(x.tasks){x.pool=[...x.tasks].sort((a,b)=>a.level-b.level);continue} // lessons with questions of their own
   const skip=SUBJECTS[x.subject].skip||[], only=x.only&&new RegExp(x.only), not=x.not&&new RegExp(x.not);
   x.pool=PROBLEMS.filter(p=>p.subject===x.subject&&p.type!=="essay"&&!skip.includes(topic(p))&&!skip.includes(p.id)&&(x.ids?x.ids.includes(p.id):x.topics?.includes(topic(p)))
     &&(!only||only.test(p.ka[1]))&&(!not||!not.test(p.ka[1]))).sort((a,b)=>a.level-b.level);
