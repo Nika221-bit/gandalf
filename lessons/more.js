@@ -20,3 +20,5 @@ const moreLessons=(subject,rows)=>rows.forEach(({ka,en=[],tasks,...o})=>{
     return p;
   })}});
 });
+// Third part: files ending in "-extra" make the lessons above longer. A row is lesson number: [Georgian text, English text]; it goes to the end of the lesson.
+const longerLessons=(subject,rows)=>{for(const [n,[ka,en]] of Object.entries(rows)){const x=LESSONS[subject][n-1];x.text+="\n"+ka.trim();if(en&&x.textEn)x.textEn+="\n"+en.trim()}};

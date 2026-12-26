@@ -10,7 +10,7 @@ const FILES={
   exam:["questions/georgian","questions/exam","questions/exam-en","school"],
   tests:["tests"],
   app:["common","download"],
-  lessons:["lessons/add",...lessons.map(s=>"lessons/"+s),...five.map(s=>`lessons/${s}-en`),"lessons/more",...lessons.map(s=>`lessons/${s}-more`),"lessons"],
+  lessons:["lessons/add",...lessons.map(s=>"lessons/"+s),...five.map(s=>`lessons/${s}-en`),"lessons/more",...lessons.map(s=>`lessons/${s}-more`),...lessons.map(s=>`lessons/${s}-extra`).filter(f=>fs.existsSync(at(f+".js"))),"lessons"],
   books:["common","books/list","books/reader","books"]};
 const PAGES={index:["base","SUPABASE","practice"],tests:["base","exam","tests"],lessons:["base","exam","lessons"],books:["books"],app:["app"]};
 const SUPABASE='<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>';
